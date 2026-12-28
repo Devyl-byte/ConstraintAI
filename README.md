@@ -31,7 +31,7 @@ Each answer is one whole invoice. Exact means every ordered quantity, rate, amou
 
 ## Run with fresh open weights
 
-Open [the GPU notebook](ConstraintAI.ipynb) in Google Colab and request a free GPU if available. It fetches the pinned source revision, rebuilds the two public datasets and runs the full 95-page comparison with no hosted inference API. To run on your own GPU instead, first install PyTorch and torchvision appropriate for the GPU, then run the following in a fresh Python environment with Node.js 22 or later.
+Open [the GPU notebook in Colab](https://colab.research.google.com/github/Devyl-byte/ConstraintAI/blob/main/ConstraintAI.ipynb) and request a free GPU if available. It fetches the pinned source revision, rebuilds the two public datasets and runs the full 95-page comparison with no hosted inference API. To run on your own GPU instead, first install PyTorch and torchvision appropriate for the GPU, then run the following in a fresh Python environment with Node.js 22 or later.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -44,6 +44,16 @@ python challenge/open_weights.py
 The [Patram 1.5-7B model card](https://huggingface.co/bharatgenai/Patram1.5-7B) describes upstream access. Use a Hugging Face login with access for the default local run. The notebook uses the [Apache-2.0 public copy](https://huggingface.co/militresearch/Patram1.5-7B). Set USE_PUBLIC_COPY to 1 to use it locally. All downloaded inference files are checked against the upstream revision 02bef1fe7f87ee19288aacca852a7314567e3d96 before loading the custom Transformers code. The notebook targets lower memory through NF4 quantization. The vision tower, adapter and final output layer remain at floating-point precision. Full weights need substantially more GPU memory. Free compute availability and model download speeds vary.
 
 The GPU runner sends only image and prompt data to the local model through subprocess pipes. Predictions are saved per page for resumption. Use a clean directory to start a new run, since existing matching results act as checkpoints. Run `node challenge/evaluate.cjs replay-open` after all three datasets finish. Model revision, download source, precision, library versions and device are logged. Quantization and provider differences can change predictions.
+
+### Judge an unseen invoice with open weights
+
+After GPU setup, pass one or more single-page PNG or JPEG invoices to the same reader. Replace the example path with a public, synthetic or permitted image up to 5 MB and 18 megapixels. This mode reads no benchmark labels and writes no result files.
+
+```sh
+python challenge/open_weights.py --images data/1002.png
+```
+
+Each line of standard output is a JSON object. Check `disposition` first. Only an `accept` may pass automatically. Use `output` for a verified recovery or `first` for an unchanged reading. On `review` or `abstain`, show the flags to a person. Run information goes to standard error.
 
 ### Recheck from pixels without fresh generation
 

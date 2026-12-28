@@ -48,7 +48,7 @@ def load_model():
           torch_dtype=dtype,device_map={'':0},local_files_only=True,**extras).eval()
     meta.update(transformers=transformers.__version__,torch=torch.__version__,
                 device=torch.cuda.get_device_name(0),precision=str(dtype),quantization='NF4' if quantized else 'none')
-    print(json.dumps(meta,indent=2),flush=True)
+    print(json.dumps(meta,indent=2),file=sys.stderr,flush=True)
     return model,processor,meta
 
 
@@ -70,6 +70,23 @@ def generate(request,model,processor):
 
 
 def evaluate(datasets):
+    predict=datasets[:1]==['--images']
+    if predict:
+        from PIL import Image
+        if len(datasets)<2:raise ValueError('Provide one or more PNG or JPEG files after --images.')
+        files=[]
+        for filename in datasets[1:]:
+            path=Path(filename).resolve(strict=True)
+            if not path.is_file() or path.stat().st_size>5_000_000:
+                raise ValueError('Pass one single-page invoice per file, up to 5 MB.')
+            with Image.open(path) as im:
+                if im.format not in ('JPEG','PNG') or im.width*im.height>18_000_000 or getattr(im,'n_frames',1)!=1:
+                    raise ValueError('Use one PNG or JPEG page per file, up to 18 megapixels.')
+                im.verify()
+            files.append(str(path))
+        datasets=['--images',*files]
+    elif not datasets or any(d not in ('india','totals','stress') for d in datasets):
+        raise ValueError('Choose india, totals, stress or --images PATH [PATH ...].')
     model,processor,meta=load_model()
     env={k:v for k,v in os.environ.items() if k not in ('HF_TOKEN','PATRAM_KEY','PATRAM_URL')}
     env.update(CONSTRAINT_RUN_INFO=json.dumps(meta),CONSTRAINT_PYTHON=sys.executable)
@@ -78,7 +95,11 @@ def evaluate(datasets):
         try:
             for line in job.stdout:
                 if not line.strip():continue
-                out=generate(json.loads(line),model,processor)
+                message=json.loads(line)
+                if predict and 'invoiceResult' in message:
+                    print(json.dumps(message['invoiceResult']),flush=True)
+                    continue
+                out=generate(message,model,processor)
                 print(json.dumps(out),file=job.stdin,flush=True)
         except BaseException:
             job.kill()

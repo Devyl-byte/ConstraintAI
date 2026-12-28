@@ -18,7 +18,24 @@ global.fetch=async(url,{body})=>{
 }
 const {run}=require('./evaluate.cjs')
 const fs=require('node:fs'),path=require('node:path')
+async function predict(files){
+  const {reviewPage}=require('./reader.cjs')
+  const {withDisposition}=require('../disposition.js')
+  for(const filename of files){
+    const image=fs.readFileSync(filename)
+    const mime=image[0]===0xff?'jpeg':'png'
+    let decision
+    try{
+      decision=await reviewPage('data:image/'+mime+';base64,'+image.toString('base64'))
+    }catch{
+      decision={failed:true,flags:['reading unavailable'],status:'Check the original or request a clearer copy.'}
+    }
+    const invoiceResult={file:path.basename(filename),...withDisposition(decision)}
+    process.stdout.write(JSON.stringify({invoiceResult})+'\n')
+  }
+}
 ;(async()=>{
+  if(process.argv[2]==='--images')return predict(process.argv.slice(3))
   const results=[]
   for(const name of process.argv.slice(2)){
     results.push(await run(name,'open'))
