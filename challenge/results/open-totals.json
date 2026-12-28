@@ -1,0 +1,635 @@
+{
+  "settings": {
+    "kind": "open",
+    "model": "bharatgenai/Patram1.5-7B",
+    "providerHash": "c27d75bf0523ebccf09ed8050d58b9efe979144492b62449920509dff2bbbe16",
+    "client": "0fde409e9466c8cf6cb8c102833d6a59902acf94afa62e1b6c655e22d361252a",
+    "labels": "1da04df19e13c7dbe9d45c321ca687e6cb0c26c6fc89028c366a52ab34ead49d",
+    "source": {
+      "upstream": "bharatgenai/Patram1.5-7B",
+      "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+      "download": "militresearch/Patram1.5-7B",
+      "download_revision": "f2a0fab6b61f0287dff59ce60b3ece0f7ea6ec3a",
+      "checked_files": 22,
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cu130",
+      "device": "Tesla T4",
+      "precision": "torch.float16",
+      "quantization": "NF4"
+    }
+  },
+  "records": {
+    "tot-0002.jpg": {
+      "image": "69716f4f7b5a370315bec07e54a2ce90753d41cefa64c5221178ff5e32d13344",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "11",
+              "rate": "841.51",
+              "amount": "9256.61"
+            },
+            {
+              "qty": "5",
+              "rate": "52515.15",
+              "amount": "262575.75"
+            },
+            {
+              "qty": "60",
+              "rate": "3196.20",
+              "amount": "191772.00"
+            },
+            {
+              "qty": "10",
+              "rate": "1167.38",
+              "amount": "11673.80"
+            },
+            {
+              "qty": "53",
+              "rate": "1342.04",
+              "amount": "71128.12"
+            },
+            {
+              "qty": "8",
+              "rate": "7574.83",
+              "amount": "60598.64"
+            },
+            {
+              "qty": "1",
+              "rate": "31345.48",
+              "amount": "31345.48"
+            },
+            {
+              "qty": "3",
+              "rate": "22402.14",
+              "amount": "67206.42"
+            }
+          ],
+          "subtotal": "705556.82"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "bfc0d3a097352e08504182119f0c23d222060eba2085fae4f35d523dc69b1c34",
+          "flags": [],
+          "at": "2026-12-28T07:51:28.931Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "11",
+                "rate": "841.51",
+                "amount": "9256.61"
+              },
+              {
+                "qty": "5",
+                "rate": "52515.15",
+                "amount": "262575.75"
+              },
+              {
+                "qty": "60",
+                "rate": "3196.20",
+                "amount": "191772.00"
+              },
+              {
+                "qty": "10",
+                "rate": "1167.38",
+                "amount": "11673.80"
+              },
+              {
+                "qty": "53",
+                "rate": "1342.04",
+                "amount": "71128.12"
+              },
+              {
+                "qty": "8",
+                "rate": "7574.83",
+                "amount": "60598.64"
+              },
+              {
+                "qty": "1",
+                "rate": "31345.48",
+                "amount": "31345.48"
+              },
+              {
+                "qty": "3",
+                "rate": "22402.14",
+                "amount": "67206.42"
+              }
+            ],
+            "subtotal": "705556.82"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:51:48.299Z"
+        }
+      ]
+    },
+    "tot-0052.jpg": {
+      "image": "45f6a047797e297171010405821533db097ddefa3c918fb94dc0743d90fd7a3e",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "3",
+              "rate": "25630.75",
+              "amount": "76892.25"
+            },
+            {
+              "qty": "5",
+              "rate": "147.28",
+              "amount": "736.40"
+            },
+            {
+              "qty": "7",
+              "rate": "17906.57",
+              "amount": "125345.99"
+            }
+          ],
+          "subtotal": "202974.64"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "47c2a648862c9652b91f9eb1c4acea9b5986c94c89632642d008dbb218c0786c",
+          "flags": [],
+          "at": "2026-12-28T07:51:50.758Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "3",
+                "rate": "25630.75",
+                "amount": "76892.25"
+              },
+              {
+                "qty": "5",
+                "rate": "147.28",
+                "amount": "736.40"
+              },
+              {
+                "qty": "7",
+                "rate": "17906.57",
+                "amount": "125345.99"
+              }
+            ],
+            "subtotal": "202974.64"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:52:01.573Z"
+        }
+      ]
+    },
+    "tot-0053.jpg": {
+      "image": "1555c30043faa0c5fb86ad1661eede14108b95c12e1946b306e9fbdaa83c8b23",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "118",
+              "rate": "675.28",
+              "amount": "79683.04"
+            },
+            {
+              "qty": "5",
+              "rate": "14527.38",
+              "amount": "72636.90"
+            },
+            {
+              "qty": "28",
+              "rate": "681.87",
+              "amount": "19092.36"
+            },
+            {
+              "qty": "17",
+              "rate": "3319.18",
+              "amount": "56426.06"
+            },
+            {
+              "qty": "2",
+              "rate": "42676.09",
+              "amount": "85352.18"
+            },
+            {
+              "qty": "6",
+              "rate": "16222.81",
+              "amount": "97336.86"
+            },
+            {
+              "qty": "89",
+              "rate": "151.82",
+              "amount": "13511.98"
+            },
+            {
+              "qty": "15",
+              "rate": "1833.23",
+              "amount": "27498.45"
+            }
+          ],
+          "subtotal": "451537.83"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "4452251246ed89163654f24cc9373f4b0ec5a12ab43eb454e442aaeb48bc6199",
+          "flags": [],
+          "at": "2026-12-28T07:52:04.009Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "118",
+                "rate": "675.28",
+                "amount": "79683.04"
+              },
+              {
+                "qty": "5",
+                "rate": "14527.38",
+                "amount": "72636.90"
+              },
+              {
+                "qty": "28",
+                "rate": "681.87",
+                "amount": "19092.36"
+              },
+              {
+                "qty": "17",
+                "rate": "3319.18",
+                "amount": "56426.06"
+              },
+              {
+                "qty": "2",
+                "rate": "42676.09",
+                "amount": "85352.18"
+              },
+              {
+                "qty": "6",
+                "rate": "16222.81",
+                "amount": "97336.86"
+              },
+              {
+                "qty": "89",
+                "rate": "151.82",
+                "amount": "13511.98"
+              },
+              {
+                "qty": "15",
+                "rate": "1833.23",
+                "amount": "27498.45"
+              }
+            ],
+            "subtotal": "451537.83"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:52:23.203Z"
+        }
+      ]
+    },
+    "tot-0056.jpg": {
+      "image": "29724733a1d075c61798dbf40457e2eec4c5623e38863f6c17200e7a49a2cd32",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "40",
+              "rate": "580.29",
+              "amount": "23,211.60"
+            },
+            {
+              "qty": "14",
+              "rate": "197.60",
+              "amount": "2,766.40"
+            }
+          ],
+          "subtotal": "25,978.00"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "93134b37a59d0cfa42dd9c2c25277945495b200c4f924a91bbb0b4c509f75a39",
+          "flags": [],
+          "at": "2026-12-28T07:52:25.206Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "40",
+                "rate": "580.29",
+                "amount": "23,211.60"
+              },
+              {
+                "qty": "14",
+                "rate": "197.60",
+                "amount": "2,766.40"
+              }
+            ],
+            "subtotal": "25,978.00"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:52:34.488Z"
+        }
+      ]
+    },
+    "tot-0068.jpg": {
+      "image": "2d41aacfc0ba21b607fae708bca9196c065d94a561156ea9796429012ae5cbf1",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "3",
+              "rate": "11630.89",
+              "amount": "34892.67"
+            },
+            {
+              "qty": "40",
+              "rate": "1280.28",
+              "amount": "51211.20"
+            },
+            {
+              "qty": "116",
+              "rate": "2047.04",
+              "amount": "237456.64"
+            },
+            {
+              "qty": "1",
+              "rate": "4744.31",
+              "amount": "4744.31"
+            },
+            {
+              "qty": "3",
+              "rate": "3765.36",
+              "amount": "11296.08"
+            },
+            {
+              "qty": "90",
+              "rate": "671.27",
+              "amount": "60414.30"
+            }
+          ],
+          "subtotal": "400015.20"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "ecc1f26108472b26da8abae509c7ae575da9f26984125ba04746b9bbb67248e7",
+          "flags": [],
+          "at": "2026-12-28T07:52:36.302Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "3",
+                "rate": "11630.89",
+                "amount": "34892.67"
+              },
+              {
+                "qty": "40",
+                "rate": "1280.28",
+                "amount": "51211.20"
+              },
+              {
+                "qty": "116",
+                "rate": "2047.04",
+                "amount": "237456.64"
+              },
+              {
+                "qty": "1",
+                "rate": "4744.31",
+                "amount": "4744.31"
+              },
+              {
+                "qty": "3",
+                "rate": "3765.36",
+                "amount": "11296.08"
+              },
+              {
+                "qty": "90",
+                "rate": "671.27",
+                "amount": "60414.30"
+              }
+            ],
+            "subtotal": "400015.20"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:52:52.203Z"
+        }
+      ]
+    },
+    "tot-0073.jpg": {
+      "image": "277a400811bfe11aee85229942d41331251d275d2efb8873fdff9936e9e7102f",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "101",
+              "rate": "1898.09",
+              "amount": "191707.09"
+            },
+            {
+              "qty": "7",
+              "rate": "9542.92",
+              "amount": "66800.44"
+            },
+            {
+              "qty": "81",
+              "rate": "2267.01",
+              "amount": "183627.81"
+            },
+            {
+              "qty": "8",
+              "rate": "4355.34",
+              "amount": "34842.72"
+            },
+            {
+              "qty": "60",
+              "rate": "996.94",
+              "amount": "59816.40"
+            }
+          ],
+          "subtotal": "536794.46"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "fb1c783863a140781996313be252e5591a3c4ad271b113cc6d3102af80d1a74c",
+          "flags": [],
+          "at": "2026-12-28T07:52:55.086Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "101",
+                "rate": "1898.09",
+                "amount": "191707.09"
+              },
+              {
+                "qty": "7",
+                "rate": "9542.92",
+                "amount": "66800.44"
+              },
+              {
+                "qty": "81",
+                "rate": "2267.01",
+                "amount": "183627.81"
+              },
+              {
+                "qty": "8",
+                "rate": "4355.34",
+                "amount": "34842.72"
+              },
+              {
+                "qty": "60",
+                "rate": "996.94",
+                "amount": "59816.40"
+              }
+            ],
+            "subtotal": "536794.46"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:53:09.366Z"
+        }
+      ]
+    },
+    "tot-0119.jpg": {
+      "image": "e837da16781781f3e7b5435070b857216970036dc0f9f7c40d6ea288896fb875",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "69",
+              "rate": "367.97",
+              "amount": "25389.93"
+            },
+            {
+              "qty": "78",
+              "rate": "1708.49",
+              "amount": "133262.22"
+            },
+            {
+              "qty": "1",
+              "rate": "209.88",
+              "amount": "209.88"
+            }
+          ],
+          "subtotal": "158862.03"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "dcef53133c8eecdbc6a17efeebe47f3724a4088f295f4426e230896edffcf494",
+          "flags": [],
+          "at": "2026-12-28T07:53:11.359Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "69",
+                "rate": "367.97",
+                "amount": "25389.93"
+              },
+              {
+                "qty": "78",
+                "rate": "1708.49",
+                "amount": "133262.22"
+              },
+              {
+                "qty": "1",
+                "rate": "209.88",
+                "amount": "209.88"
+              }
+            ],
+            "subtotal": "158862.03"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:53:22.231Z"
+        }
+      ]
+    }
+  }
+}

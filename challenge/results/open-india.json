@@ -1,0 +1,3753 @@
+{
+  "settings": {
+    "kind": "open",
+    "model": "bharatgenai/Patram1.5-7B",
+    "providerHash": "c27d75bf0523ebccf09ed8050d58b9efe979144492b62449920509dff2bbbe16",
+    "client": "0fde409e9466c8cf6cb8c102833d6a59902acf94afa62e1b6c655e22d361252a",
+    "labels": "a1b7c11c223a3625893f695ce98ffa5788afd4d40a3dd51ba6dd95d4f1226388",
+    "source": {
+      "upstream": "bharatgenai/Patram1.5-7B",
+      "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+      "download": "militresearch/Patram1.5-7B",
+      "download_revision": "f2a0fab6b61f0287dff59ce60b3ece0f7ea6ec3a",
+      "checked_files": 22,
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cu130",
+      "device": "Tesla T4",
+      "precision": "torch.float16",
+      "quantization": "NF4"
+    }
+  },
+  "records": {
+    "syn-inv-0004.png": {
+      "image": "0f52ebc3d974a6ad04f398d3246fd06793516ffc16fbc114a38fa032b1f27255",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "61",
+              "rate": "811.65",
+              "amount": "49,510.65"
+            },
+            {
+              "qty": "6",
+              "rate": "8,531.34",
+              "amount": "51,188.04"
+            },
+            {
+              "qty": "120",
+              "rate": "1,720.22",
+              "amount": "206,426.40"
+            }
+          ],
+          "subtotal": "₹307,125.09"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "f966220b4f31e69512dc4701ea3a672884c27964d5e7fd109759ba4b72ba72b9",
+          "flags": [],
+          "at": "2026-12-28T07:43:21.610Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "61",
+                "rate": "811.65",
+                "amount": "49,510.65"
+              },
+              {
+                "qty": "6",
+                "rate": "8,531.34",
+                "amount": "51,188.04"
+              },
+              {
+                "qty": "120",
+                "rate": "1,720.22",
+                "amount": "206,426.40"
+              }
+            ],
+            "subtotal": "₹307,125.09"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:43:38.335Z"
+        }
+      ]
+    },
+    "syn-inv-0021.png": {
+      "image": "5b47e4300409a26bcad65fa8e2ef25114e7fbfd084abcaa22ceea548a6bc537d",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "47",
+              "rate": "1274.69",
+              "amount": "59910.43"
+            }
+          ],
+          "subtotal": "59910.43"
+        },
+        "geo": {
+          "rows": 1,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "47",
+                "confidence": 0.99999
+              },
+              "rate": {
+                "value": "1274.69",
+                "confidence": 0.99983
+              },
+              "amount": {
+                "value": "59910.43",
+                "confidence": 0.99993
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "18a97ca2877e57dc0eeba46c139cb788f13c1819c345b260f94b626876831885",
+          "flags": [],
+          "at": "2026-12-28T07:43:39.877Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "47",
+                "rate": "1274.69",
+                "amount": "59910.43"
+              }
+            ],
+            "subtotal": "59910.43"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:43:46.065Z"
+        }
+      ]
+    },
+    "syn-inv-0030.png": {
+      "image": "e66597db6229176e70884e6ae8de8acfb1d9e07fdddbf170bb7c75f465aa0b53",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "3",
+              "rate": "8753.09",
+              "amount": "26259.27"
+            },
+            {
+              "qty": "6",
+              "rate": "14063.08",
+              "amount": "84378.48"
+            },
+            {
+              "qty": "116",
+              "rate": "2108.51",
+              "amount": "244587.16"
+            },
+            {
+              "qty": "50",
+              "rate": "820.65",
+              "amount": "41032.50"
+            },
+            {
+              "qty": "5",
+              "rate": "25544.41",
+              "amount": "127722.05"
+            },
+            {
+              "qty": "6",
+              "rate": "32088.83",
+              "amount": "192532.98"
+            }
+          ],
+          "subtotal": "716512.44"
+        },
+        "geo": {
+          "rows": 6,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "3",
+                "confidence": 0.9997
+              },
+              "rate": {
+                "value": "8753.09",
+                "confidence": 0.99862
+              },
+              "amount": {
+                "value": "26259.27",
+                "confidence": 0.99877
+              }
+            },
+            {
+              "qty": {
+                "value": "6",
+                "confidence": 0.99953
+              },
+              "rate": {
+                "value": "14063.08",
+                "confidence": 0.99667
+              },
+              "amount": {
+                "value": "84378.48",
+                "confidence": 0.99779
+              }
+            },
+            {
+              "qty": {
+                "value": "116",
+                "confidence": 0.99989
+              },
+              "rate": {
+                "value": "2108.51",
+                "confidence": 0.99922
+              },
+              "amount": {
+                "value": "244587.16",
+                "confidence": 0.99683
+              }
+            },
+            {
+              "qty": {
+                "value": "50",
+                "confidence": 0.9999
+              },
+              "rate": {
+                "value": "820.65",
+                "confidence": 0.9999
+              },
+              "amount": {
+                "value": "41032.50",
+                "confidence": 0.99401
+              }
+            },
+            {
+              "qty": {
+                "value": "5",
+                "confidence": 0.99988
+              },
+              "rate": {
+                "value": "25544.41",
+                "confidence": 0.99893
+              },
+              "amount": {
+                "value": "127722.05",
+                "confidence": 0.9965
+              }
+            },
+            {
+              "qty": {
+                "value": "6",
+                "confidence": 0.99953
+              },
+              "rate": {
+                "value": "32088.83",
+                "confidence": 0.99646
+              },
+              "amount": {
+                "value": "192532.98",
+                "confidence": 0.9981
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "417d3b04ce10cd8eb1e989932f19b7304908f816749b906dadd31e47f571a9af",
+          "flags": [],
+          "at": "2026-12-28T07:43:49.516Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "3",
+                "rate": "8753.09",
+                "amount": "26259.27"
+              },
+              {
+                "qty": "6",
+                "rate": "14063.08",
+                "amount": "84378.48"
+              },
+              {
+                "qty": "116",
+                "rate": "2108.51",
+                "amount": "244587.16"
+              },
+              {
+                "qty": "50",
+                "rate": "820.65",
+                "amount": "41032.50"
+              },
+              {
+                "qty": "5",
+                "rate": "25544.41",
+                "amount": "127722.05"
+              },
+              {
+                "qty": "6",
+                "rate": "32088.83",
+                "amount": "192532.98"
+              }
+            ],
+            "subtotal": "716512.44"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:44:03.483Z"
+        }
+      ]
+    },
+    "syn-inv-0037.png": {
+      "image": "717be856d144cc78679798d839499ee90deccb47dc443caece40c36504b25eeb",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "76",
+              "rate": "1,264.88",
+              "amount": "96,130.88"
+            },
+            {
+              "qty": "76",
+              "rate": "1,439.57",
+              "amount": "109,407.32"
+            },
+            {
+              "qty": "97",
+              "rate": "668.99",
+              "amount": "64,892.03"
+            },
+            {
+              "qty": "9",
+              "rate": "3,047.42",
+              "amount": "27,426.78"
+            }
+          ],
+          "subtotal": "297,857.01"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "5c9567be8d748ad1246017973334479ce6dfaa88f76caaf1d23f1e147bfc910c",
+          "flags": [],
+          "at": "2026-12-28T07:44:06.266Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "76",
+                "rate": "1,264.88",
+                "amount": "96,130.88"
+              },
+              {
+                "qty": "76",
+                "rate": "1,439.57",
+                "amount": "109,407.32"
+              },
+              {
+                "qty": "97",
+                "rate": "668.99",
+                "amount": "64,892.03"
+              },
+              {
+                "qty": "9",
+                "rate": "3,047.42",
+                "amount": "27,426.78"
+              }
+            ],
+            "subtotal": "297,857.01"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:44:17.962Z"
+        }
+      ]
+    },
+    "syn-inv-0050.png": {
+      "image": "753af4b6fd39ffee005f408b0685d44a9ca3711c79edd701ef5865a3baca2cb6",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "60",
+              "rate": "2682.21",
+              "amount": "160932.60"
+            },
+            {
+              "qty": "8",
+              "rate": "11612.51",
+              "amount": "92900.08"
+            },
+            {
+              "qty": "110",
+              "rate": "479.26",
+              "amount": "52718.60"
+            },
+            {
+              "qty": "1",
+              "rate": "10916.98",
+              "amount": "10916.98"
+            },
+            {
+              "qty": "2",
+              "rate": "19799.47",
+              "amount": "39598.94"
+            },
+            {
+              "qty": "2",
+              "rate": "2935.69",
+              "amount": "5871.38"
+            },
+            {
+              "qty": "1",
+              "rate": "13606.41",
+              "amount": "13606.41"
+            },
+            {
+              "qty": "7",
+              "rate": "9639.50",
+              "amount": "67476.50"
+            }
+          ],
+          "subtotal": "444021.49"
+        },
+        "geo": {
+          "rows": 8,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "60",
+                "confidence": 0.99996
+              },
+              "rate": {
+                "value": "2682.21",
+                "confidence": 0.99586
+              },
+              "amount": {
+                "value": "160932.60",
+                "confidence": 0.99594
+              }
+            },
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99929
+              },
+              "rate": {
+                "value": "11612.51",
+                "confidence": 0.99475
+              },
+              "amount": {
+                "value": "92900.08",
+                "confidence": 0.99566
+              }
+            },
+            {
+              "qty": {
+                "value": "110",
+                "confidence": 0.99981
+              },
+              "rate": {
+                "value": "479.26",
+                "confidence": 0.99998
+              },
+              "amount": {
+                "value": "52718.60",
+                "confidence": 0.99513
+              }
+            },
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99988
+              },
+              "rate": {
+                "value": "10916.98",
+                "confidence": 0.99522
+              },
+              "amount": {
+                "value": "10916.98",
+                "confidence": 0.99675
+              }
+            },
+            {
+              "qty": {
+                "value": "2",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "19799.47",
+                "confidence": 0.99853
+              },
+              "amount": {
+                "value": "39598.94",
+                "confidence": 0.99781
+              }
+            },
+            {
+              "qty": {
+                "value": "2",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "2935.69",
+                "confidence": 0.99694
+              },
+              "amount": {
+                "value": "5871.38",
+                "confidence": 0.99712
+              }
+            },
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99988
+              },
+              "rate": {
+                "value": "13606.41",
+                "confidence": 0.99562
+              },
+              "amount": {
+                "value": "13606.41",
+                "confidence": 0.9957
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "9639.50",
+                "confidence": 0.99475
+              },
+              "amount": {
+                "value": "67476.50",
+                "confidence": 0.9966
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "89a901038224301a9d1dcd73e16566ddf6df5411d1508bb2a5be1e59bfa51c35",
+          "flags": [],
+          "at": "2026-12-28T07:44:19.633Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "60",
+                "rate": "2682.21",
+                "amount": "160932.60"
+              },
+              {
+                "qty": "8",
+                "rate": "11612.51",
+                "amount": "92900.08"
+              },
+              {
+                "qty": "110",
+                "rate": "479.26",
+                "amount": "52718.60"
+              },
+              {
+                "qty": "1",
+                "rate": "10916.98",
+                "amount": "10916.98"
+              },
+              {
+                "qty": "2",
+                "rate": "19799.47",
+                "amount": "39598.94"
+              },
+              {
+                "qty": "2",
+                "rate": "2935.69",
+                "amount": "5871.38"
+              },
+              {
+                "qty": "1",
+                "rate": "13606.41",
+                "amount": "13606.41"
+              },
+              {
+                "qty": "7",
+                "rate": "9639.50",
+                "amount": "67476.50"
+              }
+            ],
+            "subtotal": "444021.49"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:44:37.088Z"
+        }
+      ]
+    },
+    "syn-inv-0058.png": {
+      "image": "80bbef9d248496c9645f3049e06517c87618d59497b61c7c05076f4c7cd0e175",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "4",
+              "rate": "12191.79",
+              "amount": "48767.16"
+            },
+            {
+              "qty": "3",
+              "rate": "4067.73",
+              "amount": "12203.19"
+            },
+            {
+              "qty": "6",
+              "rate": "8723.52",
+              "amount": "52341.12"
+            }
+          ],
+          "subtotal": "113311.47"
+        },
+        "geo": {
+          "rows": 3,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "4",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "12191.79",
+                "confidence": 0.99992
+              },
+              "amount": {
+                "value": "48767.16",
+                "confidence": 0.99994
+              }
+            },
+            {
+              "qty": {
+                "value": "3",
+                "confidence": 0.9997
+              },
+              "rate": {
+                "value": "4067.73",
+                "confidence": 0.9998
+              },
+              "amount": {
+                "value": "12203.19",
+                "confidence": 0.99987
+              }
+            },
+            {
+              "qty": {
+                "value": "6",
+                "confidence": 0.9998
+              },
+              "rate": {
+                "value": "8723.52",
+                "confidence": 0.99989
+              },
+              "amount": {
+                "value": "52341.12",
+                "confidence": 0.99907
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "5c73d9be9157bfbbd3906bbcb2ba42b40ed8b15e9ed1eea6c133b008102b9183",
+          "flags": [],
+          "at": "2026-12-28T07:44:40.949Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "4",
+                "rate": "12191.79",
+                "amount": "48767.16"
+              },
+              {
+                "qty": "3",
+                "rate": "4067.73",
+                "amount": "12203.19"
+              },
+              {
+                "qty": "6",
+                "rate": "8723.52",
+                "amount": "52341.12"
+              }
+            ],
+            "subtotal": "113311.47"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:44:50.804Z"
+        }
+      ]
+    },
+    "syn-inv-0061.png": {
+      "image": "b00cfafd2cf843d15426649034a01ceb8a48283ce41feac0b7d5ac8d2eac63d6",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "3",
+              "rate": "30,857.91",
+              "amount": "92,573.73"
+            },
+            {
+              "qty": "40",
+              "rate": "256.76",
+              "amount": "10,270.40"
+            },
+            {
+              "qty": "7",
+              "rate": "5,884.26",
+              "amount": "41,189.82"
+            },
+            {
+              "qty": "106",
+              "rate": "1,762.65",
+              "amount": "186,840.90"
+            },
+            {
+              "qty": "1",
+              "rate": "12,195.28",
+              "amount": "12,195.28"
+            }
+          ],
+          "subtotal": "343,070.13"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "line 5",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "b709f65ec84dfef8a86ed9470116644b88426768bf049a669c620e85cef67ecb",
+          "flags": [],
+          "at": "2026-12-28T07:44:54.167Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "3",
+                "rate": "30,857.91",
+                "amount": "92,573.73"
+              },
+              {
+                "qty": "40",
+                "rate": "256.76",
+                "amount": "10,270.40"
+              },
+              {
+                "qty": "7",
+                "rate": "5,884.26",
+                "amount": "41,189.82"
+              },
+              {
+                "qty": "106",
+                "rate": "1,762.65",
+                "amount": "186,840.90"
+              },
+              {
+                "qty": "1",
+                "rate": "12,195.28",
+                "amount": "12,195.28"
+              }
+            ],
+            "subtotal": "343,070.13"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:45:08.259Z"
+        }
+      ]
+    },
+    "syn-inv-0064.png": {
+      "image": "fdeac6290f55640bb63bb87c946566207315f49e4685c91b9ba599a87fc68d03",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "7",
+              "rate": "4249.43",
+              "amount": "29746.01"
+            },
+            {
+              "qty": "72",
+              "rate": "943.00",
+              "amount": "67896.00"
+            },
+            {
+              "qty": "6",
+              "rate": "13853.74",
+              "amount": "83122.44"
+            },
+            {
+              "qty": "4",
+              "rate": "21480.46",
+              "amount": "85921.84"
+            },
+            {
+              "qty": "8",
+              "rate": "4583.31",
+              "amount": "36666.48"
+            },
+            {
+              "qty": "90",
+              "rate": "2576.51",
+              "amount": "231885.90"
+            },
+            {
+              "qty": "7",
+              "rate": "22291.67",
+              "amount": "156041.69"
+            }
+          ],
+          "subtotal": "691280.36"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "1816005b01055b2b91561db429b922870a41e01a1a8d7c3cae910dca8dd38677",
+          "flags": [],
+          "at": "2026-12-28T07:45:09.943Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "7",
+                "rate": "4249.43",
+                "amount": "29746.01"
+              },
+              {
+                "qty": "72",
+                "rate": "943.00",
+                "amount": "67896.00"
+              },
+              {
+                "qty": "6",
+                "rate": "13853.74",
+                "amount": "83122.44"
+              },
+              {
+                "qty": "4",
+                "rate": "21480.46",
+                "amount": "85921.84"
+              },
+              {
+                "qty": "8",
+                "rate": "4583.31",
+                "amount": "36666.48"
+              },
+              {
+                "qty": "90",
+                "rate": "2576.51",
+                "amount": "231885.90"
+              },
+              {
+                "qty": "7",
+                "rate": "22291.67",
+                "amount": "156041.69"
+              }
+            ],
+            "subtotal": "691280.36"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:45:26.721Z"
+        }
+      ]
+    },
+    "syn-inv-0065.png": {
+      "image": "d5725763b896cf5d20996070b4aea8ac34902c2395a6625536d67f3f28528538",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "72",
+              "rate": "211.83",
+              "amount": "15251.76"
+            },
+            {
+              "qty": "71",
+              "rate": "487.91",
+              "amount": "34641.61"
+            },
+            {
+              "qty": "58",
+              "rate": "1136.02",
+              "amount": "65889.16"
+            },
+            {
+              "qty": "5",
+              "rate": "45995.31",
+              "amount": "229976.55"
+            },
+            {
+              "qty": "44",
+              "rate": "873.26",
+              "amount": "38423.44"
+            },
+            {
+              "qty": "4",
+              "rate": "7073.42",
+              "amount": "28293.68"
+            },
+            {
+              "qty": "1",
+              "rate": "23982.60",
+              "amount": "23982.60"
+            },
+            {
+              "qty": "93",
+              "rate": "1412.50",
+              "amount": "131362.50"
+            }
+          ],
+          "subtotal": "567821.30"
+        },
+        "geo": {
+          "rows": 8,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "72",
+                "confidence": 0.99999
+              },
+              "rate": {
+                "value": "211.83",
+                "confidence": 0.99997
+              },
+              "amount": {
+                "value": "15251.76",
+                "confidence": 0.9985
+              }
+            },
+            {
+              "qty": {
+                "value": "71",
+                "confidence": 0.99997
+              },
+              "rate": {
+                "value": "487.91",
+                "confidence": 0.99998
+              },
+              "amount": {
+                "value": "34641.61",
+                "confidence": 0.99333
+              }
+            },
+            {
+              "qty": {
+                "value": "58",
+                "confidence": 0.99981
+              },
+              "rate": {
+                "value": "1136.02",
+                "confidence": 0.99895
+              },
+              "amount": {
+                "value": "65889.16",
+                "confidence": 0.99761
+              }
+            },
+            {
+              "qty": {
+                "value": "5",
+                "confidence": 0.99985
+              },
+              "rate": {
+                "value": "45995.31",
+                "confidence": 0.99671
+              },
+              "amount": {
+                "value": "229976.55",
+                "confidence": 0.99749
+              }
+            },
+            {
+              "qty": {
+                "value": "44",
+                "confidence": 0.99984
+              },
+              "rate": {
+                "value": "873.26",
+                "confidence": 0.99996
+              },
+              "amount": {
+                "value": "38423.44",
+                "confidence": 0.99646
+              }
+            },
+            {
+              "qty": {
+                "value": "4",
+                "confidence": 0.99977
+              },
+              "rate": {
+                "value": "7073.42",
+                "confidence": 0.9986
+              },
+              "amount": {
+                "value": "28293.68",
+                "confidence": 0.99722
+              }
+            },
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99988
+              },
+              "rate": {
+                "value": "23982.60",
+                "confidence": 0.99558
+              },
+              "amount": {
+                "value": "23982.60",
+                "confidence": 0.99466
+              }
+            },
+            {
+              "qty": {
+                "value": "93",
+                "confidence": 0.99998
+              },
+              "rate": {
+                "value": "1412.50",
+                "confidence": 0.99856
+              },
+              "amount": {
+                "value": "131362.50",
+                "confidence": 0.99896
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "404cc6b15da25e45f6746c9a3e16d52137b171d8fb41c0fd3cc1710bba24ff0a",
+          "flags": [],
+          "at": "2026-12-28T07:45:29.569Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "72",
+                "rate": "211.83",
+                "amount": "15251.76"
+              },
+              {
+                "qty": "71",
+                "rate": "487.91",
+                "amount": "34641.61"
+              },
+              {
+                "qty": "58",
+                "rate": "1136.02",
+                "amount": "65889.16"
+              },
+              {
+                "qty": "5",
+                "rate": "45995.31",
+                "amount": "229976.55"
+              },
+              {
+                "qty": "44",
+                "rate": "873.26",
+                "amount": "38423.44"
+              },
+              {
+                "qty": "4",
+                "rate": "7073.42",
+                "amount": "28293.68"
+              },
+              {
+                "qty": "1",
+                "rate": "23982.60",
+                "amount": "23982.60"
+              },
+              {
+                "qty": "93",
+                "rate": "1412.50",
+                "amount": "131362.50"
+              }
+            ],
+            "subtotal": "567821.30"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:45:47.981Z"
+        }
+      ]
+    },
+    "syn-inv-0070.png": {
+      "image": "dd9f715843bdf784b53bdfebe22c2944c7006a5173db8fff90505b092d8dd412",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "1",
+              "rate": "5820.72",
+              "amount": "5820.72"
+            },
+            {
+              "qty": "45",
+              "rate": "2492.97",
+              "amount": "112183.65"
+            },
+            {
+              "qty": "86",
+              "rate": "2464.38",
+              "amount": "211936.68"
+            }
+          ],
+          "subtotal": "329941.05"
+        },
+        "geo": {
+          "rows": 3,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99993
+              },
+              "rate": {
+                "value": "5820.72",
+                "confidence": 0.99789
+              },
+              "amount": {
+                "value": "5820.72",
+                "confidence": 0.99299
+              }
+            },
+            {
+              "qty": {
+                "value": "45",
+                "confidence": 0.99983
+              },
+              "rate": {
+                "value": "2492.97",
+                "confidence": 0.99819
+              },
+              "amount": {
+                "value": "112183.65",
+                "confidence": 0.99884
+              }
+            },
+            {
+              "qty": {
+                "value": "86",
+                "confidence": 0.99841
+              },
+              "rate": {
+                "value": "2464.38",
+                "confidence": 0.9977
+              },
+              "amount": {
+                "value": "211936.68",
+                "confidence": 0.99836
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "ab47468caba8df7ab2a5c65649521db3ca5cd06de57064dd4869b60b1c14f1a4",
+          "flags": [],
+          "at": "2026-12-28T07:45:50.928Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "1",
+                "rate": "5820.72",
+                "amount": "5820.72"
+              },
+              {
+                "qty": "45",
+                "rate": "2492.97",
+                "amount": "112183.65"
+              },
+              {
+                "qty": "86",
+                "rate": "2464.38",
+                "amount": "211936.68"
+              }
+            ],
+            "subtotal": "329941.05"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:46:01.767Z"
+        }
+      ]
+    },
+    "syn-inv-0075.png": {
+      "image": "0b54427b47da82acb804ab93dd285d82441fe52622be67fc137bddeac49b7d84",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "117",
+              "rate": "525.90",
+              "amount": "61530.30"
+            },
+            {
+              "qty": "2",
+              "rate": "5261.69",
+              "amount": "10523.38"
+            },
+            {
+              "qty": "6",
+              "rate": "7279.82",
+              "amount": "43678.92"
+            },
+            {
+              "qty": "65",
+              "rate": "1874.77",
+              "amount": "121860.05"
+            },
+            {
+              "qty": "7",
+              "rate": "4701.27",
+              "amount": "32908.89"
+            },
+            {
+              "qty": "2",
+              "rate": "12526.77",
+              "amount": "25053.54"
+            },
+            {
+              "qty": "68",
+              "rate": "2207.47",
+              "amount": "150107.96"
+            },
+            {
+              "qty": "7",
+              "rate": "13090.97",
+              "amount": "91636.79"
+            },
+            {
+              "qty": "6",
+              "rate": "11633.41",
+              "amount": "69800.46"
+            }
+          ],
+          "subtotal": "607100.29"
+        },
+        "geo": {
+          "rows": 9,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "117",
+                "confidence": 0.99996
+              },
+              "rate": {
+                "value": "525.90",
+                "confidence": 0.99994
+              },
+              "amount": {
+                "value": "61530.30",
+                "confidence": 0.99622
+              }
+            },
+            {
+              "qty": {
+                "value": "2",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "5261.69",
+                "confidence": 0.99846
+              },
+              "amount": {
+                "value": "10523.38",
+                "confidence": 0.99748
+              }
+            },
+            {
+              "qty": {
+                "value": "6",
+                "confidence": 0.99905
+              },
+              "rate": {
+                "value": "7279.82",
+                "confidence": 0.99898
+              },
+              "amount": {
+                "value": "43678.92",
+                "confidence": 0.99551
+              }
+            },
+            {
+              "qty": {
+                "value": "65",
+                "confidence": 0.99993
+              },
+              "rate": {
+                "value": "1874.77",
+                "confidence": 0.99894
+              },
+              "amount": {
+                "value": "121860.05",
+                "confidence": 0.99644
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "4701.27",
+                "confidence": 0.99705
+              },
+              "amount": {
+                "value": "32908.89",
+                "confidence": 0.99727
+              }
+            },
+            {
+              "qty": {
+                "value": "2",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "12526.77",
+                "confidence": 0.99827
+              },
+              "amount": {
+                "value": "25053.54",
+                "confidence": 0.99516
+              }
+            },
+            {
+              "qty": {
+                "value": "68",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "2207.47",
+                "confidence": 0.99882
+              },
+              "amount": {
+                "value": "150107.96",
+                "confidence": 0.99873
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "13090.97",
+                "confidence": 0.99754
+              },
+              "amount": {
+                "value": "91636.79",
+                "confidence": 0.99441
+              }
+            },
+            {
+              "qty": {
+                "value": "6",
+                "confidence": 0.99905
+              },
+              "rate": {
+                "value": "11633.41",
+                "confidence": 0.99608
+              },
+              "amount": {
+                "value": "69800.46",
+                "confidence": 0.99614
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "a3f21a8c20e38ac76c7e9d6a16f4cd038fd97d38bcbf30510453d012a0252a54",
+          "flags": [],
+          "at": "2026-12-28T07:46:04.366Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "117",
+                "rate": "525.90",
+                "amount": "61530.30"
+              },
+              {
+                "qty": "2",
+                "rate": "5261.69",
+                "amount": "10523.38"
+              },
+              {
+                "qty": "6",
+                "rate": "7279.82",
+                "amount": "43678.92"
+              },
+              {
+                "qty": "65",
+                "rate": "1874.77",
+                "amount": "121860.05"
+              },
+              {
+                "qty": "7",
+                "rate": "4701.27",
+                "amount": "32908.89"
+              },
+              {
+                "qty": "2",
+                "rate": "12526.77",
+                "amount": "25053.54"
+              },
+              {
+                "qty": "68",
+                "rate": "2207.47",
+                "amount": "150107.96"
+              },
+              {
+                "qty": "7",
+                "rate": "13090.97",
+                "amount": "91636.79"
+              },
+              {
+                "qty": "6",
+                "rate": "11633.41",
+                "amount": "69800.46"
+              }
+            ],
+            "subtotal": "607100.29"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:46:25.740Z"
+        }
+      ]
+    },
+    "syn-inv-0081.png": {
+      "image": "52279c0e32a6e9f3bb5c482a0fcff20f90ec6542bd7f2a472c6393b95a3e379a",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "8",
+              "rate": "8412.28",
+              "amount": "67298.24"
+            },
+            {
+              "qty": "1",
+              "rate": "16769.45",
+              "amount": "16769.45"
+            },
+            {
+              "qty": "3",
+              "rate": "14328.13",
+              "amount": "42984.39"
+            },
+            {
+              "qty": "115",
+              "rate": "750.30",
+              "amount": "86284.50"
+            },
+            {
+              "qty": "112",
+              "rate": "1621.61",
+              "amount": "181620.32"
+            }
+          ],
+          "subtotal": "394956.90"
+        },
+        "geo": {
+          "rows": 5,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99991
+              },
+              "rate": {
+                "value": "8412.28",
+                "confidence": 0.99968
+              },
+              "amount": {
+                "value": "67298.24",
+                "confidence": 0.9999
+              }
+            },
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99966
+              },
+              "rate": {
+                "value": "16769.45",
+                "confidence": 0.99987
+              },
+              "amount": {
+                "value": "16769.45",
+                "confidence": 0.99995
+              }
+            },
+            {
+              "qty": {
+                "value": "3",
+                "confidence": 0.99984
+              },
+              "rate": {
+                "value": "14328.13",
+                "confidence": 0.99989
+              },
+              "amount": {
+                "value": "42984.39",
+                "confidence": 0.99989
+              }
+            },
+            {
+              "qty": {
+                "value": "115",
+                "confidence": 0.99997
+              },
+              "rate": {
+                "value": "750.30",
+                "confidence": 0.99999
+              },
+              "amount": {
+                "value": "86284.50",
+                "confidence": 0.99991
+              }
+            },
+            {
+              "qty": {
+                "value": "112",
+                "confidence": 0.99998
+              },
+              "rate": {
+                "value": "1621.61",
+                "confidence": 0.99987
+              },
+              "amount": {
+                "value": "181620.32",
+                "confidence": 0.9999
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "511ae10b42b17e6a33d4d2567de6e709cb78179068b608f47e2bd6f58ff27bf4",
+          "flags": [],
+          "at": "2026-12-28T07:46:28.656Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "8",
+                "rate": "8412.28",
+                "amount": "67298.24"
+              },
+              {
+                "qty": "1",
+                "rate": "16769.45",
+                "amount": "16769.45"
+              },
+              {
+                "qty": "3",
+                "rate": "14328.13",
+                "amount": "42984.39"
+              },
+              {
+                "qty": "115",
+                "rate": "750.30",
+                "amount": "86284.50"
+              },
+              {
+                "qty": "112",
+                "rate": "1621.61",
+                "amount": "181620.32"
+              }
+            ],
+            "subtotal": "394956.90"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:46:43.098Z"
+        }
+      ]
+    },
+    "syn-inv-0096.png": {
+      "image": "1e83c46f883a56f220f2ad95f537b3fdb1a27b59b43b1e0708460aa8ba6c5db6",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "5",
+              "rate": "8054.98",
+              "amount": "40274.90"
+            },
+            {
+              "qty": "73",
+              "rate": "2382.50",
+              "amount": "173922.50"
+            },
+            {
+              "qty": "77",
+              "rate": "409.22",
+              "amount": "31509.94"
+            },
+            {
+              "qty": "76",
+              "rate": "146.82",
+              "amount": "11158.32"
+            },
+            {
+              "qty": "4",
+              "rate": "30812.96",
+              "amount": "123251.84"
+            },
+            {
+              "qty": "56",
+              "rate": "2270.43",
+              "amount": "127144.08"
+            }
+          ],
+          "subtotal": "₹507,261.58"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "daab8aef9a5e02e32771a1cfdbfe7e3869cb3cc785b59e87ca8a784408d9da37",
+          "flags": [],
+          "at": "2026-12-28T07:46:45.709Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "5",
+                "rate": "8054.98",
+                "amount": "40274.90"
+              },
+              {
+                "qty": "73",
+                "rate": "2382.50",
+                "amount": "173922.50"
+              },
+              {
+                "qty": "77",
+                "rate": "409.22",
+                "amount": "31509.94"
+              },
+              {
+                "qty": "76",
+                "rate": "146.82",
+                "amount": "11158.32"
+              },
+              {
+                "qty": "4",
+                "rate": "30812.96",
+                "amount": "123251.84"
+              },
+              {
+                "qty": "56",
+                "rate": "2270.43",
+                "amount": "127144.08"
+              }
+            ],
+            "subtotal": "₹507,261.58"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:47:01.684Z"
+        }
+      ]
+    },
+    "syn-inv-0098.png": {
+      "image": "284aae24dbb101aff74a41d22374b0c7cf39794f263b038267a699c79a1ab596",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "58",
+              "rate": "489.95",
+              "amount": "28417.10"
+            }
+          ],
+          "subtotal": "28417.10"
+        },
+        "geo": {
+          "rows": 1,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "58",
+                "confidence": 0.99998
+              },
+              "rate": {
+                "value": "489.95",
+                "confidence": 0.99999
+              },
+              "amount": {
+                "value": "28417.10",
+                "confidence": 0.99995
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "34c172a77b52433ceff279127e7031d4fd0ed6e379e4402c9a0e31fdd53e0e0d",
+          "flags": [],
+          "at": "2026-12-28T07:47:03.888Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "58",
+                "rate": "489.95",
+                "amount": "28417.10"
+              }
+            ],
+            "subtotal": "28417.10"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:47:11.379Z"
+        }
+      ]
+    },
+    "syn-inv-0099.png": {
+      "image": "dce002067b2fc588a8752b773626349cfb328d789fc626cb9163ccb7ad6a1421",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "45",
+              "rate": "1,113.26",
+              "amount": "50,096.70"
+            }
+          ],
+          "subtotal": "50,096.70"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "31699c157300f189f435a4497e603606a925865ca81643c1f7ea4d0310da0c4a",
+          "flags": [],
+          "at": "2026-12-28T07:47:13.697Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "45",
+                "rate": "1,113.26",
+                "amount": "50,096.70"
+              }
+            ],
+            "subtotal": "50,096.70"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:47:21.434Z"
+        }
+      ]
+    },
+    "syn-inv-0114.png": {
+      "image": "7d7403e5d2052e4885ddb1b441a7694368b9d2796118a7711b93468f1368e9e1",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "6",
+              "rate": "17,872.94",
+              "amount": "107,237.64"
+            },
+            {
+              "qty": "6",
+              "rate": "36,469.96",
+              "amount": "218,819.76"
+            },
+            {
+              "qty": "2",
+              "rate": "8,516.58",
+              "amount": "17,033.16"
+            },
+            {
+              "qty": "1",
+              "rate": "36,276.17",
+              "amount": "36,276.17"
+            },
+            {
+              "qty": "7",
+              "rate": "1,725.67",
+              "amount": "12,079.69"
+            },
+            {
+              "qty": "32",
+              "rate": "2,853.05",
+              "amount": "91,297.60"
+            }
+          ],
+          "subtotal": "482,744.02"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "line 5",
+          "line 6",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "10c88093ae87c49f15d2a250dae5d9cb9a8c95ba5c56023ebef5ffa37eaac225",
+          "flags": [],
+          "at": "2026-12-28T07:47:23.096Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "6",
+                "rate": "17,872.94",
+                "amount": "107,237.64"
+              },
+              {
+                "qty": "6",
+                "rate": "36,469.96",
+                "amount": "218,819.76"
+              },
+              {
+                "qty": "2",
+                "rate": "8,516.58",
+                "amount": "17,033.16"
+              },
+              {
+                "qty": "1",
+                "rate": "36,276.17",
+                "amount": "36,276.17"
+              },
+              {
+                "qty": "7",
+                "rate": "1,725.67",
+                "amount": "12,079.69"
+              },
+              {
+                "qty": "32",
+                "rate": "2,853.05",
+                "amount": "91,297.60"
+              }
+            ],
+            "subtotal": "482,744.02"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:47:40.044Z"
+        }
+      ]
+    },
+    "syn-inv-0134.png": {
+      "image": "fdfb3b3980c7f0ee20c0be7ab35ad4ecf1baeb7764c2a8b34f1e0990e3a2a332",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "1",
+              "rate": "8,966.54",
+              "amount": "8,966.54"
+            },
+            {
+              "qty": "3",
+              "rate": "6,600.87",
+              "amount": "19,802.61"
+            },
+            {
+              "qty": "8",
+              "rate": "7,052.78",
+              "amount": "56,422.24"
+            },
+            {
+              "qty": "3",
+              "rate": "6,965.03",
+              "amount": "20,895.09"
+            },
+            {
+              "qty": "1",
+              "rate": "8,302.12",
+              "amount": "8,302.12"
+            },
+            {
+              "qty": "3",
+              "rate": "5,613.63",
+              "amount": "16,840.89"
+            },
+            {
+              "qty": "5",
+              "rate": "24,963.30",
+              "amount": "124,816.50"
+            }
+          ],
+          "subtotal": "₹256,045.99"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "line 5",
+          "line 6",
+          "line 7",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "bf4395275b2345d9e2b8b17d474fb6aa6efc33eb35e3193ae9eb46cadb7f26ac",
+          "flags": [],
+          "at": "2026-12-28T07:47:42.329Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "1",
+                "rate": "8,966.54",
+                "amount": "8,966.54"
+              },
+              {
+                "qty": "3",
+                "rate": "6,600.87",
+                "amount": "19,802.61"
+              },
+              {
+                "qty": "8",
+                "rate": "7,052.78",
+                "amount": "56,422.24"
+              },
+              {
+                "qty": "3",
+                "rate": "6,965.03",
+                "amount": "20,895.09"
+              },
+              {
+                "qty": "1",
+                "rate": "8,302.12",
+                "amount": "8,302.12"
+              },
+              {
+                "qty": "3",
+                "rate": "5,613.63",
+                "amount": "16,840.89"
+              },
+              {
+                "qty": "5",
+                "rate": "24,963.30",
+                "amount": "124,816.50"
+              }
+            ],
+            "subtotal": "₹256,045.99"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:48:01.465Z"
+        }
+      ]
+    },
+    "syn-inv-0139.png": {
+      "image": "8b514014c2077a53fe6d8aa6ed5937840175ac712f5138350265737c32948b84",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "1",
+              "rate": "27920.66",
+              "amount": "27920.66"
+            },
+            {
+              "qty": "62",
+              "rate": "242.51",
+              "amount": "15035.62"
+            },
+            {
+              "qty": "6",
+              "rate": "7619.98",
+              "amount": "45719.88"
+            }
+          ],
+          "subtotal": "88676.16"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "b9394ceb876bf9bf4605abc1467cb7ee5d4fd9492e4f5ff9a6ae0252e0ce2ebf",
+          "flags": [],
+          "at": "2026-12-28T07:48:03.065Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "1",
+                "rate": "27920.66",
+                "amount": "27920.66"
+              },
+              {
+                "qty": "62",
+                "rate": "242.51",
+                "amount": "15035.62"
+              },
+              {
+                "qty": "6",
+                "rate": "7619.98",
+                "amount": "45719.88"
+              }
+            ],
+            "subtotal": "88676.16"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:48:13.985Z"
+        }
+      ]
+    },
+    "syn-inv-0140.png": {
+      "image": "3d1d5f0f82c27536e358562965b4693460a8d7f7fd2ac43932b7950972a6bfc7",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "69",
+              "rate": "1252.88",
+              "amount": "86448.72"
+            },
+            {
+              "qty": "119",
+              "rate": "1663.61",
+              "amount": "197969.59"
+            },
+            {
+              "qty": "2",
+              "rate": "16054.75",
+              "amount": "32109.50"
+            },
+            {
+              "qty": "3",
+              "rate": "3599.25",
+              "amount": "10797.75"
+            },
+            {
+              "qty": "8",
+              "rate": "26678.24",
+              "amount": "213425.92"
+            },
+            {
+              "qty": "35",
+              "rate": "620.67",
+              "amount": "21723.45"
+            },
+            {
+              "qty": "9",
+              "rate": "979.18",
+              "amount": "8812.62"
+            },
+            {
+              "qty": "5",
+              "rate": "17057.37",
+              "amount": "85286.85"
+            },
+            {
+              "qty": "7",
+              "rate": "13729.82",
+              "amount": "96708.74"
+            }
+          ],
+          "subtotal": "₹752,683.14"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 9",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "5283fb55165f71672c2af4d00f6790c0fa4902929e8951158fe4faabc05221bf",
+          "flags": [],
+          "at": "2026-12-28T07:48:16.508Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "69",
+                "rate": "1252.88",
+                "amount": "86448.72"
+              },
+              {
+                "qty": "119",
+                "rate": "1663.61",
+                "amount": "197969.59"
+              },
+              {
+                "qty": "2",
+                "rate": "16054.75",
+                "amount": "32109.50"
+              },
+              {
+                "qty": "3",
+                "rate": "3599.25",
+                "amount": "10797.75"
+              },
+              {
+                "qty": "8",
+                "rate": "26678.24",
+                "amount": "213425.92"
+              },
+              {
+                "qty": "35",
+                "rate": "620.67",
+                "amount": "21723.45"
+              },
+              {
+                "qty": "9",
+                "rate": "979.18",
+                "amount": "8812.62"
+              },
+              {
+                "qty": "5",
+                "rate": "17057.37",
+                "amount": "85286.85"
+              },
+              {
+                "qty": "7",
+                "rate": "13729.82",
+                "amount": "96708.74"
+              }
+            ],
+            "subtotal": "₹752,683.14"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:48:37.755Z"
+        }
+      ]
+    },
+    "syn-inv-0160.png": {
+      "image": "c3ad455f5dcdd68050e26ff07be6a190d6dfd9906ea946be015dd4abeabfe322",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "5",
+              "rate": "21,021.37",
+              "amount": "105,106.85"
+            },
+            {
+              "qty": "8",
+              "rate": "14,983.88",
+              "amount": "119,871.04"
+            },
+            {
+              "qty": "2",
+              "rate": "7,012.66",
+              "amount": "14,025.32"
+            },
+            {
+              "qty": "40",
+              "rate": "2,118.14",
+              "amount": "84,725.60"
+            },
+            {
+              "qty": "9",
+              "rate": "854.34",
+              "amount": "7,689.06"
+            },
+            {
+              "qty": "71",
+              "rate": "1,210.72",
+              "amount": "85,961.12"
+            },
+            {
+              "qty": "7",
+              "rate": "20,611.13",
+              "amount": "144,277.91"
+            },
+            {
+              "qty": "26",
+              "rate": "1,519.57",
+              "amount": "39,508.82"
+            },
+            {
+              "qty": "5",
+              "rate": "13,947.30",
+              "amount": "69,736.50"
+            },
+            {
+              "qty": "10",
+              "rate": "586.14",
+              "amount": "5,861.40"
+            }
+          ],
+          "subtotal": "₹676,763.62"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "line 5",
+          "line 6",
+          "line 7",
+          "line 8",
+          "line 9",
+          "line 10",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "a73ea9d1941fd954ad4ad2c5ee8865d4c4db357bda8e7d2ab6e0ed873275f370",
+          "flags": [],
+          "at": "2026-12-28T07:48:39.423Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "5",
+                "rate": "21,021.37",
+                "amount": "105,106.85"
+              },
+              {
+                "qty": "8",
+                "rate": "14,983.88",
+                "amount": "119,871.04"
+              },
+              {
+                "qty": "2",
+                "rate": "7,012.66",
+                "amount": "14,025.32"
+              },
+              {
+                "qty": "40",
+                "rate": "2,118.14",
+                "amount": "84,725.60"
+              },
+              {
+                "qty": "9",
+                "rate": "854.34",
+                "amount": "7,689.06"
+              },
+              {
+                "qty": "71",
+                "rate": "1,210.72",
+                "amount": "85,961.12"
+              },
+              {
+                "qty": "7",
+                "rate": "20,611.13",
+                "amount": "144,277.91"
+              },
+              {
+                "qty": "26",
+                "rate": "1,519.57",
+                "amount": "39,508.82"
+              },
+              {
+                "qty": "5",
+                "rate": "13,947.30",
+                "amount": "69,736.50"
+              },
+              {
+                "qty": "10",
+                "rate": "586.14",
+                "amount": "5,861.40"
+              }
+            ],
+            "subtotal": "₹676,763.62"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:49:03.667Z"
+        }
+      ]
+    },
+    "syn-inv-0164.png": {
+      "image": "f69b77e1dfe17acc1cb5a7889603f7000ca68bc31dd62ff3832325d49fe40b88",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "115",
+              "rate": "1333.97",
+              "amount": "153406.55"
+            },
+            {
+              "qty": "82",
+              "rate": "1316.55",
+              "amount": "107957.10"
+            },
+            {
+              "qty": "6",
+              "rate": "7391.35",
+              "amount": "44348.10"
+            },
+            {
+              "qty": "8",
+              "rate": "15277.58",
+              "amount": "122220.64"
+            },
+            {
+              "qty": "5",
+              "rate": "6803.41",
+              "amount": "34017.05"
+            },
+            {
+              "qty": "47",
+              "rate": "85.14",
+              "amount": "4001.58"
+            },
+            {
+              "qty": "3",
+              "rate": "20953.66",
+              "amount": "62860.98"
+            }
+          ],
+          "subtotal": "528812.00"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "479e04068d1afa5abe4d5f2e10398c0a6d45a30cf419174b7b931291b00366b5",
+          "flags": [],
+          "at": "2026-12-28T07:49:05.267Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "115",
+                "rate": "1333.97",
+                "amount": "153406.55"
+              },
+              {
+                "qty": "82",
+                "rate": "1316.55",
+                "amount": "107957.10"
+              },
+              {
+                "qty": "6",
+                "rate": "7391.35",
+                "amount": "44348.10"
+              },
+              {
+                "qty": "8",
+                "rate": "15277.58",
+                "amount": "122220.64"
+              },
+              {
+                "qty": "5",
+                "rate": "6803.41",
+                "amount": "34017.05"
+              },
+              {
+                "qty": "47",
+                "rate": "85.14",
+                "amount": "4001.58"
+              },
+              {
+                "qty": "3",
+                "rate": "20953.66",
+                "amount": "62860.98"
+              }
+            ],
+            "subtotal": "528812.00"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:49:22.918Z"
+        }
+      ]
+    },
+    "syn-inv-0177.png": {
+      "image": "73f5b0c71406301fa5de4c9da02f4ff563967709499752f7eb8c27f8dff92d41",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "12",
+              "rate": "1664.87",
+              "amount": "19978.44"
+            },
+            {
+              "qty": "6",
+              "rate": "5617.57",
+              "amount": "33705.42"
+            },
+            {
+              "qty": "114",
+              "rate": "1359.09",
+              "amount": "154936.26"
+            },
+            {
+              "qty": "81",
+              "rate": "3704.42",
+              "amount": "300058.02"
+            }
+          ],
+          "subtotal": "508678.14"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "dab39ce6e062feb13f122ed57a1eac343577b330a0f92e419c1628177716fe88",
+          "flags": [],
+          "at": "2026-12-28T07:49:26.508Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "12",
+                "rate": "1664.87",
+                "amount": "19978.44"
+              },
+              {
+                "qty": "6",
+                "rate": "5617.57",
+                "amount": "33705.42"
+              },
+              {
+                "qty": "114",
+                "rate": "1359.09",
+                "amount": "154936.26"
+              },
+              {
+                "qty": "81",
+                "rate": "3704.42",
+                "amount": "300058.02"
+              }
+            ],
+            "subtotal": "508678.14"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:49:39.150Z"
+        }
+      ]
+    },
+    "syn-inv-0180.png": {
+      "image": "942a2096bfba92cafaac5b20da7f0b4bdf68910603062278703a9ed7f61605e7",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "34",
+              "rate": "3476.47",
+              "amount": "118199.98"
+            },
+            {
+              "qty": "94",
+              "rate": "752.78",
+              "amount": "70761.32"
+            },
+            {
+              "qty": "83",
+              "rate": "1432.01",
+              "amount": "118856.83"
+            },
+            {
+              "qty": "8",
+              "rate": "7089.24",
+              "amount": "56713.92"
+            },
+            {
+              "qty": "114",
+              "rate": "1933.15",
+              "amount": "220379.10"
+            },
+            {
+              "qty": "108",
+              "rate": "1534.67",
+              "amount": "165744.36"
+            },
+            {
+              "qty": "39",
+              "rate": "1770.30",
+              "amount": "69041.70"
+            },
+            {
+              "qty": "7",
+              "rate": "31734.64",
+              "amount": "222142.48"
+            },
+            {
+              "qty": "111",
+              "rate": "1267.88",
+              "amount": "140734.68"
+            },
+            {
+              "qty": "4",
+              "rate": "12629.92",
+              "amount": "50519.68"
+            },
+            {
+              "qty": "1",
+              "rate": "23585.23",
+              "amount": "23585.23"
+            },
+            {
+              "qty": "3",
+              "rate": "9418.33",
+              "amount": "28254.99"
+            }
+          ],
+          "subtotal": "1284934.27"
+        },
+        "geo": {
+          "rows": 12,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "34",
+                "confidence": 0.99992
+              },
+              "rate": {
+                "value": "3476.47",
+                "confidence": 0.99852
+              },
+              "amount": {
+                "value": "118199.98",
+                "confidence": 0.99884
+              }
+            },
+            {
+              "qty": {
+                "value": "94",
+                "confidence": 0.99986
+              },
+              "rate": {
+                "value": "752.78",
+                "confidence": 0.99997
+              },
+              "amount": {
+                "value": "70761.32",
+                "confidence": 0.99595
+              }
+            },
+            {
+              "qty": {
+                "value": "83",
+                "confidence": 0.99996
+              },
+              "rate": {
+                "value": "1432.01",
+                "confidence": 0.99862
+              },
+              "amount": {
+                "value": "118856.83",
+                "confidence": 0.99623
+              }
+            },
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99929
+              },
+              "rate": {
+                "value": "7089.24",
+                "confidence": 0.99825
+              },
+              "amount": {
+                "value": "56713.92",
+                "confidence": 0.99731
+              }
+            },
+            {
+              "qty": {
+                "value": "114",
+                "confidence": 0.99985
+              },
+              "rate": {
+                "value": "1933.15",
+                "confidence": 0.99825
+              },
+              "amount": {
+                "value": "220379.10",
+                "confidence": 0.99905
+              }
+            },
+            {
+              "qty": {
+                "value": "108",
+                "confidence": 0.99979
+              },
+              "rate": {
+                "value": "1534.67",
+                "confidence": 0.99904
+              },
+              "amount": {
+                "value": "165744.36",
+                "confidence": 0.99841
+              }
+            },
+            {
+              "qty": {
+                "value": "39",
+                "confidence": 0.99992
+              },
+              "rate": {
+                "value": "1770.30",
+                "confidence": 0.99851
+              },
+              "amount": {
+                "value": "69041.70",
+                "confidence": 0.99557
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "31734.64",
+                "confidence": 0.9981
+              },
+              "amount": {
+                "value": "222142.48",
+                "confidence": 0.99798
+              }
+            },
+            {
+              "qty": {
+                "value": "111",
+                "confidence": 0.99996
+              },
+              "rate": {
+                "value": "1267.88",
+                "confidence": 0.98848
+              },
+              "amount": {
+                "value": "140734.68",
+                "confidence": 0.99784
+              }
+            },
+            {
+              "qty": {
+                "value": "4",
+                "confidence": 0.99977
+              },
+              "rate": {
+                "value": "12629.92",
+                "confidence": 0.99197
+              },
+              "amount": {
+                "value": "50519.68",
+                "confidence": 0.99722
+              }
+            },
+            {
+              "qty": {
+                "value": "1",
+                "confidence": 0.99988
+              },
+              "rate": {
+                "value": "23585.23",
+                "confidence": 0.99814
+              },
+              "amount": {
+                "value": "23585.23",
+                "confidence": 0.99735
+              }
+            },
+            {
+              "qty": {
+                "value": "3",
+                "confidence": 0.99969
+              },
+              "rate": {
+                "value": "9418.33",
+                "confidence": 0.99756
+              },
+              "amount": {
+                "value": "28254.99",
+                "confidence": 0.99837
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "bb96dfbe782516299a1f88c791c358002871d110bd461d821141b812466003a5",
+          "flags": [],
+          "at": "2026-12-28T07:49:42.205Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "34",
+                "rate": "3476.47",
+                "amount": "118199.98"
+              },
+              {
+                "qty": "94",
+                "rate": "752.78",
+                "amount": "70761.32"
+              },
+              {
+                "qty": "83",
+                "rate": "1432.01",
+                "amount": "118856.83"
+              },
+              {
+                "qty": "8",
+                "rate": "7089.24",
+                "amount": "56713.92"
+              },
+              {
+                "qty": "114",
+                "rate": "1933.15",
+                "amount": "220379.10"
+              },
+              {
+                "qty": "108",
+                "rate": "1534.67",
+                "amount": "165744.36"
+              },
+              {
+                "qty": "39",
+                "rate": "1770.30",
+                "amount": "69041.70"
+              },
+              {
+                "qty": "7",
+                "rate": "31734.64",
+                "amount": "222142.48"
+              },
+              {
+                "qty": "111",
+                "rate": "1267.88",
+                "amount": "140734.68"
+              },
+              {
+                "qty": "4",
+                "rate": "12629.92",
+                "amount": "50519.68"
+              },
+              {
+                "qty": "1",
+                "rate": "23585.23",
+                "amount": "23585.23"
+              },
+              {
+                "qty": "3",
+                "rate": "9418.33",
+                "amount": "28254.99"
+              }
+            ],
+            "subtotal": "1284934.27"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:50:08.641Z"
+        }
+      ]
+    },
+    "syn-inv-0181.png": {
+      "image": "93243ecf714642fbe6314f27b29e17a32cd722310acc443bca92845fece9a05b",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "13",
+              "rate": "218.20",
+              "amount": "2836.60"
+            },
+            {
+              "qty": "48",
+              "rate": "2474.30",
+              "amount": "118766.40"
+            }
+          ],
+          "subtotal": "121603.00"
+        },
+        "geo": {
+          "rows": 2,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "13",
+                "confidence": 0.99999
+              },
+              "rate": {
+                "value": "218.20",
+                "confidence": 0.99998
+              },
+              "amount": {
+                "value": "2836.60",
+                "confidence": 0.99989
+              }
+            },
+            {
+              "qty": {
+                "value": "48",
+                "confidence": 0.99999
+              },
+              "rate": {
+                "value": "2474.30",
+                "confidence": 0.91064
+              },
+              "amount": {
+                "value": "118766.40",
+                "confidence": 0.9999
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "a37f622cd4467e0b8e536fd71ddb30d74a5242be7b39a8f677058ed1178dd3aa",
+          "flags": [],
+          "at": "2026-12-28T07:50:11.796Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "13",
+                "rate": "218.20",
+                "amount": "2836.60"
+              },
+              {
+                "qty": "48",
+                "rate": "2474.30",
+                "amount": "118766.40"
+              }
+            ],
+            "subtotal": "121603.00"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:50:21.095Z"
+        }
+      ]
+    },
+    "syn-inv-0183.png": {
+      "image": "acc54e0853cd7067ef7d800de383845ae41fce5b3b1d8b05fc1c6f4766246c38",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "83",
+              "rate": "244.39",
+              "amount": "20,284.37"
+            }
+          ],
+          "subtotal": "20,284.37"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "54a20a709e44fee27799cd81b0ef1afda925dc5f7daa7ca38935cd081edf8475",
+          "flags": [],
+          "at": "2026-12-28T07:50:23.478Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "83",
+                "rate": "244.39",
+                "amount": "20,284.37"
+              }
+            ],
+            "subtotal": "20,284.37"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:50:31.234Z"
+        }
+      ]
+    },
+    "syn-inv-0197.png": {
+      "image": "dcb4141587c6969bed40b77c907cf7a9fad0cefcc21ca484ecd0d8f57010b3f5",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "12",
+              "rate": "626.01",
+              "amount": "7,512.12"
+            },
+            {
+              "qty": "76",
+              "rate": "165.75",
+              "amount": "12,597.00"
+            },
+            {
+              "qty": "1",
+              "rate": "11,885.87",
+              "amount": "11,885.87"
+            },
+            {
+              "qty": "61",
+              "rate": "985.18",
+              "amount": "60,095.98"
+            }
+          ],
+          "subtotal": "92,090.97"
+        },
+        "geo": {
+          "rows": null,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false
+        },
+        "calls": 1,
+        "flags": [
+          "line 1",
+          "line 2",
+          "line 3",
+          "line 4",
+          "subtotal",
+          "visible row count"
+        ],
+        "status": "Check the original invoice. The first reading is retained."
+      },
+      "log": [
+        {
+          "hash": "99b9e18e16b476c3d0195f180052be2255eca79e10028384a2f0c1f236d5c9e5",
+          "flags": [],
+          "at": "2026-12-28T07:50:33.036Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "12",
+                "rate": "626.01",
+                "amount": "7,512.12"
+              },
+              {
+                "qty": "76",
+                "rate": "165.75",
+                "amount": "12,597.00"
+              },
+              {
+                "qty": "1",
+                "rate": "11,885.87",
+                "amount": "11,885.87"
+              },
+              {
+                "qty": "61",
+                "rate": "985.18",
+                "amount": "60,095.98"
+              }
+            ],
+            "subtotal": "92,090.97"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:50:45.946Z"
+        }
+      ]
+    },
+    "syn-inv-0198.png": {
+      "image": "66bed6793cdb7735b9385fdf42dc224364eea8a3a9e9c099d5940ec8495c1e26",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "5",
+              "rate": "29252.17",
+              "amount": "146260.85"
+            },
+            {
+              "qty": "68",
+              "rate": "1387.82",
+              "amount": "94371.76"
+            },
+            {
+              "qty": "8",
+              "rate": "6740.52",
+              "amount": "53924.16"
+            },
+            {
+              "qty": "65",
+              "rate": "867.29",
+              "amount": "56373.85"
+            },
+            {
+              "qty": "7",
+              "rate": "13943.27",
+              "amount": "97602.89"
+            },
+            {
+              "qty": "5",
+              "rate": "6833.55",
+              "amount": "34167.75"
+            },
+            {
+              "qty": "84",
+              "rate": "434.32",
+              "amount": "36482.88"
+            }
+          ],
+          "subtotal": "519184.14"
+        },
+        "geo": {
+          "rows": 7,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "5",
+                "confidence": 0.99997
+              },
+              "rate": {
+                "value": "29252.17",
+                "confidence": 0.99981
+              },
+              "amount": {
+                "value": "146260.85",
+                "confidence": 0.9999
+              }
+            },
+            {
+              "qty": {
+                "value": "68",
+                "confidence": 0.99999
+              },
+              "rate": {
+                "value": "1387.82",
+                "confidence": 0.9999
+              },
+              "amount": {
+                "value": "94371.76",
+                "confidence": 0.99984
+              }
+            },
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99987
+              },
+              "rate": {
+                "value": "6740.52",
+                "confidence": 0.99983
+              },
+              "amount": {
+                "value": "53924.16",
+                "confidence": 0.99984
+              }
+            },
+            {
+              "qty": {
+                "value": "65",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "867.29",
+                "confidence": 0.99998
+              },
+              "amount": {
+                "value": "56373.85",
+                "confidence": 0.99986
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99989
+              },
+              "rate": {
+                "value": "13943.27",
+                "confidence": 0.99982
+              },
+              "amount": {
+                "value": "97602.89",
+                "confidence": 0.99987
+              }
+            },
+            {
+              "qty": {
+                "value": "5",
+                "confidence": 0.99997
+              },
+              "rate": {
+                "value": "6833.55",
+                "confidence": 0.99823
+              },
+              "amount": {
+                "value": "34167.75",
+                "confidence": 0.99983
+              }
+            },
+            {
+              "qty": {
+                "value": "84",
+                "confidence": 0.99997
+              },
+              "rate": {
+                "value": "434.32",
+                "confidence": 0.99998
+              },
+              "amount": {
+                "value": "36482.88",
+                "confidence": 0.99991
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "5a65decaad35fca1ef547c494bdce2fb6ac8d1b80b1e0332249ee1f2d86a62c0",
+          "flags": [],
+          "at": "2026-12-28T07:50:47.508Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "5",
+                "rate": "29252.17",
+                "amount": "146260.85"
+              },
+              {
+                "qty": "68",
+                "rate": "1387.82",
+                "amount": "94371.76"
+              },
+              {
+                "qty": "8",
+                "rate": "6740.52",
+                "amount": "53924.16"
+              },
+              {
+                "qty": "65",
+                "rate": "867.29",
+                "amount": "56373.85"
+              },
+              {
+                "qty": "7",
+                "rate": "13943.27",
+                "amount": "97602.89"
+              },
+              {
+                "qty": "5",
+                "rate": "6833.55",
+                "amount": "34167.75"
+              },
+              {
+                "qty": "84",
+                "rate": "434.32",
+                "amount": "36482.88"
+              }
+            ],
+            "subtotal": "519184.14"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:51:05.181Z"
+        }
+      ]
+    },
+    "syn-inv-0200.png": {
+      "image": "faaf78fc7d65b54bbd0abe6479a269e00c3358d71768136dc827ab87091d76ab",
+      "decision": {
+        "first": {
+          "lines": [
+            {
+              "qty": "18",
+              "rate": "2367.85",
+              "amount": "42621.30"
+            },
+            {
+              "qty": "8",
+              "rate": "50414.68",
+              "amount": "403317.44"
+            },
+            {
+              "qty": "5",
+              "rate": "10711.09",
+              "amount": "53555.45"
+            },
+            {
+              "qty": "86",
+              "rate": "762.45",
+              "amount": "65570.70"
+            },
+            {
+              "qty": "8",
+              "rate": "31336.34",
+              "amount": "250690.72"
+            },
+            {
+              "qty": "7",
+              "rate": "7218.11",
+              "amount": "50526.77"
+            },
+            {
+              "qty": "2",
+              "rate": "6048.84",
+              "amount": "12097.68"
+            }
+          ],
+          "subtotal": "878380.06"
+        },
+        "geo": {
+          "rows": 7,
+          "angle": 0,
+          "compact": false,
+          "processed": false,
+          "illumination": false,
+          "enlarged": false,
+          "grid": true
+        },
+        "calls": 1,
+        "flags": [],
+        "status": "Every item matched a separate reading of the printed grid. Line products and subtotal agree.",
+        "originalFlags": [
+          "visible row count"
+        ],
+        "grid": {
+          "rows": [
+            {
+              "qty": {
+                "value": "18",
+                "confidence": 0.99996
+              },
+              "rate": {
+                "value": "2367.85",
+                "confidence": 0.99898
+              },
+              "amount": {
+                "value": "42621.30",
+                "confidence": 0.98745
+              }
+            },
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99929
+              },
+              "rate": {
+                "value": "50414.68",
+                "confidence": 0.99781
+              },
+              "amount": {
+                "value": "403317.44",
+                "confidence": 0.99872
+              }
+            },
+            {
+              "qty": {
+                "value": "5",
+                "confidence": 0.99985
+              },
+              "rate": {
+                "value": "10711.09",
+                "confidence": 0.99634
+              },
+              "amount": {
+                "value": "53555.45",
+                "confidence": 0.99784
+              }
+            },
+            {
+              "qty": {
+                "value": "86",
+                "confidence": 0.99953
+              },
+              "rate": {
+                "value": "762.45",
+                "confidence": 0.99997
+              },
+              "amount": {
+                "value": "65570.70",
+                "confidence": 0.99707
+              }
+            },
+            {
+              "qty": {
+                "value": "8",
+                "confidence": 0.99929
+              },
+              "rate": {
+                "value": "31336.34",
+                "confidence": 0.99905
+              },
+              "amount": {
+                "value": "250690.72",
+                "confidence": 0.99625
+              }
+            },
+            {
+              "qty": {
+                "value": "7",
+                "confidence": 0.99994
+              },
+              "rate": {
+                "value": "7218.11",
+                "confidence": 0.99894
+              },
+              "amount": {
+                "value": "50526.77",
+                "confidence": 0.99594
+              }
+            },
+            {
+              "qty": {
+                "value": "2",
+                "confidence": 0.99995
+              },
+              "rate": {
+                "value": "6048.84",
+                "confidence": 0.99659
+              },
+              "amount": {
+                "value": "12097.68",
+                "confidence": 0.99675
+              }
+            }
+          ],
+          "headers": [
+            "qty",
+            "unitprice",
+            "amount"
+          ]
+        }
+      },
+      "log": [
+        {
+          "hash": "457c406802e0e85f0c7e7f200918f5bf405ef06b47d2e2db1565b3399ed1640d",
+          "flags": [],
+          "at": "2026-12-28T07:51:08.099Z",
+          "value": {
+            "lines": [
+              {
+                "qty": "18",
+                "rate": "2367.85",
+                "amount": "42621.30"
+              },
+              {
+                "qty": "8",
+                "rate": "50414.68",
+                "amount": "403317.44"
+              },
+              {
+                "qty": "5",
+                "rate": "10711.09",
+                "amount": "53555.45"
+              },
+              {
+                "qty": "86",
+                "rate": "762.45",
+                "amount": "65570.70"
+              },
+              {
+                "qty": "8",
+                "rate": "31336.34",
+                "amount": "250690.72"
+              },
+              {
+                "qty": "7",
+                "rate": "7218.11",
+                "amount": "50526.77"
+              },
+              {
+                "qty": "2",
+                "rate": "6048.84",
+                "amount": "12097.68"
+              }
+            ],
+            "subtotal": "878380.06"
+          },
+          "ok": true,
+          "end": "2026-12-28T07:51:25.811Z"
+        }
+      ]
+    }
+  }
+}

@@ -3,9 +3,32 @@
 
 An accounts clerk can receive a perfectly transcribed invoice that is arithmetically wrong. ConstraintAI checks both the reading and the printed bill. Each invoice gets one decision. **Accept** passes the configured checks, **review** retains a disputed reading, and **abstain** asks for a clearer copy when the first reading is unusable. Both of the latter need a person.
 
-[90-second demo](demo/ConstraintAI-Track-3.mp4) · [Two-page brief](ConstraintAI-Track-3.pdf) · [Machine-readable scores](challenge/results/hosted-summary.json)
+[90-second demo](demo/ConstraintAI-Track-3.mp4) · [Two-page brief](ConstraintAI-Track-3.pdf) · [Hosted scores](challenge/results/hosted-summary.json)
 
-## Reproduce the comparison
+## Open-weight evaluation
+
+ConstraintAI approved **19 of 95 synthetic invoices (20%)**. All 19 approvals were correct. The remaining 76 (80%) needed a person. A sample of 19 approvals cannot establish zero future risk.
+
+| Dataset or policy | Exact | Accept | Review | Abstain | Unsafe accepted | Safe among accepted | Sent to a person |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Hyperbots Extraction, INR | 17/28 | 13 | 15 | 0 | 0 | 100.0% | 53.6% |
+| Hyperbots Totals, INR | 6/7 | 0 | 7 | 0 | 0 | undefined | 100.0% |
+| JPEG and shadow stress set | 6/60 | 6 | 50 | 4 | 0 | 100.0% | 90.0% |
+| First read on all 95 | 23/95 | 91 | 0 | 4 | 68 | 25.3% | 4.2% |
+| Arithmetic only on all 95 | 23/95 | 24 | 67 | 4 | 1 | 95.8% | 74.7% |
+| ConstraintAI on all 95 | 29/95 | 19 | 72 | 4 | 0 | 100.0% | 80.0% |
+
+The [evaluated code](https://github.com/Devyl-byte/ConstraintAI/tree/f3a9e1c04905a303830ba2c3ee950d90eacfdbe7) ran Patram 1.5-7B with NF4 and FP16 on a free Tesla T4. All 22 inference files matched the upstream manifest. The three policies share the same first readings. The full pipeline used 95 local model generations and no hosted API calls. Four unusable readings stayed in the denominator as abstentions. The verifier held all 12 deliberately faulty invoices. Extraction and the stress set informed development. Totals was kept separate.
+
+Arithmetic alone correctly approved 23 of 35 public invoices. The verifier approved only 13. On the 60 stress pages arithmetic alone approved one wrong invoice. The verifier approved six correct ones. This cost five automatic approvals overall and avoided one silent error. The pooled rate depends on this mix of layouts and image damage.
+
+Run one command to verify the recorded decisions and print the [open-weight results](challenge/results/open-summary.json). For fresh generation see the GPU instructions below.
+
+~~~sh
+node challenge/evaluate.cjs replay-open
+~~~
+
+## Reproduce the hosted comparison
 
 Use Node.js 22 or later. From the repository root run this single command.
 
@@ -57,7 +80,11 @@ Each line of standard output is a JSON object. Check `disposition` first. Only a
 
 ### Recheck from pixels without fresh generation
 
-Install the Python dependencies and prepare the datasets as above, then run `node challenge/recheck.cjs`. The command reprocesses originals and allows only exact recorded image and prompt matches. Pixel processing can vary across library builds. It stops on discrepancies. For a quick test of just the included stress pages, run `node challenge/recheck.cjs stress`. Run `node --test challenge/reader.test.cjs disposition.test.cjs digits/display.test.cjs` for status and grid checks. The public image files are downloaded or rendered locally. They are excluded from the repository.
+Install the Python dependencies and prepare the datasets as above. Run `node challenge/recheck.cjs --open` for the open-weight results or `node challenge/recheck.cjs` for the hosted results. This strict check stops at the first difference in the original image, prepared input or prompt. The public image files are downloaded or rendered locally. They are excluded from this repository.
+
+**Cross-platform check.** All 95 original images matched. On Windows, all 35 public cases reproduced the prepared inputs from Colab. For 14 of 60 stress cases the encoded, preprocessed image bytes differed. To diagnose these differences, run `node challenge/recheck.cjs --open --compare-views stress`. With the original Patram responses fixed, the local verifier reproduced every decision, flag and recovered value. Fresh model outputs could change when preprocessing differs. The diagnostic reports mismatches and leaves the strict check and recorded evidence unchanged.
+
+Run `node --test challenge/reader.test.cjs challenge/recheck.test.cjs disposition.test.cjs digits/display.test.cjs` for status, replay and grid checks.
 
 ### Try the app
 
