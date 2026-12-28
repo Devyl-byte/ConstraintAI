@@ -1,0 +1,7 @@
+.env*
+.local-ocr/
+**/.work/
+__pycache__/
+benchmarks/images/
+benchmarks/totals/images/
+*.tmp

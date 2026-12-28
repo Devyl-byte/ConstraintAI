@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConstraintAI · Offline evaluation</title>
+<style>
+body{max-width:760px;padding:5vw;margin:auto;font:17px/1.6 system-ui;color:#183932;background:#f4f6f1}header{display:flex;justify-content:space-between}a{color:inherit}b{color:#8b3918}h1{font-size:clamp(30px,5vw,46px);line-height:1.12;letter-spacing:-.04em}section{background:white;padding:24px;border-radius:14px}div{height:22px;border-radius:5px;background:#eef0e8;overflow:hidden}i{display:block;height:100%;background:#ad4720}table{width:100%;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #cedbd5;padding:8px 0}td:last-child,th:last-child{text-align:right}
+</style>
+<header><a href="./index.html" id="back">← ConstraintAI</a><b>Simulation only</b></header>
+<h1>Which errors slipped through?</h1>
+<p>We tested the arithmetic rules on 80 synthetic invoices with scripted extractions. Patram was never called. The error mix was deliberately chosen to expose limitations.</p>
+<section>
+<strong>Unsafe invoices passed automatically</strong>
+<p>Accept every first read · 48 of 80</p><div><i style="width:60%"></i></div>
+<p>Apply arithmetic checks · 8 of 80</p><div><i style="width:10%"></i></div>
+<p>40 invoices went to review. Of the 40 that passed, 8 were wrong. This leaves a <b>20% error rate among accepted invoices</b> in this exercise.</p>
+</section>
+<h2>Breakdown</h2>
+<table><tr><th>Scenario</th><th>Cases</th><th>Flagged</th></tr>
+<tr><td>Correct and consistent</td><td>32</td><td>0</td></tr>
+<tr><td>Printed arithmetic error</td><td>16</td><td>16</td></tr>
+<tr><td>Wrong amount, missing quantity or wrong subtotal</td><td>24</td><td>24</td></tr>
+<tr><td>Wrong values that still balance</td><td>8</td><td>0</td></tr></table>
+<h2>Why eight escaped</h2>
+<p>If a reader changes both the quantity and the corresponding totals, the arithmetic still works. Only a comparison with the source can reveal the mistake.</p>
+<p>The simulator returns the printed values on every second read. This tests control flow only. All flagged invoices stay under review, so the improvement shown above comes entirely from the arithmetic check.</p>
+<script>if(location.protocol==='http:')document.getElementById('back').href='/'</script></html>

@@ -1,0 +1,5612 @@
+[
+  {
+    "file": "58f54cef17a8ddd9.jpg",
+    "sha256": "58f54cef17a8ddd90d6ad7e3d84cc016a6cd4b0b3f6180361453bcbb3f1141a8",
+    "group": "severe",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "23",
+          "rate": "3131.03",
+          "amount": "72013.69"
+        },
+        {
+          "qty": "206",
+          "rate": "6996.69",
+          "amount": "1441318.14"
+        },
+        {
+          "qty": "204",
+          "rate": "1980.10",
+          "amount": "403940.40"
+        },
+        {
+          "qty": "126",
+          "rate": "2067.30",
+          "amount": "260479.80"
+        },
+        {
+          "qty": "75",
+          "rate": "6978.14",
+          "amount": "523360.50"
+        },
+        {
+          "qty": "204",
+          "rate": "1980.10",
+          "amount": "403940.40"
+        },
+        {
+          "qty": "160",
+          "rate": "5737.63",
+          "amount": "918020.80"
+        },
+        {
+          "qty": "57",
+          "rate": "541.68",
+          "amount": "30875.76"
+        },
+        {
+          "qty": "80",
+          "rate": "4153.27",
+          "amount": "332261.60"
+        },
+        {
+          "qty": "12",
+          "rate": "494.99",
+          "amount": "5939.88"
+        }
+      ],
+      "subtotal": "4392150.97"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibri.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": true,
+    "repeat": true,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.1392,
+    "blur": 0.615,
+    "angle": 6.01,
+    "size": [
+      489,
+      380
+    ],
+    "compressed": true,
+    "jpeg_quality": 10,
+    "first_quality": 26
+  },
+  {
+    "file": "46be961aba1aeced.jpg",
+    "sha256": "46be961aba1aeced25bb4ba5aa1e6e3caad5fd1c2df7414c16861e74ed373699",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "172",
+          "rate": "1306.89",
+          "amount": "224785.08"
+        },
+        {
+          "qty": "19",
+          "rate": "7748.43",
+          "amount": "147220.17"
+        },
+        {
+          "qty": "87",
+          "rate": "8070.90",
+          "amount": "702168.30"
+        },
+        {
+          "qty": "53",
+          "rate": "3821.56",
+          "amount": "202542.68"
+        },
+        {
+          "qty": "22",
+          "rate": "9800.68",
+          "amount": "215614.96"
+        },
+        {
+          "qty": "87",
+          "rate": "8070.90",
+          "amount": "702168.30"
+        },
+        {
+          "qty": "157",
+          "rate": "797.73",
+          "amount": "125243.61"
+        },
+        {
+          "qty": "92",
+          "rate": "1715.87",
+          "amount": "157860.04"
+        },
+        {
+          "qty": "78",
+          "rate": "4757.18",
+          "amount": "371060.04"
+        },
+        {
+          "qty": "21",
+          "rate": "8041.75",
+          "amount": "168876.75"
+        },
+        {
+          "qty": "10",
+          "rate": "6538.83",
+          "amount": "65388.30"
+        },
+        {
+          "qty": "201",
+          "rate": "6213.30",
+          "amount": "1248873.30"
+        },
+        {
+          "qty": "148",
+          "rate": "2558.38",
+          "amount": "378640.24"
+        },
+        {
+          "qty": "195",
+          "rate": "4746.53",
+          "amount": "925573.35"
+        },
+        {
+          "qty": "67",
+          "rate": "5335.95",
+          "amount": "357508.65"
+        }
+      ],
+      "subtotal": "5993523.77"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibri.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": true,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.5588,
+    "blur": 0.6243,
+    "angle": -1.58,
+    "size": [
+      438,
+      379
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": null
+  },
+  {
+    "file": "63446107640001f2.jpg",
+    "sha256": "63446107640001f2ff6bf24b134662c6be3aa296a287e4edfc454757d22ea02e",
+    "group": "severe",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "90",
+          "rate": "2660.93",
+          "amount": "239483.70"
+        },
+        {
+          "qty": "111",
+          "rate": "2506.05",
+          "amount": "278171.55"
+        },
+        {
+          "qty": "133",
+          "rate": "4990.24",
+          "amount": "663701.92"
+        },
+        {
+          "qty": "155",
+          "rate": "7021.38",
+          "amount": "1088313.90"
+        },
+        {
+          "qty": "118",
+          "rate": "5163.84",
+          "amount": "609333.12"
+        },
+        {
+          "qty": "133",
+          "rate": "4990.24",
+          "amount": "663701.92"
+        },
+        {
+          "qty": "42",
+          "rate": "8282.01",
+          "amount": "347844.42"
+        },
+        {
+          "qty": "149",
+          "rate": "4783.18",
+          "amount": "712693.82"
+        },
+        {
+          "qty": "21",
+          "rate": "9644.47",
+          "amount": "202533.87"
+        },
+        {
+          "qty": "82",
+          "rate": "9091.67",
+          "amount": "745516.94"
+        }
+      ],
+      "subtotal": "5551395.16"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "verdana.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.1056,
+    "blur": 0.5028,
+    "angle": 3.66,
+    "size": [
+      490,
+      383
+    ],
+    "compressed": true,
+    "jpeg_quality": 10,
+    "first_quality": 32
+  },
+  {
+    "file": "67260f119adfaa52.jpg",
+    "sha256": "67260f119adfaa52ee77b16079983e0411e9de648b8ba3eabb290a94f0a93d0f",
+    "group": "severe",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "210",
+          "rate": "512.11",
+          "amount": "107543.10"
+        },
+        {
+          "qty": "152",
+          "rate": "534.64",
+          "amount": "81265.28"
+        },
+        {
+          "qty": "200",
+          "rate": "608.88",
+          "amount": "121776.00"
+        },
+        {
+          "qty": "149",
+          "rate": "3661.31",
+          "amount": "545535.19"
+        },
+        {
+          "qty": "94",
+          "rate": "7961.21",
+          "amount": "748353.74"
+        },
+        {
+          "qty": "163",
+          "rate": "6134.55",
+          "amount": "999931.65"
+        },
+        {
+          "qty": "156",
+          "rate": "3836.55",
+          "amount": "598501.80"
+        },
+        {
+          "qty": "170",
+          "rate": "9426.72",
+          "amount": "1602542.40"
+        },
+        {
+          "qty": "120",
+          "rate": "6872.45",
+          "amount": "824694.00"
+        },
+        {
+          "qty": "149",
+          "rate": "4565.33",
+          "amount": "680234.17"
+        },
+        {
+          "qty": "80",
+          "rate": "8309.90",
+          "amount": "664792.00"
+        },
+        {
+          "qty": "93",
+          "rate": "894.75",
+          "amount": "83211.75"
+        }
+      ],
+      "subtotal": "7058381.08"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "verdana.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.1066,
+    "blur": 0.6835,
+    "angle": -7.9,
+    "size": [
+      511,
+      414
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": null
+  },
+  {
+    "file": "1564f2cff70b768a.jpg",
+    "sha256": "1564f2cff70b768a805b08bee9a09d6d513d978552beef0b156d49b905d3b13b",
+    "group": "shadow",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "46",
+          "rate": "7656.29",
+          "amount": "352189.34"
+        },
+        {
+          "qty": "99",
+          "rate": "6633.55",
+          "amount": "656721.45"
+        },
+        {
+          "qty": "12",
+          "rate": "741.19",
+          "amount": "8894.28"
+        },
+        {
+          "qty": "168",
+          "rate": "8969.88",
+          "amount": "1506939.84"
+        },
+        {
+          "qty": "180",
+          "rate": "6861.67",
+          "amount": "1235100.60"
+        },
+        {
+          "qty": "115",
+          "rate": "8040.80",
+          "amount": "924692.00"
+        },
+        {
+          "qty": "93",
+          "rate": "7130.53",
+          "amount": "663139.29"
+        },
+        {
+          "qty": "32",
+          "rate": "5192.15",
+          "amount": "166148.80"
+        },
+        {
+          "qty": "199",
+          "rate": "2626.87",
+          "amount": "522747.13"
+        },
+        {
+          "qty": "187",
+          "rate": "5502.18",
+          "amount": "1028907.66"
+        }
+      ],
+      "subtotal": "7065480.39"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "patch",
+    "depth": 0.647,
+    "blur": 0.7914,
+    "angle": 2.89,
+    "size": [
+      491,
+      343
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": null
+  },
+  {
+    "file": "9cdeda23d169efc6.jpg",
+    "sha256": "9cdeda23d169efc6a750b79d64b7e407e777d825906508ef8f5203db9daa252f",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "184",
+          "rate": "7585.41",
+          "amount": "1395715.44"
+        },
+        {
+          "qty": "108",
+          "rate": "8349.68",
+          "amount": "901765.44"
+        },
+        {
+          "qty": "187",
+          "rate": "9005.31",
+          "amount": "1683992.97"
+        },
+        {
+          "qty": "82",
+          "rate": "7824.61",
+          "amount": "641618.02"
+        },
+        {
+          "qty": "144",
+          "rate": "6010.21",
+          "amount": "865470.24"
+        },
+        {
+          "qty": "16",
+          "rate": "9916.18",
+          "amount": "158658.88"
+        },
+        {
+          "qty": "34",
+          "rate": "1658.96",
+          "amount": "56404.64"
+        },
+        {
+          "qty": "152",
+          "rate": "9033.69",
+          "amount": "1373120.88"
+        },
+        {
+          "qty": "129",
+          "rate": "3674.80",
+          "amount": "474049.20"
+        }
+      ],
+      "subtotal": "7550795.71"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "times.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.6434,
+    "blur": 0.6794,
+    "angle": 1.44,
+    "size": [
+      431,
+      305
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  },
+  {
+    "file": "0351fa5317a16728.jpg",
+    "sha256": "0351fa5317a16728eedbdce012cde348f96c53776aeba277fe162743af308346",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "191",
+          "rate": "1761.38",
+          "amount": "336423.58"
+        },
+        {
+          "qty": "199",
+          "rate": "1299.98",
+          "amount": "258696.02"
+        },
+        {
+          "qty": "48",
+          "rate": "3750.80",
+          "amount": "180038.40"
+        },
+        {
+          "qty": "173",
+          "rate": "7991.26",
+          "amount": "1382487.98"
+        },
+        {
+          "qty": "78",
+          "rate": "8694.68",
+          "amount": "678185.04"
+        },
+        {
+          "qty": "48",
+          "rate": "3750.80",
+          "amount": "180038.40"
+        },
+        {
+          "qty": "21",
+          "rate": "5430.27",
+          "amount": "114035.67"
+        },
+        {
+          "qty": "148",
+          "rate": "6982.65",
+          "amount": "1033432.20"
+        },
+        {
+          "qty": "45",
+          "rate": "6511.89",
+          "amount": "293035.05"
+        },
+        {
+          "qty": "162",
+          "rate": "1675.72",
+          "amount": "271466.64"
+        }
+      ],
+      "subtotal": "4727838.98"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "verdana.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5126,
+    "blur": 0.7297,
+    "angle": -14.21,
+    "size": [
+      560,
+      443
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": 32
+  },
+  {
+    "file": "623a878c19a93ca6.jpg",
+    "sha256": "623a878c19a93ca6288ee80c64ca7b95b9790789d891543bbe46512ca0c36455",
+    "group": "shadow",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "213",
+          "rate": "2437.60",
+          "amount": "519208.80"
+        },
+        {
+          "qty": "98",
+          "rate": "4835.39",
+          "amount": "473868.22"
+        },
+        {
+          "qty": "77",
+          "rate": "6746.24",
+          "amount": "519460.48"
+        },
+        {
+          "qty": "13",
+          "rate": "7870.64",
+          "amount": "102318.32"
+        },
+        {
+          "qty": "87",
+          "rate": "8931.68",
+          "amount": "777056.16"
+        },
+        {
+          "qty": "58",
+          "rate": "125.29",
+          "amount": "7266.82"
+        },
+        {
+          "qty": "186",
+          "rate": "7766.71",
+          "amount": "1444608.06"
+        },
+        {
+          "qty": "42",
+          "rate": "9290.40",
+          "amount": "390196.80"
+        },
+        {
+          "qty": "96",
+          "rate": "9500.90",
+          "amount": "912086.40"
+        },
+        {
+          "qty": "68",
+          "rate": "8569.17",
+          "amount": "582703.56"
+        },
+        {
+          "qty": "182",
+          "rate": "2144.97",
+          "amount": "390384.54"
+        },
+        {
+          "qty": "186",
+          "rate": "3392.81",
+          "amount": "631062.66"
+        },
+        {
+          "qty": "95",
+          "rate": "1911.30",
+          "amount": "181573.50"
+        }
+      ],
+      "subtotal": "6931794.32"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "cambria.ttc",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "edge",
+    "depth": 0.5187,
+    "blur": 0.5588,
+    "angle": -6.18,
+    "size": [
+      506,
+      428
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": 31
+  },
+  {
+    "file": "f6bf251aa2c0e6fc.jpg",
+    "sha256": "f6bf251aa2c0e6fcc50e4d3ebf43682fa0b818a16a58433f91ee6cf33ed47735",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "15",
+          "rate": "1405.73",
+          "amount": "21085.95"
+        },
+        {
+          "qty": "132",
+          "rate": "7727.38",
+          "amount": "1020014.16"
+        },
+        {
+          "qty": "192",
+          "rate": "5237.26",
+          "amount": "1005553.92"
+        },
+        {
+          "qty": "95",
+          "rate": "2032.97",
+          "amount": "193132.15"
+        },
+        {
+          "qty": "211",
+          "rate": "7847.11",
+          "amount": "1655740.21"
+        },
+        {
+          "qty": "60",
+          "rate": "641.89",
+          "amount": "38513.40"
+        },
+        {
+          "qty": "27",
+          "rate": "588.59",
+          "amount": "15891.93"
+        },
+        {
+          "qty": "92",
+          "rate": "9365.09",
+          "amount": "861588.28"
+        },
+        {
+          "qty": "69",
+          "rate": "2572.16",
+          "amount": "177479.04"
+        }
+      ],
+      "subtotal": "4988999.04"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeui.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.507,
+    "blur": 0.7534,
+    "angle": 3.97,
+    "size": [
+      459,
+      316
+    ],
+    "compressed": true,
+    "jpeg_quality": 10,
+    "first_quality": 19
+  },
+  {
+    "file": "9966fec33beed021.jpg",
+    "sha256": "9966fec33beed0216eb4a98c39f419bd605361d384c0a1d23a30acfebb420377",
+    "group": "severe",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "186",
+          "rate": "6484.07",
+          "amount": "1206037.02"
+        },
+        {
+          "qty": "202",
+          "rate": "4939.35",
+          "amount": "997748.70"
+        },
+        {
+          "qty": "43",
+          "rate": "9910.30",
+          "amount": "426142.90"
+        },
+        {
+          "qty": "188",
+          "rate": "2606.39",
+          "amount": "490001.32"
+        },
+        {
+          "qty": "119",
+          "rate": "9329.75",
+          "amount": "1110240.25"
+        },
+        {
+          "qty": "189",
+          "rate": "4464.38",
+          "amount": "843767.82"
+        },
+        {
+          "qty": "140",
+          "rate": "8298.89",
+          "amount": "1161844.60"
+        },
+        {
+          "qty": "4",
+          "rate": "2879.77",
+          "amount": "11519.08"
+        },
+        {
+          "qty": "2",
+          "rate": "2161.22",
+          "amount": "4322.44"
+        }
+      ],
+      "subtotal": "6251624.13"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "trebuc.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.0702,
+    "blur": 0.5044,
+    "angle": -12.11,
+    "size": [
+      526,
+      408
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 27
+  },
+  {
+    "file": "fdd3b4845d7d83ac.jpg",
+    "sha256": "fdd3b4845d7d83ac92631bd278fdefb21982713eeb95523dd0366dbf4f2cc6ab",
+    "group": "shadow",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "184",
+          "rate": "7689.96",
+          "amount": "1414952.64"
+        },
+        {
+          "qty": "97",
+          "rate": "1671.68",
+          "amount": "162152.96"
+        },
+        {
+          "qty": "91",
+          "rate": "8390.43",
+          "amount": "763529.13"
+        },
+        {
+          "qty": "182",
+          "rate": "2134.84",
+          "amount": "388540.88"
+        },
+        {
+          "qty": "142",
+          "rate": "5150.03",
+          "amount": "731304.26"
+        },
+        {
+          "qty": "59",
+          "rate": "4228.89",
+          "amount": "249504.51"
+        },
+        {
+          "qty": "12",
+          "rate": "7461.13",
+          "amount": "89533.56"
+        },
+        {
+          "qty": "30",
+          "rate": "4798.47",
+          "amount": "143954.10"
+        },
+        {
+          "qty": "3",
+          "rate": "3385.89",
+          "amount": "10157.67"
+        },
+        {
+          "qty": "167",
+          "rate": "1642.80",
+          "amount": "274347.60"
+        }
+      ],
+      "subtotal": "4227982.31"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "segoeuib.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "edge",
+    "depth": 0.6446,
+    "blur": 0.6754,
+    "angle": -4.12,
+    "size": [
+      479,
+      370
+    ],
+    "compressed": true,
+    "jpeg_quality": 18,
+    "first_quality": 26
+  },
+  {
+    "file": "c09d229fb98c7c08.jpg",
+    "sha256": "c09d229fb98c7c087336e4cabfe910961945571807f97482ed66941914854051",
+    "group": "severe",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "133",
+          "rate": "8746.45",
+          "amount": "1163277.85"
+        },
+        {
+          "qty": "149",
+          "rate": "8300.10",
+          "amount": "1236714.90"
+        },
+        {
+          "qty": "96",
+          "rate": "9893.23",
+          "amount": "949750.08"
+        },
+        {
+          "qty": "125",
+          "rate": "7678.38",
+          "amount": "959797.50"
+        },
+        {
+          "qty": "190",
+          "rate": "7091.11",
+          "amount": "1347310.90"
+        },
+        {
+          "qty": "96",
+          "rate": "9893.23",
+          "amount": "949750.08"
+        },
+        {
+          "qty": "80",
+          "rate": "9675.52",
+          "amount": "774041.60"
+        },
+        {
+          "qty": "105",
+          "rate": "704.30",
+          "amount": "73951.50"
+        },
+        {
+          "qty": "74",
+          "rate": "6248.17",
+          "amount": "462364.58"
+        },
+        {
+          "qty": "157",
+          "rate": "9719.79",
+          "amount": "1526007.03"
+        },
+        {
+          "qty": "180",
+          "rate": "6668.68",
+          "amount": "1200362.40"
+        },
+        {
+          "qty": "172",
+          "rate": "4946.90",
+          "amount": "850866.80"
+        }
+      ],
+      "subtotal": "11494195.22"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "GOTHIC.TTF",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": true,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.1252,
+    "blur": 0.6222,
+    "angle": -7.32,
+    "size": [
+      492,
+      426
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": null
+  },
+  {
+    "file": "d5ed9b2fb7ffd74d.jpg",
+    "sha256": "d5ed9b2fb7ffd74dc11cdcdc80dccde09567f97d3f3fb76d78106ef7ecbc0517",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "147",
+          "rate": "7621.80",
+          "amount": "1120404.60"
+        },
+        {
+          "qty": "34",
+          "rate": "8099.60",
+          "amount": "275386.40"
+        },
+        {
+          "qty": "107",
+          "rate": "2305.98",
+          "amount": "246739.86"
+        },
+        {
+          "qty": "48",
+          "rate": "1980.50",
+          "amount": "95064.00"
+        },
+        {
+          "qty": "7",
+          "rate": "4177.18",
+          "amount": "29240.26"
+        },
+        {
+          "qty": "107",
+          "rate": "2305.98",
+          "amount": "246739.86"
+        },
+        {
+          "qty": "100",
+          "rate": "6711.56",
+          "amount": "671156.00"
+        },
+        {
+          "qty": "207",
+          "rate": "1798.98",
+          "amount": "372388.86"
+        },
+        {
+          "qty": "137",
+          "rate": "7375.68",
+          "amount": "1010468.16"
+        },
+        {
+          "qty": "174",
+          "rate": "1511.45",
+          "amount": "262992.30"
+        },
+        {
+          "qty": "144",
+          "rate": "1429.55",
+          "amount": "205855.40"
+        },
+        {
+          "qty": "162",
+          "rate": "4536.36",
+          "amount": "734890.32"
+        },
+        {
+          "qty": "152",
+          "rate": "7686.89",
+          "amount": "1168407.28"
+        }
+      ],
+      "subtotal": "6439733.30"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "calibrib.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.611,
+    "blur": 0.6082,
+    "angle": 1.31,
+    "size": [
+      485,
+      426
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": 22
+  },
+  {
+    "file": "e5fbf1013336802a.jpg",
+    "sha256": "e5fbf1013336802abbf943096c7461343edf0985be0f921c0fe19f2f96f65beb",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "109",
+          "rate": "902.16",
+          "amount": "98335.44"
+        },
+        {
+          "qty": "80",
+          "rate": "3685.88",
+          "amount": "294870.40"
+        },
+        {
+          "qty": "140",
+          "rate": "2742.90",
+          "amount": "384006.00"
+        },
+        {
+          "qty": "9",
+          "rate": "3808.69",
+          "amount": "34278.21"
+        },
+        {
+          "qty": "42",
+          "rate": "4660.48",
+          "amount": "195740.16"
+        },
+        {
+          "qty": "174",
+          "rate": "679.39",
+          "amount": "118213.86"
+        },
+        {
+          "qty": "188",
+          "rate": "2778.80",
+          "amount": "522414.40"
+        },
+        {
+          "qty": "140",
+          "rate": "4686.98",
+          "amount": "656177.20"
+        },
+        {
+          "qty": "32",
+          "rate": "1002.79",
+          "amount": "32089.28"
+        },
+        {
+          "qty": "186",
+          "rate": "5244.57",
+          "amount": "975490.02"
+        },
+        {
+          "qty": "114",
+          "rate": "6299.18",
+          "amount": "718106.52"
+        }
+      ],
+      "subtotal": "4029721.49"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "times.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5642,
+    "blur": 0.7373,
+    "angle": 4.02,
+    "size": [
+      474,
+      373
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": 32
+  },
+  {
+    "file": "c5189ce39a401af4.jpg",
+    "sha256": "c5189ce39a401af4b197255ecc88fc00151d3cf4e4e27f2cae8ebb2a7b7701fb",
+    "group": "shadow",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "78",
+          "rate": "1588.34",
+          "amount": "123890.52"
+        },
+        {
+          "qty": "198",
+          "rate": "7666.68",
+          "amount": "1518002.64"
+        },
+        {
+          "qty": "115",
+          "rate": "3379.96",
+          "amount": "388695.40"
+        },
+        {
+          "qty": "31",
+          "rate": "8920.71",
+          "amount": "276542.01"
+        },
+        {
+          "qty": "136",
+          "rate": "1960.23",
+          "amount": "266591.28"
+        },
+        {
+          "qty": "142",
+          "rate": "4881.18",
+          "amount": "693127.56"
+        },
+        {
+          "qty": "209",
+          "rate": "466.35",
+          "amount": "97467.15"
+        },
+        {
+          "qty": "97",
+          "rate": "8108.56",
+          "amount": "786530.32"
+        },
+        {
+          "qty": "107",
+          "rate": "691.23",
+          "amount": "73961.61"
+        },
+        {
+          "qty": "119",
+          "rate": "5823.38",
+          "amount": "692982.22"
+        },
+        {
+          "qty": "206",
+          "rate": "2592.82",
+          "amount": "534120.92"
+        },
+        {
+          "qty": "207",
+          "rate": "5126.48",
+          "amount": "1061181.36"
+        }
+      ],
+      "subtotal": "6513092.99"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "CENTURY.TTF",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "edge",
+    "depth": 0.5054,
+    "blur": 0.5868,
+    "angle": -3.71,
+    "size": [
+      483,
+      405
+    ],
+    "compressed": true,
+    "jpeg_quality": 18,
+    "first_quality": null
+  },
+  {
+    "file": "915cf3d51553e952.jpg",
+    "sha256": "915cf3d51553e9522b6bcf62838e9f9df44aeb63d761b5f9fad294f4fe29ca86",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "126",
+          "rate": "3900.60",
+          "amount": "491475.60"
+        },
+        {
+          "qty": "134",
+          "rate": "7428.29",
+          "amount": "995390.86"
+        },
+        {
+          "qty": "134",
+          "rate": "8180.62",
+          "amount": "1096203.08"
+        },
+        {
+          "qty": "83",
+          "rate": "2397.24",
+          "amount": "198970.92"
+        },
+        {
+          "qty": "175",
+          "rate": "6259.55",
+          "amount": "1095421.25"
+        },
+        {
+          "qty": "40",
+          "rate": "5196.45",
+          "amount": "207858.00"
+        },
+        {
+          "qty": "139",
+          "rate": "1029.07",
+          "amount": "143040.73"
+        },
+        {
+          "qty": "162",
+          "rate": "6188.80",
+          "amount": "1002585.60"
+        },
+        {
+          "qty": "44",
+          "rate": "1878.90",
+          "amount": "82671.60"
+        }
+      ],
+      "subtotal": "5313617.64"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "tahoma.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.6214,
+    "blur": 0.6529,
+    "angle": -7.39,
+    "size": [
+      466,
+      326
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 19
+  },
+  {
+    "file": "a1fc08aded06a352.jpg",
+    "sha256": "a1fc08aded06a352769a011302c3c3d91b821009a414c9b9da6df0fd32c31a0a",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "139",
+          "rate": "594.10",
+          "amount": "82579.90"
+        },
+        {
+          "qty": "137",
+          "rate": "8563.24",
+          "amount": "1173163.88"
+        },
+        {
+          "qty": "197",
+          "rate": "2880.88",
+          "amount": "567533.36"
+        },
+        {
+          "qty": "211",
+          "rate": "9543.79",
+          "amount": "2013739.69"
+        },
+        {
+          "qty": "13",
+          "rate": "6971.58",
+          "amount": "90630.54"
+        },
+        {
+          "qty": "100",
+          "rate": "49.13",
+          "amount": "4913.00"
+        },
+        {
+          "qty": "213",
+          "rate": "3284.80",
+          "amount": "699662.40"
+        },
+        {
+          "qty": "68",
+          "rate": "9655.21",
+          "amount": "656554.28"
+        },
+        {
+          "qty": "13",
+          "rate": "8333.61",
+          "amount": "108336.93"
+        },
+        {
+          "qty": "96",
+          "rate": "305.24",
+          "amount": "29303.04"
+        },
+        {
+          "qty": "216",
+          "rate": "5475.90",
+          "amount": "1182794.40"
+        },
+        {
+          "qty": "69",
+          "rate": "2176.65",
+          "amount": "150188.85"
+        },
+        {
+          "qty": "2",
+          "rate": "5154.28",
+          "amount": "10308.56"
+        },
+        {
+          "qty": "162",
+          "rate": "924.92",
+          "amount": "149837.04"
+        }
+      ],
+      "subtotal": "6919545.87"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeui.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5414,
+    "blur": 0.5217,
+    "angle": -5.79,
+    "size": [
+      484,
+      426
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": null
+  },
+  {
+    "file": "d91e74b8c9bb8add.jpg",
+    "sha256": "d91e74b8c9bb8add5bb86f1e433077d1efaeef983d5b0280ea8c67cf3c52371f",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "209",
+          "rate": "5993.60",
+          "amount": "1252662.40"
+        },
+        {
+          "qty": "137",
+          "rate": "5992.75",
+          "amount": "821006.75"
+        },
+        {
+          "qty": "171",
+          "rate": "5879.52",
+          "amount": "1005397.92"
+        },
+        {
+          "qty": "196",
+          "rate": "8780.61",
+          "amount": "1720999.56"
+        },
+        {
+          "qty": "85",
+          "rate": "4087.88",
+          "amount": "347469.80"
+        },
+        {
+          "qty": "19",
+          "rate": "9521.64",
+          "amount": "180911.16"
+        },
+        {
+          "qty": "147",
+          "rate": "2131.46",
+          "amount": "313324.62"
+        },
+        {
+          "qty": "34",
+          "rate": "8847.41",
+          "amount": "300811.94"
+        },
+        {
+          "qty": "86",
+          "rate": "3902.60",
+          "amount": "335623.60"
+        },
+        {
+          "qty": "144",
+          "rate": "3857.23",
+          "amount": "555441.12"
+        },
+        {
+          "qty": "52",
+          "rate": "115.16",
+          "amount": "5988.32"
+        },
+        {
+          "qty": "24",
+          "rate": "4093.66",
+          "amount": "98247.84"
+        },
+        {
+          "qty": "109",
+          "rate": "4848.30",
+          "amount": "528464.70"
+        }
+      ],
+      "subtotal": "7466349.73"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "cambria.ttc",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6104,
+    "blur": 0.4735,
+    "angle": 6.21,
+    "size": [
+      492,
+      442
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": null
+  },
+  {
+    "file": "0c3732104c4806d2.jpg",
+    "sha256": "0c3732104c4806d2cade9da352c0fa0e07ba7a32ae873e4062767bba5ff5e248",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "44",
+          "rate": "6246.88",
+          "amount": "274862.72"
+        },
+        {
+          "qty": "29",
+          "rate": "3020.50",
+          "amount": "87594.50"
+        },
+        {
+          "qty": "171",
+          "rate": "89.56",
+          "amount": "15314.76"
+        },
+        {
+          "qty": "192",
+          "rate": "7530.56",
+          "amount": "1445867.52"
+        },
+        {
+          "qty": "50",
+          "rate": "3154.68",
+          "amount": "157734.00"
+        },
+        {
+          "qty": "190",
+          "rate": "8322.91",
+          "amount": "1581352.90"
+        },
+        {
+          "qty": "146",
+          "rate": "6336.27",
+          "amount": "925095.42"
+        },
+        {
+          "qty": "71",
+          "rate": "5819.83",
+          "amount": "413207.93"
+        },
+        {
+          "qty": "171",
+          "rate": "312.68",
+          "amount": "53468.28"
+        },
+        {
+          "qty": "6",
+          "rate": "1931.27",
+          "amount": "11587.62"
+        },
+        {
+          "qty": "16",
+          "rate": "643.54",
+          "amount": "10296.64"
+        }
+      ],
+      "subtotal": "4976382.29"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibrib.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.607,
+    "blur": 0.742,
+    "angle": 15.32,
+    "size": [
+      570,
+      480
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  },
+  {
+    "file": "dd6e36c2d980a8d0.jpg",
+    "sha256": "dd6e36c2d980a8d0c7988633e05f682051e50357a0ea8b0e4b6430cc41f257d8",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "57",
+          "rate": "5881.47",
+          "amount": "335243.79"
+        },
+        {
+          "qty": "62",
+          "rate": "8811.89",
+          "amount": "546337.18"
+        },
+        {
+          "qty": "120",
+          "rate": "8937.04",
+          "amount": "1072444.80"
+        },
+        {
+          "qty": "149",
+          "rate": "7149.46",
+          "amount": "1065269.54"
+        },
+        {
+          "qty": "210",
+          "rate": "7072.10",
+          "amount": "1485141.00"
+        },
+        {
+          "qty": "49",
+          "rate": "3252.68",
+          "amount": "159381.32"
+        },
+        {
+          "qty": "149",
+          "rate": "4332.56",
+          "amount": "645551.44"
+        },
+        {
+          "qty": "75",
+          "rate": "9748.81",
+          "amount": "731160.75"
+        },
+        {
+          "qty": "15",
+          "rate": "2136.40",
+          "amount": "32046.00"
+        }
+      ],
+      "subtotal": "6072575.82"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "tahoma.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5397,
+    "blur": 0.7417,
+    "angle": 2.34,
+    "size": [
+      459,
+      319
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 24
+  },
+  {
+    "file": "1d7b609740eb8f9f.jpg",
+    "sha256": "1d7b609740eb8f9f821503623c3b8d93bd04fbee4da11c8deaed6ffeb30c8b27",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "17",
+          "rate": "1971.13",
+          "amount": "33509.21"
+        },
+        {
+          "qty": "92",
+          "rate": "3919.89",
+          "amount": "360629.88"
+        },
+        {
+          "qty": "81",
+          "rate": "6843.45",
+          "amount": "554319.45"
+        },
+        {
+          "qty": "5",
+          "rate": "6804.27",
+          "amount": "34021.35"
+        },
+        {
+          "qty": "209",
+          "rate": "2543.68",
+          "amount": "531629.12"
+        },
+        {
+          "qty": "120",
+          "rate": "6293.55",
+          "amount": "755226.00"
+        },
+        {
+          "qty": "51",
+          "rate": "3900.44",
+          "amount": "198922.44"
+        },
+        {
+          "qty": "189",
+          "rate": "9390.40",
+          "amount": "1774785.60"
+        },
+        {
+          "qty": "202",
+          "rate": "2681.90",
+          "amount": "541743.80"
+        },
+        {
+          "qty": "109",
+          "rate": "3032.55",
+          "amount": "330547.95"
+        },
+        {
+          "qty": "193",
+          "rate": "7660.36",
+          "amount": "1478449.48"
+        }
+      ],
+      "subtotal": "6593784.28"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeui.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5108,
+    "blur": 0.5447,
+    "angle": 1.35,
+    "size": [
+      447,
+      337
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": 33
+  },
+  {
+    "file": "0f33b2cb7f01c59f.jpg",
+    "sha256": "0f33b2cb7f01c59f024c99fa679b9162297d8b02cfd2008e5954f0e54a4ccee1",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "216",
+          "rate": "4136.26",
+          "amount": "893432.16"
+        },
+        {
+          "qty": "33",
+          "rate": "5186.68",
+          "amount": "171160.44"
+        },
+        {
+          "qty": "112",
+          "rate": "3840.77",
+          "amount": "430166.24"
+        },
+        {
+          "qty": "115",
+          "rate": "239.58",
+          "amount": "27551.70"
+        },
+        {
+          "qty": "75",
+          "rate": "2391.28",
+          "amount": "179346.00"
+        },
+        {
+          "qty": "126",
+          "rate": "2302.88",
+          "amount": "290162.88"
+        },
+        {
+          "qty": "64",
+          "rate": "269.02",
+          "amount": "17217.28"
+        },
+        {
+          "qty": "154",
+          "rate": "2113.72",
+          "amount": "325512.88"
+        },
+        {
+          "qty": "149",
+          "rate": "3154.62",
+          "amount": "470038.38"
+        },
+        {
+          "qty": "165",
+          "rate": "8114.38",
+          "amount": "1338872.70"
+        },
+        {
+          "qty": "177",
+          "rate": "1896.79",
+          "amount": "335731.83"
+        },
+        {
+          "qty": "145",
+          "rate": "6331.35",
+          "amount": "918045.75"
+        },
+        {
+          "qty": "124",
+          "rate": "1838.35",
+          "amount": "227955.40"
+        },
+        {
+          "qty": "54",
+          "rate": "4637.18",
+          "amount": "250407.72"
+        },
+        {
+          "qty": "122",
+          "rate": "2746.77",
+          "amount": "335105.94"
+        }
+      ],
+      "subtotal": "6210707.30"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "cambria.ttc",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 24,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5935,
+    "blur": 0.6758,
+    "angle": -1.64,
+    "size": [
+      439,
+      386
+    ],
+    "compressed": true,
+    "jpeg_quality": 10,
+    "first_quality": 30
+  },
+  {
+    "file": "04862f0d26fbdc2f.jpg",
+    "sha256": "04862f0d26fbdc2fd93a0e420248f47a1a9a4ce846492016b45ee2d727894090",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "58",
+          "rate": "3036.78",
+          "amount": "176133.24"
+        },
+        {
+          "qty": "205",
+          "rate": "7261.09",
+          "amount": "1488523.45"
+        },
+        {
+          "qty": "68",
+          "rate": "1459.92",
+          "amount": "99274.56"
+        },
+        {
+          "qty": "153",
+          "rate": "1039.30",
+          "amount": "159012.90"
+        },
+        {
+          "qty": "77",
+          "rate": "5091.96",
+          "amount": "392080.92"
+        },
+        {
+          "qty": "68",
+          "rate": "1459.92",
+          "amount": "99274.56"
+        },
+        {
+          "qty": "85",
+          "rate": "4274.24",
+          "amount": "363310.40"
+        },
+        {
+          "qty": "61",
+          "rate": "3137.89",
+          "amount": "191411.34"
+        },
+        {
+          "qty": "89",
+          "rate": "1271.91",
+          "amount": "113199.99"
+        },
+        {
+          "qty": "32",
+          "rate": "7824.24",
+          "amount": "250375.68"
+        },
+        {
+          "qty": "65",
+          "rate": "654.25",
+          "amount": "42526.25"
+        },
+        {
+          "qty": "37",
+          "rate": "20.68",
+          "amount": "765.16"
+        },
+        {
+          "qty": "31",
+          "rate": "6361.20",
+          "amount": "197197.20"
+        },
+        {
+          "qty": "11",
+          "rate": "7430.99",
+          "amount": "81740.89"
+        },
+        {
+          "qty": "78",
+          "rate": "7461.30",
+          "amount": "581981.40"
+        }
+      ],
+      "subtotal": "4236807.94"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "verdana.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6067,
+    "blur": 0.673,
+    "angle": -1.45,
+    "size": [
+      467,
+      388
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": 20
+  },
+  {
+    "file": "2e37bc65a298e9aa.jpg",
+    "sha256": "2e37bc65a298e9aa63e71624e01a6833fe855086b10686b2bcf5f30edb22734f",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "187",
+          "rate": "5233.61",
+          "amount": "978685.07"
+        },
+        {
+          "qty": "73",
+          "rate": "7977.18",
+          "amount": "582334.14"
+        },
+        {
+          "qty": "106",
+          "rate": "8067.59",
+          "amount": "855164.54"
+        },
+        {
+          "qty": "209",
+          "rate": "7938.08",
+          "amount": "1659058.72"
+        },
+        {
+          "qty": "107",
+          "rate": "6745.88",
+          "amount": "721809.16"
+        },
+        {
+          "qty": "3",
+          "rate": "999.80",
+          "amount": "2999.40"
+        },
+        {
+          "qty": "123",
+          "rate": "2390.62",
+          "amount": "294046.26"
+        },
+        {
+          "qty": "117",
+          "rate": "3086.72",
+          "amount": "361146.24"
+        },
+        {
+          "qty": "99",
+          "rate": "5978.28",
+          "amount": "591849.72"
+        },
+        {
+          "qty": "61",
+          "rate": "491.55",
+          "amount": "29984.55"
+        },
+        {
+          "qty": "136",
+          "rate": "7413.67",
+          "amount": "1008259.12"
+        },
+        {
+          "qty": "28",
+          "rate": "7133.70",
+          "amount": "199743.60"
+        },
+        {
+          "qty": "213",
+          "rate": "6728.49",
+          "amount": "1433168.37"
+        }
+      ],
+      "subtotal": "8718248.89"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5032,
+    "blur": 0.5088,
+    "angle": -4.11,
+    "size": [
+      489,
+      426
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  },
+  {
+    "file": "ec2b2bd614c66c41.jpg",
+    "sha256": "ec2b2bd614c66c4186a05a8ad0124c6a048b025e208139d67d56294afa248b69",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "130",
+          "rate": "4591.81",
+          "amount": "596935.30"
+        },
+        {
+          "qty": "76",
+          "rate": "7096.88",
+          "amount": "539362.88"
+        },
+        {
+          "qty": "76",
+          "rate": "7201.61",
+          "amount": "547322.36"
+        },
+        {
+          "qty": "210",
+          "rate": "9402.42",
+          "amount": "1974508.20"
+        },
+        {
+          "qty": "68",
+          "rate": "1193.47",
+          "amount": "81155.96"
+        },
+        {
+          "qty": "56",
+          "rate": "6124.18",
+          "amount": "342954.08"
+        },
+        {
+          "qty": "81",
+          "rate": "4827.51",
+          "amount": "391028.31"
+        },
+        {
+          "qty": "91",
+          "rate": "7346.06",
+          "amount": "668491.46"
+        },
+        {
+          "qty": "96",
+          "rate": "3316.51",
+          "amount": "318384.96"
+        },
+        {
+          "qty": "200",
+          "rate": "2020.60",
+          "amount": "404120.00"
+        },
+        {
+          "qty": "14",
+          "rate": "4021.38",
+          "amount": "56299.32"
+        },
+        {
+          "qty": "90",
+          "rate": "9251.67",
+          "amount": "832650.30"
+        },
+        {
+          "qty": "142",
+          "rate": "3048.27",
+          "amount": "432854.34"
+        },
+        {
+          "qty": "109",
+          "rate": "300.18",
+          "amount": "32719.62"
+        },
+        {
+          "qty": "179",
+          "rate": "5503.98",
+          "amount": "985212.42"
+        }
+      ],
+      "subtotal": "8203999.51"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "trebuc.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.4887,
+    "blur": 0.7841,
+    "angle": 1.4,
+    "size": [
+      483,
+      424
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": 30
+  },
+  {
+    "file": "cbb2a334fa524ba0.jpg",
+    "sha256": "cbb2a334fa524ba0b79a64e192f9d81c42c59c633008d5231a88f74f1675e1f8",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "88",
+          "rate": "4811.64",
+          "amount": "423424.32"
+        },
+        {
+          "qty": "117",
+          "rate": "1132.90",
+          "amount": "132549.30"
+        },
+        {
+          "qty": "27",
+          "rate": "8102.25",
+          "amount": "218760.75"
+        },
+        {
+          "qty": "208",
+          "rate": "7009.39",
+          "amount": "1457953.12"
+        },
+        {
+          "qty": "28",
+          "rate": "5955.19",
+          "amount": "166745.32"
+        },
+        {
+          "qty": "78",
+          "rate": "1121.38",
+          "amount": "87467.64"
+        },
+        {
+          "qty": "112",
+          "rate": "8915.88",
+          "amount": "998578.56"
+        },
+        {
+          "qty": "214",
+          "rate": "213.74",
+          "amount": "45740.36"
+        },
+        {
+          "qty": "73",
+          "rate": "8725.62",
+          "amount": "636970.26"
+        },
+        {
+          "qty": "43",
+          "rate": "6738.18",
+          "amount": "289741.94"
+        },
+        {
+          "qty": "48",
+          "rate": "9032.93",
+          "amount": "433580.64"
+        },
+        {
+          "qty": "16",
+          "rate": "4688.31",
+          "amount": "75012.96"
+        }
+      ],
+      "subtotal": "4966525.17"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "CENTURY.TTF",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.5021,
+    "blur": 0.6745,
+    "angle": 1.39,
+    "size": [
+      468,
+      381
+    ],
+    "compressed": true,
+    "jpeg_quality": 14,
+    "first_quality": 29
+  },
+  {
+    "file": "f1ccb2c311bb8da3.jpg",
+    "sha256": "f1ccb2c311bb8da3d957072dc2be347103ec8c697f8bc4d3ee7949c154783f6b",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "157",
+          "rate": "9860.02",
+          "amount": "1548023.14"
+        },
+        {
+          "qty": "62",
+          "rate": "1649.92",
+          "amount": "102295.04"
+        },
+        {
+          "qty": "182",
+          "rate": "4995.38",
+          "amount": "909159.16"
+        },
+        {
+          "qty": "187",
+          "rate": "9380.88",
+          "amount": "1754224.56"
+        },
+        {
+          "qty": "41",
+          "rate": "2004.81",
+          "amount": "82197.21"
+        },
+        {
+          "qty": "182",
+          "rate": "4995.38",
+          "amount": "909159.16"
+        },
+        {
+          "qty": "35",
+          "rate": "361.50",
+          "amount": "12652.50"
+        },
+        {
+          "qty": "144",
+          "rate": "2811.80",
+          "amount": "404899.20"
+        },
+        {
+          "qty": "25",
+          "rate": "4926.62",
+          "amount": "123165.50"
+        },
+        {
+          "qty": "53",
+          "rate": "6144.04",
+          "amount": "325634.12"
+        },
+        {
+          "qty": "211",
+          "rate": "2229.16",
+          "amount": "470352.76"
+        }
+      ],
+      "subtotal": "6641762.35"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeuib.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.6349,
+    "blur": 0.6696,
+    "angle": -7.55,
+    "size": [
+      462,
+      361
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 25
+  },
+  {
+    "file": "76fec1b38c27a9f1.jpg",
+    "sha256": "76fec1b38c27a9f117b2a5022751b3049484b96cbc3e7b6baa54c8354df08d3d",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "181",
+          "rate": "8196.22",
+          "amount": "1483515.82"
+        },
+        {
+          "qty": "163",
+          "rate": "4679.13",
+          "amount": "762698.19"
+        },
+        {
+          "qty": "200",
+          "rate": "3072.70",
+          "amount": "614540.00"
+        },
+        {
+          "qty": "31",
+          "rate": "9427.80",
+          "amount": "292261.80"
+        },
+        {
+          "qty": "167",
+          "rate": "4100.74",
+          "amount": "684823.58"
+        },
+        {
+          "qty": "200",
+          "rate": "3072.70",
+          "amount": "614540.00"
+        },
+        {
+          "qty": "131",
+          "rate": "5328.69",
+          "amount": "698058.39"
+        },
+        {
+          "qty": "154",
+          "rate": "8660.38",
+          "amount": "1333698.52"
+        },
+        {
+          "qty": "102",
+          "rate": "7105.61",
+          "amount": "724772.22"
+        },
+        {
+          "qty": "117",
+          "rate": "315.16",
+          "amount": "36873.72"
+        },
+        {
+          "qty": "24",
+          "rate": "2313.02",
+          "amount": "55512.48"
+        },
+        {
+          "qty": "107",
+          "rate": "5650.60",
+          "amount": "604614.20"
+        }
+      ],
+      "subtotal": "7905908.92"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "Candarab.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5602,
+    "blur": 0.7431,
+    "angle": 5.06,
+    "size": [
+      497,
+      404
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": 30
+  },
+  {
+    "file": "192d41750f8a9b39.jpg",
+    "sha256": "192d41750f8a9b39ecba31cb6807546c9ecab9b36e29929f29e394ac08cd6110",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "150",
+          "rate": "6142.60",
+          "amount": "921390.00"
+        },
+        {
+          "qty": "72",
+          "rate": "1943.68",
+          "amount": "139944.96"
+        },
+        {
+          "qty": "61",
+          "rate": "2244.66",
+          "amount": "136924.26"
+        },
+        {
+          "qty": "165",
+          "rate": "393.95",
+          "amount": "65001.75"
+        },
+        {
+          "qty": "82",
+          "rate": "1429.88",
+          "amount": "117250.16"
+        },
+        {
+          "qty": "111",
+          "rate": "9155.23",
+          "amount": "1016230.53"
+        },
+        {
+          "qty": "128",
+          "rate": "1191.16",
+          "amount": "152468.48"
+        },
+        {
+          "qty": "181",
+          "rate": "5058.55",
+          "amount": "915597.55"
+        },
+        {
+          "qty": "208",
+          "rate": "1297.38",
+          "amount": "269855.04"
+        }
+      ],
+      "subtotal": "3734662.73"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.4918,
+    "blur": 0.5001,
+    "angle": 1.65,
+    "size": [
+      436,
+      282
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 23
+  },
+  {
+    "file": "f1c197fc82364148.jpg",
+    "sha256": "f1c197fc8236414896377a3b244c740cdc964243dc7eb2b51c25f4723aba60a2",
+    "group": "severe",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "12",
+          "rate": "2932.33",
+          "amount": "35187.96"
+        },
+        {
+          "qty": "138",
+          "rate": "1589.39",
+          "amount": "219335.82"
+        },
+        {
+          "qty": "44",
+          "rate": "8025.30",
+          "amount": "353113.20"
+        },
+        {
+          "qty": "30",
+          "rate": "8482.06",
+          "amount": "254461.80"
+        },
+        {
+          "qty": "124",
+          "rate": "8086.68",
+          "amount": "1002748.32"
+        },
+        {
+          "qty": "72",
+          "rate": "1112.46",
+          "amount": "80097.12"
+        },
+        {
+          "qty": "14",
+          "rate": "7217.80",
+          "amount": "101049.20"
+        },
+        {
+          "qty": "11",
+          "rate": "6865.37",
+          "amount": "75519.07"
+        },
+        {
+          "qty": "126",
+          "rate": "6258.61",
+          "amount": "788584.86"
+        },
+        {
+          "qty": "127",
+          "rate": "8943.93",
+          "amount": "1135879.11"
+        },
+        {
+          "qty": "44",
+          "rate": "7283.89",
+          "amount": "320491.16"
+        },
+        {
+          "qty": "93",
+          "rate": "6203.43",
+          "amount": "576918.99"
+        }
+      ],
+      "subtotal": "4943386.61"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeui.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.1853,
+    "blur": 0.6423,
+    "angle": 10.66,
+    "size": [
+      496,
+      417
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": 28
+  },
+  {
+    "file": "7a0d58efd100a149.jpg",
+    "sha256": "7a0d58efd100a1490eadcd8362d2472514d95d0c8d48ed58e77bfecb776971cc",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "14",
+          "rate": "4142.86",
+          "amount": "58000.04"
+        },
+        {
+          "qty": "140",
+          "rate": "3601.65",
+          "amount": "504231.00"
+        },
+        {
+          "qty": "190",
+          "rate": "4153.23",
+          "amount": "789113.70"
+        },
+        {
+          "qty": "88",
+          "rate": "4690.55",
+          "amount": "412768.40"
+        },
+        {
+          "qty": "200",
+          "rate": "9892.83",
+          "amount": "1978566.00"
+        },
+        {
+          "qty": "190",
+          "rate": "4153.23",
+          "amount": "789113.70"
+        },
+        {
+          "qty": "135",
+          "rate": "5660.34",
+          "amount": "764145.90"
+        },
+        {
+          "qty": "37",
+          "rate": "5943.18",
+          "amount": "219897.66"
+        },
+        {
+          "qty": "133",
+          "rate": "9658.81",
+          "amount": "1284621.73"
+        },
+        {
+          "qty": "155",
+          "rate": "8524.25",
+          "amount": "1321258.75"
+        },
+        {
+          "qty": "162",
+          "rate": "6306.58",
+          "amount": "1021665.96"
+        },
+        {
+          "qty": "120",
+          "rate": "4890.90",
+          "amount": "586908.00"
+        }
+      ],
+      "subtotal": "9730290.84"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibri.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.6206,
+    "blur": 0.5601,
+    "angle": 4.3,
+    "size": [
+      460,
+      391
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": null
+  },
+  {
+    "file": "cab2ee790d8e3fb4.jpg",
+    "sha256": "cab2ee790d8e3fb4c0afe1a75b81522403f5f50b1d79c7662605334b3937de82",
+    "group": "shadow",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "184",
+          "rate": "2871.74",
+          "amount": "528400.16"
+        },
+        {
+          "qty": "184",
+          "rate": "8338.88",
+          "amount": "1534353.92"
+        },
+        {
+          "qty": "155",
+          "rate": "743.13",
+          "amount": "115185.15"
+        },
+        {
+          "qty": "215",
+          "rate": "2079.73",
+          "amount": "447141.95"
+        },
+        {
+          "qty": "66",
+          "rate": "9789.60",
+          "amount": "646113.60"
+        },
+        {
+          "qty": "80",
+          "rate": "9864.68",
+          "amount": "789174.40"
+        },
+        {
+          "qty": "29",
+          "rate": "1423.86",
+          "amount": "41291.94"
+        },
+        {
+          "qty": "182",
+          "rate": "4436.99",
+          "amount": "807532.18"
+        },
+        {
+          "qty": "188",
+          "rate": "4168.53",
+          "amount": "783683.64"
+        },
+        {
+          "qty": "89",
+          "rate": "6393.68",
+          "amount": "569037.52"
+        },
+        {
+          "qty": "146",
+          "rate": "7222.79",
+          "amount": "1054527.34"
+        }
+      ],
+      "subtotal": "7316441.80"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeui.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "patch",
+    "depth": 0.4878,
+    "blur": 0.527,
+    "angle": -6.48,
+    "size": [
+      499,
+      401
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": 19
+  },
+  {
+    "file": "9fac853022fef032.jpg",
+    "sha256": "9fac853022fef032b5d6dc9252d18fbcab95becbdbb54685551a74bf95732cf7",
+    "group": "severe",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "68",
+          "rate": "761.55",
+          "amount": "51785.40"
+        },
+        {
+          "qty": "159",
+          "rate": "4789.72",
+          "amount": "761565.48"
+        },
+        {
+          "qty": "144",
+          "rate": "8439.31",
+          "amount": "1215260.64"
+        },
+        {
+          "qty": "127",
+          "rate": "1375.31",
+          "amount": "174664.37"
+        },
+        {
+          "qty": "18",
+          "rate": "6668.80",
+          "amount": "120038.40"
+        },
+        {
+          "qty": "168",
+          "rate": "9836.51",
+          "amount": "1652533.68"
+        },
+        {
+          "qty": "95",
+          "rate": "6536.64",
+          "amount": "620980.80"
+        },
+        {
+          "qty": "120",
+          "rate": "1591.36",
+          "amount": "190963.20"
+        },
+        {
+          "qty": "122",
+          "rate": "2144.30",
+          "amount": "261604.60"
+        },
+        {
+          "qty": "200",
+          "rate": "8176.74",
+          "amount": "1635348.00"
+        },
+        {
+          "qty": "60",
+          "rate": "2899.85",
+          "amount": "173991.00"
+        },
+        {
+          "qty": "23",
+          "rate": "2051.27",
+          "amount": "47179.21"
+        },
+        {
+          "qty": "2",
+          "rate": "2404.90",
+          "amount": "4809.80"
+        }
+      ],
+      "subtotal": "6910724.58"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibri.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.137,
+    "blur": 0.7746,
+    "angle": -5.09,
+    "size": [
+      515,
+      480
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 29
+  },
+  {
+    "file": "0a1cacf61db6c99c.jpg",
+    "sha256": "0a1cacf61db6c99c8206f8e2c44396c3246101e4d7eda88309b4e0e7738a5dd7",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "176",
+          "rate": "7303.89",
+          "amount": "1285484.64"
+        },
+        {
+          "qty": "36",
+          "rate": "2513.23",
+          "amount": "90476.28"
+        },
+        {
+          "qty": "172",
+          "rate": "25.92",
+          "amount": "4458.24"
+        },
+        {
+          "qty": "71",
+          "rate": "9832.28",
+          "amount": "698091.88"
+        },
+        {
+          "qty": "12",
+          "rate": "7266.60",
+          "amount": "87199.20"
+        },
+        {
+          "qty": "110",
+          "rate": "2518.70",
+          "amount": "277057.00"
+        },
+        {
+          "qty": "80",
+          "rate": "1712.29",
+          "amount": "136983.20"
+        },
+        {
+          "qty": "66",
+          "rate": "1641.99",
+          "amount": "108371.34"
+        },
+        {
+          "qty": "210",
+          "rate": "4657.18",
+          "amount": "978007.80"
+        },
+        {
+          "qty": "90",
+          "rate": "8084.55",
+          "amount": "727609.50"
+        },
+        {
+          "qty": "173",
+          "rate": "6515.49",
+          "amount": "1127179.77"
+        }
+      ],
+      "subtotal": "5520918.85"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "cambria.ttc",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.6424,
+    "blur": 0.7795,
+    "angle": -2.14,
+    "size": [
+      464,
+      360
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  },
+  {
+    "file": "fc515b237716fd01.jpg",
+    "sha256": "fc515b237716fd01380d30e726f6aa866176ed11199246610841df795d767efa",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "206",
+          "rate": "9420.88",
+          "amount": "1940701.28"
+        },
+        {
+          "qty": "65",
+          "rate": "437.39",
+          "amount": "28430.35"
+        },
+        {
+          "qty": "3",
+          "rate": "3318.26",
+          "amount": "9954.78"
+        },
+        {
+          "qty": "46",
+          "rate": "6963.95",
+          "amount": "320341.70"
+        },
+        {
+          "qty": "30",
+          "rate": "1656.55",
+          "amount": "49696.50"
+        },
+        {
+          "qty": "3",
+          "rate": "3318.26",
+          "amount": "9954.78"
+        },
+        {
+          "qty": "3",
+          "rate": "3893.08",
+          "amount": "11679.24"
+        },
+        {
+          "qty": "88",
+          "rate": "7354.70",
+          "amount": "647213.60"
+        },
+        {
+          "qty": "123",
+          "rate": "3637.38",
+          "amount": "447397.74"
+        }
+      ],
+      "subtotal": "3465369.97"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeuib.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6154,
+    "blur": 0.5104,
+    "angle": -3.61,
+    "size": [
+      468,
+      311
+    ],
+    "compressed": true,
+    "jpeg_quality": 11,
+    "first_quality": 19
+  },
+  {
+    "file": "0f5d73e9fe18630a.jpg",
+    "sha256": "0f5d73e9fe18630a43bfdd438181c5b23593245e40a0cbb2714f9fe89b746720",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "108",
+          "rate": "9513.18",
+          "amount": "1027423.44"
+        },
+        {
+          "qty": "114",
+          "rate": "2542.15",
+          "amount": "289805.10"
+        },
+        {
+          "qty": "207",
+          "rate": "9070.81",
+          "amount": "1877657.67"
+        },
+        {
+          "qty": "68",
+          "rate": "5774.85",
+          "amount": "392689.80"
+        },
+        {
+          "qty": "204",
+          "rate": "6135.68",
+          "amount": "1251678.72"
+        },
+        {
+          "qty": "90",
+          "rate": "2851.81",
+          "amount": "256662.90"
+        },
+        {
+          "qty": "28",
+          "rate": "5012.97",
+          "amount": "140363.16"
+        },
+        {
+          "qty": "3",
+          "rate": "2064.94",
+          "amount": "6194.82"
+        },
+        {
+          "qty": "14",
+          "rate": "8808.88",
+          "amount": "123324.32"
+        },
+        {
+          "qty": "212",
+          "rate": "1005.38",
+          "amount": "213140.56"
+        },
+        {
+          "qty": "89",
+          "rate": "993.76",
+          "amount": "88444.64"
+        }
+      ],
+      "subtotal": "5667385.13"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "tahomabd.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.605,
+    "blur": 0.6201,
+    "angle": 5.24,
+    "size": [
+      470,
+      364
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 20
+  },
+  {
+    "file": "411d2ee5a4942345.jpg",
+    "sha256": "411d2ee5a49423457ab10124c5045cd75864109c64d325d890e384e4666a929b",
+    "group": "severe",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "175",
+          "rate": "5378.06",
+          "amount": "941160.50"
+        },
+        {
+          "qty": "190",
+          "rate": "5174.00",
+          "amount": "983060.00"
+        },
+        {
+          "qty": "105",
+          "rate": "8257.12",
+          "amount": "866997.60"
+        },
+        {
+          "qty": "117",
+          "rate": "9475.90",
+          "amount": "1108680.30"
+        },
+        {
+          "qty": "17",
+          "rate": "5797.97",
+          "amount": "98565.49"
+        },
+        {
+          "qty": "105",
+          "rate": "8257.12",
+          "amount": "866997.60"
+        },
+        {
+          "qty": "159",
+          "rate": "2980.21",
+          "amount": "473853.39"
+        },
+        {
+          "qty": "159",
+          "rate": "8523.80",
+          "amount": "1355284.20"
+        },
+        {
+          "qty": "60",
+          "rate": "9911.79",
+          "amount": "594707.40"
+        },
+        {
+          "qty": "35",
+          "rate": "1877.83",
+          "amount": "65724.05"
+        }
+      ],
+      "subtotal": "7355030.53"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "tahoma.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.1567,
+    "blur": 0.5504,
+    "angle": -3.97,
+    "size": [
+      467,
+      329
+    ],
+    "compressed": true,
+    "jpeg_quality": 14,
+    "first_quality": 25
+  },
+  {
+    "file": "52152f1c01ba22d2.jpg",
+    "sha256": "52152f1c01ba22d2b1b5f6417ad2f62c18be81e766f875d5abc4e2c5690c5d00",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "51",
+          "rate": "8350.75",
+          "amount": "425888.25"
+        },
+        {
+          "qty": "201",
+          "rate": "8558.68",
+          "amount": "1720294.68"
+        },
+        {
+          "qty": "2",
+          "rate": "2014.86",
+          "amount": "4029.72"
+        },
+        {
+          "qty": "36",
+          "rate": "2984.19",
+          "amount": "107430.84"
+        },
+        {
+          "qty": "138",
+          "rate": "878.80",
+          "amount": "121274.40"
+        },
+        {
+          "qty": "53",
+          "rate": "1567.68",
+          "amount": "83087.04"
+        },
+        {
+          "qty": "105",
+          "rate": "939.17",
+          "amount": "98612.85"
+        },
+        {
+          "qty": "54",
+          "rate": "9846.91",
+          "amount": "531733.14"
+        },
+        {
+          "qty": "194",
+          "rate": "9792.47",
+          "amount": "1899739.18"
+        }
+      ],
+      "subtotal": "4992090.10"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibrib.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.5496,
+    "blur": 0.4742,
+    "angle": -5.36,
+    "size": [
+      465,
+      321
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 27
+  },
+  {
+    "file": "0433d71effeee96c.jpg",
+    "sha256": "0433d71effeee96c056186e681aeac56ac465548c161d9778c381e7e1b24154c",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "151",
+          "rate": "2809.25",
+          "amount": "424196.75"
+        },
+        {
+          "qty": "167",
+          "rate": "3118.18",
+          "amount": "520736.06"
+        },
+        {
+          "qty": "214",
+          "rate": "6160.86",
+          "amount": "1318424.04"
+        },
+        {
+          "qty": "56",
+          "rate": "3333.07",
+          "amount": "186651.92"
+        },
+        {
+          "qty": "41",
+          "rate": "101.52",
+          "amount": "4162.32"
+        },
+        {
+          "qty": "121",
+          "rate": "3399.90",
+          "amount": "411387.90"
+        },
+        {
+          "qty": "80",
+          "rate": "1220.39",
+          "amount": "97631.20"
+        },
+        {
+          "qty": "17",
+          "rate": "7003.66",
+          "amount": "119062.22"
+        },
+        {
+          "qty": "171",
+          "rate": "1548.90",
+          "amount": "264861.90"
+        },
+        {
+          "qty": "27",
+          "rate": "9600.90",
+          "amount": "259224.30"
+        },
+        {
+          "qty": "41",
+          "rate": "7813.21",
+          "amount": "320341.61"
+        },
+        {
+          "qty": "49",
+          "rate": "1021.22",
+          "amount": "50039.78"
+        },
+        {
+          "qty": "158",
+          "rate": "8117.37",
+          "amount": "1282544.46"
+        }
+      ],
+      "subtotal": "5259269.46"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "times.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.6365,
+    "blur": 0.7853,
+    "angle": 6.18,
+    "size": [
+      487,
+      435
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 24
+  },
+  {
+    "file": "adc15836a5f28649.jpg",
+    "sha256": "adc15836a5f286490012e3c4df34912c9cc8aadd48acc5f01d2da7365ea64dcb",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "10",
+          "rate": "4648.55",
+          "amount": "46485.50"
+        },
+        {
+          "qty": "164",
+          "rate": "5416.54",
+          "amount": "888312.56"
+        },
+        {
+          "qty": "160",
+          "rate": "2206.34",
+          "amount": "353014.40"
+        },
+        {
+          "qty": "166",
+          "rate": "8034.89",
+          "amount": "1333791.74"
+        },
+        {
+          "qty": "213",
+          "rate": "1032.18",
+          "amount": "219854.34"
+        },
+        {
+          "qty": "160",
+          "rate": "2206.34",
+          "amount": "353014.40"
+        },
+        {
+          "qty": "200",
+          "rate": "5679.76",
+          "amount": "1135952.00"
+        },
+        {
+          "qty": "27",
+          "rate": "9642.31",
+          "amount": "260342.37"
+        },
+        {
+          "qty": "138",
+          "rate": "8374.89",
+          "amount": "1155734.82"
+        },
+        {
+          "qty": "105",
+          "rate": "5896.15",
+          "amount": "619095.75"
+        }
+      ],
+      "subtotal": "6365597.88"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "verdanab.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5639,
+    "blur": 0.7679,
+    "angle": 4.51,
+    "size": [
+      449,
+      329
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": 21
+  },
+  {
+    "file": "424f0ddf2fdcb816.jpg",
+    "sha256": "424f0ddf2fdcb816147904beb43f77081d8a69e6569fc61d1fece72d4e7b7953",
+    "group": "shadow",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "113",
+          "rate": "4112.30",
+          "amount": "464689.90"
+        },
+        {
+          "qty": "39",
+          "rate": "6258.68",
+          "amount": "244088.52"
+        },
+        {
+          "qty": "134",
+          "rate": "53.59",
+          "amount": "7181.06"
+        },
+        {
+          "qty": "177",
+          "rate": "6710.51",
+          "amount": "1187760.27"
+        },
+        {
+          "qty": "96",
+          "rate": "9117.25",
+          "amount": "875256.00"
+        },
+        {
+          "qty": "210",
+          "rate": "5173.88",
+          "amount": "1086514.80"
+        },
+        {
+          "qty": "21",
+          "rate": "7129.58",
+          "amount": "149721.18"
+        },
+        {
+          "qty": "74",
+          "rate": "3908.26",
+          "amount": "289211.24"
+        },
+        {
+          "qty": "45",
+          "rate": "5963.31",
+          "amount": "268348.95"
+        },
+        {
+          "qty": "148",
+          "rate": "7239.30",
+          "amount": "1071416.40"
+        },
+        {
+          "qty": "84",
+          "rate": "7916.48",
+          "amount": "664984.32"
+        },
+        {
+          "qty": "19",
+          "rate": "2137.83",
+          "amount": "40618.77"
+        },
+        {
+          "qty": "120",
+          "rate": "8044.23",
+          "amount": "965307.60"
+        },
+        {
+          "qty": "204",
+          "rate": "2302.55",
+          "amount": "469720.20"
+        },
+        {
+          "qty": "52",
+          "rate": "2393.43",
+          "amount": "124458.36"
+        },
+        {
+          "qty": "105",
+          "rate": "7237.53",
+          "amount": "759940.65"
+        },
+        {
+          "qty": "90",
+          "rate": "6816.17",
+          "amount": "613455.30"
+        }
+      ],
+      "subtotal": "9282673.52"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "trebuc.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "diagonal",
+    "depth": 0.5896,
+    "blur": 0.7215,
+    "angle": -4.98,
+    "size": [
+      478,
+      469
+    ],
+    "compressed": true,
+    "jpeg_quality": 18,
+    "first_quality": 24
+  },
+  {
+    "file": "4762c3330cd56c48.jpg",
+    "sha256": "4762c3330cd56c48f76d2c5927557cccb4e3b856a9257235da07c18e299df309",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "157",
+          "rate": "9020.13",
+          "amount": "1416160.41"
+        },
+        {
+          "qty": "188",
+          "rate": "8457.30",
+          "amount": "1589972.40"
+        },
+        {
+          "qty": "57",
+          "rate": "289.27",
+          "amount": "16488.39"
+        },
+        {
+          "qty": "135",
+          "rate": "8994.85",
+          "amount": "1214304.75"
+        },
+        {
+          "qty": "50",
+          "rate": "8883.67",
+          "amount": "444183.50"
+        },
+        {
+          "qty": "60",
+          "rate": "8444.88",
+          "amount": "506692.80"
+        },
+        {
+          "qty": "105",
+          "rate": "4779.77",
+          "amount": "501875.85"
+        },
+        {
+          "qty": "210",
+          "rate": "6360.01",
+          "amount": "1335602.10"
+        },
+        {
+          "qty": "168",
+          "rate": "1158.44",
+          "amount": "194617.92"
+        },
+        {
+          "qty": "196",
+          "rate": "5727.55",
+          "amount": "1122599.80"
+        },
+        {
+          "qty": "201",
+          "rate": "3136.96",
+          "amount": "630528.96"
+        },
+        {
+          "qty": "111",
+          "rate": "660.16",
+          "amount": "73277.76"
+        },
+        {
+          "qty": "182",
+          "rate": "8622.53",
+          "amount": "1569300.46"
+        }
+      ],
+      "subtotal": "10615605.11"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "cambriab.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6367,
+    "blur": 0.6898,
+    "angle": 6.61,
+    "size": [
+      497,
+      454
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 24
+  },
+  {
+    "file": "54fe9f023515a58b.jpg",
+    "sha256": "54fe9f023515a58bddc82480e505771a3ea24fc33a94611aed2235ff3c1dea39",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "178",
+          "rate": "1470.83",
+          "amount": "261807.74"
+        },
+        {
+          "qty": "35",
+          "rate": "9285.18",
+          "amount": "324981.30"
+        },
+        {
+          "qty": "51",
+          "rate": "3806.98",
+          "amount": "194155.98"
+        },
+        {
+          "qty": "30",
+          "rate": "8005.62",
+          "amount": "240168.60"
+        },
+        {
+          "qty": "43",
+          "rate": "4869.48",
+          "amount": "209387.64"
+        },
+        {
+          "qty": "80",
+          "rate": "5573.55",
+          "amount": "445884.00"
+        },
+        {
+          "qty": "160",
+          "rate": "2346.32",
+          "amount": "375411.20"
+        },
+        {
+          "qty": "48",
+          "rate": "3766.50",
+          "amount": "180792.00"
+        },
+        {
+          "qty": "200",
+          "rate": "6320.20",
+          "amount": "1264040.00"
+        }
+      ],
+      "subtotal": "3496628.46"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "corbel.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.5402,
+    "blur": 0.5938,
+    "angle": 6.46,
+    "size": [
+      527,
+      378
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  },
+  {
+    "file": "85c8bc613960b4d5.jpg",
+    "sha256": "85c8bc613960b4d57e39d864650d615c3b9db20a994ae336acb182d2bacf1365",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "61",
+          "rate": "6689.89",
+          "amount": "408083.29"
+        },
+        {
+          "qty": "135",
+          "rate": "8790.41",
+          "amount": "1186705.35"
+        },
+        {
+          "qty": "148",
+          "rate": "6243.33",
+          "amount": "924012.84"
+        },
+        {
+          "qty": "120",
+          "rate": "2420.02",
+          "amount": "290402.40"
+        },
+        {
+          "qty": "56",
+          "rate": "1458.18",
+          "amount": "81658.08"
+        },
+        {
+          "qty": "11",
+          "rate": "3531.17",
+          "amount": "38842.87"
+        },
+        {
+          "qty": "66",
+          "rate": "8643.54",
+          "amount": "570473.64"
+        },
+        {
+          "qty": "95",
+          "rate": "6025.30",
+          "amount": "572403.50"
+        },
+        {
+          "qty": "41",
+          "rate": "5993.60",
+          "amount": "245737.60"
+        }
+      ],
+      "subtotal": "4318319.57"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "BOOKOS.TTF",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6427,
+    "blur": 0.7056,
+    "angle": 1.55,
+    "size": [
+      436,
+      300
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": 25
+  },
+  {
+    "file": "a27c2da07dc17fd0.jpg",
+    "sha256": "a27c2da07dc17fd0f1fd8400640409f01f8187ee409ed1aa9a7ad0512977e484",
+    "group": "both",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "128",
+          "rate": "2979.57",
+          "amount": "381384.96"
+        },
+        {
+          "qty": "159",
+          "rate": "2227.70",
+          "amount": "354204.30"
+        },
+        {
+          "qty": "144",
+          "rate": "6149.93",
+          "amount": "885589.92"
+        },
+        {
+          "qty": "204",
+          "rate": "6392.60",
+          "amount": "1304090.40"
+        },
+        {
+          "qty": "129",
+          "rate": "3841.00",
+          "amount": "495489.00"
+        },
+        {
+          "qty": "144",
+          "rate": "6149.93",
+          "amount": "885589.92"
+        },
+        {
+          "qty": "97",
+          "rate": "4001.94",
+          "amount": "388188.18"
+        },
+        {
+          "qty": "60",
+          "rate": "2448.88",
+          "amount": "146932.80"
+        },
+        {
+          "qty": "175",
+          "rate": "4002.36",
+          "amount": "700413.00"
+        },
+        {
+          "qty": "171",
+          "rate": "4099.61",
+          "amount": "701033.31"
+        },
+        {
+          "qty": "188",
+          "rate": "7987.83",
+          "amount": "1501712.04"
+        },
+        {
+          "qty": "101",
+          "rate": "9711.30",
+          "amount": "980841.30"
+        }
+      ],
+      "subtotal": "8725469.13"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "trebuc.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.6087,
+    "blur": 0.6702,
+    "angle": 5.24,
+    "size": [
+      521,
+      432
+    ],
+    "compressed": true,
+    "jpeg_quality": 14,
+    "first_quality": null
+  },
+  {
+    "file": "cdb18a5b2486d700.jpg",
+    "sha256": "cdb18a5b2486d70000b3a5fda7cec2b905510f1c449b3c0b6071b7a1c4f99071",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "211",
+          "rate": "3398.05",
+          "amount": "716988.55"
+        },
+        {
+          "qty": "184",
+          "rate": "2957.77",
+          "amount": "544229.68"
+        },
+        {
+          "qty": "162",
+          "rate": "2269.80",
+          "amount": "367707.60"
+        },
+        {
+          "qty": "121",
+          "rate": "4619.01",
+          "amount": "558900.21"
+        },
+        {
+          "qty": "191",
+          "rate": "6116.54",
+          "amount": "1168259.14"
+        },
+        {
+          "qty": "40",
+          "rate": "1233.53",
+          "amount": "49341.20"
+        },
+        {
+          "qty": "196",
+          "rate": "4266.30",
+          "amount": "836194.80"
+        },
+        {
+          "qty": "65",
+          "rate": "3185.29",
+          "amount": "207043.85"
+        },
+        {
+          "qty": "146",
+          "rate": "4465.19",
+          "amount": "651917.74"
+        }
+      ],
+      "subtotal": "5100582.77"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "trebuc.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.5177,
+    "blur": 0.7967,
+    "angle": 12.16,
+    "size": [
+      491,
+      388
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": null
+  },
+  {
+    "file": "e87ac5555577ad02.jpg",
+    "sha256": "e87ac5555577ad02fda1ac7fd58d731395cb225adbce2cc854538ece2ccc21a4",
+    "group": "shadow",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "190",
+          "rate": "5451.88",
+          "amount": "1035857.20"
+        },
+        {
+          "qty": "197",
+          "rate": "3576.59",
+          "amount": "704588.23"
+        },
+        {
+          "qty": "113",
+          "rate": "8377.79",
+          "amount": "946690.27"
+        },
+        {
+          "qty": "27",
+          "rate": "915.10",
+          "amount": "24707.70"
+        },
+        {
+          "qty": "70",
+          "rate": "8397.55",
+          "amount": "587828.50"
+        },
+        {
+          "qty": "17",
+          "rate": "2030.24",
+          "amount": "34524.08"
+        },
+        {
+          "qty": "174",
+          "rate": "6871.91",
+          "amount": "1195712.34"
+        },
+        {
+          "qty": "62",
+          "rate": "2739.14",
+          "amount": "169826.68"
+        },
+        {
+          "qty": "121",
+          "rate": "969.80",
+          "amount": "117345.80"
+        },
+        {
+          "qty": "68",
+          "rate": "3052.95",
+          "amount": "207600.60"
+        },
+        {
+          "qty": "38",
+          "rate": "3214.01",
+          "amount": "122132.38"
+        },
+        {
+          "qty": "142",
+          "rate": "9569.02",
+          "amount": "1358800.84"
+        }
+      ],
+      "subtotal": "6505614.62"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "tahoma.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 25,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "edge",
+    "depth": 0.5553,
+    "blur": 0.6884,
+    "angle": -7.14,
+    "size": [
+      509,
+      409
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": 27
+  },
+  {
+    "file": "38aad0e2f96ccbaa.jpg",
+    "sha256": "38aad0e2f96ccbaa30bfd5c66aa3d830161ba166d84d1fcae82b1b3597657e48",
+    "group": "both",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "29",
+          "rate": "4421.68",
+          "amount": "128228.72"
+        },
+        {
+          "qty": "131",
+          "rate": "7423.08",
+          "amount": "972423.48"
+        },
+        {
+          "qty": "151",
+          "rate": "8751.60",
+          "amount": "1321491.60"
+        },
+        {
+          "qty": "111",
+          "rate": "4457.68",
+          "amount": "494802.48"
+        },
+        {
+          "qty": "156",
+          "rate": "5694.17",
+          "amount": "888290.52"
+        },
+        {
+          "qty": "181",
+          "rate": "2481.51",
+          "amount": "449153.31"
+        },
+        {
+          "qty": "190",
+          "rate": "153.89",
+          "amount": "29239.10"
+        },
+        {
+          "qty": "16",
+          "rate": "3371.69",
+          "amount": "53947.04"
+        },
+        {
+          "qty": "36",
+          "rate": "6904.49",
+          "amount": "248561.64"
+        }
+      ],
+      "subtotal": "4586187.89"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "georgia.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.6001,
+    "blur": 0.5666,
+    "angle": -5.18,
+    "size": [
+      490,
+      351
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 31
+  },
+  {
+    "file": "7e20859a43854e71.jpg",
+    "sha256": "7e20859a43854e715514826731e83dac352d9f2618c59cfc093845f7f7daebec",
+    "group": "shadow",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "190",
+          "rate": "602.80",
+          "amount": "114532.00"
+        },
+        {
+          "qty": "73",
+          "rate": "4253.42",
+          "amount": "310499.66"
+        },
+        {
+          "qty": "87",
+          "rate": "9440.85",
+          "amount": "821353.95"
+        },
+        {
+          "qty": "203",
+          "rate": "1307.42",
+          "amount": "265406.26"
+        },
+        {
+          "qty": "199",
+          "rate": "8149.38",
+          "amount": "1621726.62"
+        },
+        {
+          "qty": "134",
+          "rate": "3577.50",
+          "amount": "479385.00"
+        },
+        {
+          "qty": "207",
+          "rate": "3943.47",
+          "amount": "816298.29"
+        },
+        {
+          "qty": "108",
+          "rate": "506.86",
+          "amount": "54740.88"
+        },
+        {
+          "qty": "175",
+          "rate": "5952.30",
+          "amount": "1041652.50"
+        }
+      ],
+      "subtotal": "5525595.16"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "BOOKOS.TTF",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "diagonal",
+    "depth": 0.5042,
+    "blur": 0.7691,
+    "angle": -3.85,
+    "size": [
+      501,
+      348
+    ],
+    "compressed": true,
+    "jpeg_quality": 19,
+    "first_quality": 30
+  },
+  {
+    "file": "67bb08812fab4b94.jpg",
+    "sha256": "67bb08812fab4b94280095a32e413dc6ec0208db094ce93d9aea73c3b772be71",
+    "group": "shadow",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "2",
+          "rate": "481.89",
+          "amount": "963.78"
+        },
+        {
+          "qty": "48",
+          "rate": "5322.68",
+          "amount": "255488.64"
+        },
+        {
+          "qty": "39",
+          "rate": "2976.26",
+          "amount": "116074.14"
+        },
+        {
+          "qty": "200",
+          "rate": "6668.45",
+          "amount": "1333690.00"
+        },
+        {
+          "qty": "176",
+          "rate": "9635.30",
+          "amount": "1695812.80"
+        },
+        {
+          "qty": "175",
+          "rate": "5160.48",
+          "amount": "903084.00"
+        },
+        {
+          "qty": "30",
+          "rate": "2563.18",
+          "amount": "76895.40"
+        },
+        {
+          "qty": "4",
+          "rate": "5699.98",
+          "amount": "22799.92"
+        },
+        {
+          "qty": "129",
+          "rate": "3527.30",
+          "amount": "455021.70"
+        },
+        {
+          "qty": "192",
+          "rate": "15.11",
+          "amount": "2901.12"
+        },
+        {
+          "qty": "11",
+          "rate": "7230.86",
+          "amount": "79539.46"
+        },
+        {
+          "qty": "131",
+          "rate": "2721.21",
+          "amount": "356478.51"
+        },
+        {
+          "qty": "125",
+          "rate": "9119.55",
+          "amount": "1139943.75"
+        },
+        {
+          "qty": "113",
+          "rate": "3747.31",
+          "amount": "423446.03"
+        }
+      ],
+      "subtotal": "6862139.25"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "times.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "patch",
+    "depth": 0.603,
+    "blur": 0.6013,
+    "angle": -7.63,
+    "size": [
+      506,
+      435
+    ],
+    "compressed": true,
+    "jpeg_quality": 17,
+    "first_quality": null
+  },
+  {
+    "file": "529e929a86d77e9b.jpg",
+    "sha256": "529e929a86d77e9b804d0f885e670d7d280e28bd7e484768ac45f509637b2935",
+    "group": "both",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "4",
+          "rate": "2116.14",
+          "amount": "8464.56"
+        },
+        {
+          "qty": "121",
+          "rate": "7108.60",
+          "amount": "860140.60"
+        },
+        {
+          "qty": "169",
+          "rate": "9412.73",
+          "amount": "1590751.37"
+        },
+        {
+          "qty": "57",
+          "rate": "5912.98",
+          "amount": "337039.86"
+        },
+        {
+          "qty": "5",
+          "rate": "5836.49",
+          "amount": "29182.45"
+        },
+        {
+          "qty": "41",
+          "rate": "7258.30",
+          "amount": "297590.30"
+        },
+        {
+          "qty": "166",
+          "rate": "6347.00",
+          "amount": "1053602.00"
+        },
+        {
+          "qty": "215",
+          "rate": "2843.58",
+          "amount": "611369.70"
+        },
+        {
+          "qty": "96",
+          "rate": "725.77",
+          "amount": "69673.92"
+        },
+        {
+          "qty": "27",
+          "rate": "8390.68",
+          "amount": "226548.36"
+        }
+      ],
+      "subtotal": "5084363.12"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeuib.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5236,
+    "blur": 0.4707,
+    "angle": 7.24,
+    "size": [
+      510,
+      375
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 23
+  },
+  {
+    "file": "bae7a2f145535ce2.jpg",
+    "sha256": "bae7a2f145535ce2f68b72f6c0e03df301da2439e8a3218ba7fb97bafa421288",
+    "group": "both",
+    "template": "shadow",
+    "truth": {
+      "lines": [
+        {
+          "qty": "11",
+          "rate": "624.51",
+          "amount": "6869.61"
+        },
+        {
+          "qty": "65",
+          "rate": "6597.62",
+          "amount": "428845.30"
+        },
+        {
+          "qty": "183",
+          "rate": "4610.68",
+          "amount": "843754.44"
+        },
+        {
+          "qty": "67",
+          "rate": "2323.86",
+          "amount": "155698.62"
+        },
+        {
+          "qty": "211",
+          "rate": "3318.05",
+          "amount": "700108.55"
+        },
+        {
+          "qty": "150",
+          "rate": "9412.84",
+          "amount": "1411926.00"
+        },
+        {
+          "qty": "24",
+          "rate": "1851.68",
+          "amount": "44440.32"
+        },
+        {
+          "qty": "8",
+          "rate": "4987.49",
+          "amount": "39899.92"
+        },
+        {
+          "qty": "91",
+          "rate": "6771.20",
+          "amount": "616179.20"
+        },
+        {
+          "qty": "113",
+          "rate": "8600.08",
+          "amount": "971809.04"
+        },
+        {
+          "qty": "58",
+          "rate": "3909.90",
+          "amount": "226774.20"
+        },
+        {
+          "qty": "209",
+          "rate": "5106.40",
+          "amount": "1067237.60"
+        }
+      ],
+      "subtotal": "6513592.80"
+    },
+    "sourceError": true,
+    "fault": "subtotal",
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.5124,
+    "blur": 0.5895,
+    "angle": -10.15,
+    "size": [
+      499,
+      440
+    ],
+    "compressed": true,
+    "jpeg_quality": 15,
+    "first_quality": 22
+  },
+  {
+    "file": "fe9f9c293eca9f6e.jpg",
+    "sha256": "fe9f9c293eca9f6ef0be2b7e3eecdc083be0a5af5b29ea9e929f0c77cf70143b",
+    "group": "severe",
+    "template": "new_fonts",
+    "truth": {
+      "lines": [
+        {
+          "qty": "54",
+          "rate": "5778.46",
+          "amount": "312036.84"
+        },
+        {
+          "qty": "170",
+          "rate": "6762.34",
+          "amount": "1149597.80"
+        },
+        {
+          "qty": "10",
+          "rate": "1082.18",
+          "amount": "10821.80"
+        },
+        {
+          "qty": "25",
+          "rate": "5511.73",
+          "amount": "137793.25"
+        },
+        {
+          "qty": "216",
+          "rate": "982.12",
+          "amount": "212137.92"
+        },
+        {
+          "qty": "7",
+          "rate": "6771.65",
+          "amount": "47401.55"
+        },
+        {
+          "qty": "14",
+          "rate": "2480.18",
+          "amount": "34722.52"
+        },
+        {
+          "qty": "38",
+          "rate": "6239.76",
+          "amount": "237110.88"
+        },
+        {
+          "qty": "144",
+          "rate": "7139.96",
+          "amount": "1028154.24"
+        },
+        {
+          "qty": "124",
+          "rate": "9206.50",
+          "amount": "1141606.00"
+        }
+      ],
+      "subtotal": "4311382.80"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "bahnschrift.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.0704,
+    "blur": 0.5465,
+    "angle": 7.24,
+    "size": [
+      510,
+      373
+    ],
+    "compressed": true,
+    "jpeg_quality": 9,
+    "first_quality": 32
+  },
+  {
+    "file": "e3ccdeae40b34f0a.jpg",
+    "sha256": "e3ccdeae40b34f0aeb0b854144cc351c786370453857cfb0bb5b3274ec372e93",
+    "group": "shadow",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "109",
+          "rate": "8258.71",
+          "amount": "900199.39"
+        },
+        {
+          "qty": "4",
+          "rate": "1049.64",
+          "amount": "4198.56"
+        },
+        {
+          "qty": "134",
+          "rate": "8755.30",
+          "amount": "1173210.20"
+        },
+        {
+          "qty": "111",
+          "rate": "9887.13",
+          "amount": "1097471.43"
+        },
+        {
+          "qty": "17",
+          "rate": "6051.14",
+          "amount": "102869.38"
+        },
+        {
+          "qty": "209",
+          "rate": "8885.96",
+          "amount": "1857165.64"
+        },
+        {
+          "qty": "79",
+          "rate": "4720.68",
+          "amount": "372933.72"
+        },
+        {
+          "qty": "55",
+          "rate": "2806.30",
+          "amount": "154346.50"
+        },
+        {
+          "qty": "47",
+          "rate": "5657.90",
+          "amount": "265921.30"
+        },
+        {
+          "qty": "74",
+          "rate": "4675.32",
+          "amount": "345973.68"
+        },
+        {
+          "qty": "37",
+          "rate": "2796.80",
+          "amount": "103481.60"
+        },
+        {
+          "qty": "157",
+          "rate": "6990.53",
+          "amount": "1097513.21"
+        },
+        {
+          "qty": "34",
+          "rate": "7305.24",
+          "amount": "248378.16"
+        },
+        {
+          "qty": "142",
+          "rate": "7928.28",
+          "amount": "1125815.76"
+        },
+        {
+          "qty": "163",
+          "rate": "7763.88",
+          "amount": "1265512.44"
+        },
+        {
+          "qty": "137",
+          "rate": "3880.58",
+          "amount": "531639.46"
+        },
+        {
+          "qty": "73",
+          "rate": "466.80",
+          "amount": "34076.40"
+        }
+      ],
+      "subtotal": "10680706.83"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "segoeuib.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 24,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "diagonal",
+    "depth": 0.5822,
+    "blur": 0.6757,
+    "angle": 6.89,
+    "size": [
+      495,
+      454
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": 31
+  },
+  {
+    "file": "1f59e0e0733a2622.jpg",
+    "sha256": "1f59e0e0733a26225d7e362a4737d8781571a91df292db21185716563860da96",
+    "group": "severe",
+    "template": "recompressed",
+    "truth": {
+      "lines": [
+        {
+          "qty": "171",
+          "rate": "1161.90",
+          "amount": "198684.90"
+        },
+        {
+          "qty": "169",
+          "rate": "5426.60",
+          "amount": "917095.40"
+        },
+        {
+          "qty": "11",
+          "rate": "8158.74",
+          "amount": "89746.14"
+        },
+        {
+          "qty": "148",
+          "rate": "8242.02",
+          "amount": "1219818.96"
+        },
+        {
+          "qty": "213",
+          "rate": "411.58",
+          "amount": "87666.54"
+        },
+        {
+          "qty": "141",
+          "rate": "4859.89",
+          "amount": "685244.49"
+        },
+        {
+          "qty": "207",
+          "rate": "2481.50",
+          "amount": "513670.50"
+        },
+        {
+          "qty": "40",
+          "rate": "6790.51",
+          "amount": "271620.40"
+        },
+        {
+          "qty": "146",
+          "rate": "1879.62",
+          "amount": "274424.52"
+        },
+        {
+          "qty": "144",
+          "rate": "7365.80",
+          "amount": "1060675.20"
+        },
+        {
+          "qty": "143",
+          "rate": "1536.28",
+          "amount": "219688.04"
+        }
+      ],
+      "subtotal": "5538335.09"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "cambria.ttc",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 27,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.1849,
+    "blur": 0.6494,
+    "angle": -7.18,
+    "size": [
+      507,
+      419
+    ],
+    "compressed": true,
+    "jpeg_quality": 13,
+    "first_quality": null
+  },
+  {
+    "file": "e9cd97e4513edd12.jpg",
+    "sha256": "e9cd97e4513edd126964b2fdc41bfb63c4b215d41775af0e54f0db90bb841b5a",
+    "group": "both",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "160",
+          "rate": "2354.68",
+          "amount": "376748.80"
+        },
+        {
+          "qty": "89",
+          "rate": "4288.20",
+          "amount": "381649.80"
+        },
+        {
+          "qty": "167",
+          "rate": "4311.28",
+          "amount": "719983.76"
+        },
+        {
+          "qty": "12",
+          "rate": "6853.91",
+          "amount": "82246.92"
+        },
+        {
+          "qty": "50",
+          "rate": "6021.55",
+          "amount": "301077.50"
+        },
+        {
+          "qty": "48",
+          "rate": "8202.87",
+          "amount": "393737.76"
+        },
+        {
+          "qty": "52",
+          "rate": "2314.47",
+          "amount": "120352.44"
+        },
+        {
+          "qty": "154",
+          "rate": "3954.93",
+          "amount": "609059.22"
+        },
+        {
+          "qty": "183",
+          "rate": "2996.88",
+          "amount": "548429.04"
+        },
+        {
+          "qty": "39",
+          "rate": "7577.75",
+          "amount": "295532.25"
+        },
+        {
+          "qty": "121",
+          "rate": "1020.96",
+          "amount": "123536.16"
+        },
+        {
+          "qty": "33",
+          "rate": "2328.87",
+          "amount": "76852.71"
+        },
+        {
+          "qty": "206",
+          "rate": "6905.68",
+          "amount": "1422570.08"
+        },
+        {
+          "qty": "176",
+          "rate": "3365.35",
+          "amount": "592301.61"
+        },
+        {
+          "qty": "25",
+          "rate": "4700.77",
+          "amount": "117519.25"
+        }
+      ],
+      "subtotal": "6161597.30"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "times.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 24,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": true,
+    "shape": "diagonal",
+    "depth": 0.5546,
+    "blur": 0.7092,
+    "angle": -3.94,
+    "size": [
+      453,
+      389
+    ],
+    "compressed": true,
+    "jpeg_quality": 14,
+    "first_quality": null
+  },
+  {
+    "file": "899cdc4003de1c88.jpg",
+    "sha256": "899cdc4003de1c88ec2aa56e1fc358fb5b23cb7ea54843e0f449dd083c9fcb72",
+    "group": "shadow",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "195",
+          "rate": "402.89",
+          "amount": "78563.55"
+        },
+        {
+          "qty": "34",
+          "rate": "5031.15",
+          "amount": "171059.10"
+        },
+        {
+          "qty": "208",
+          "rate": "2046.81",
+          "amount": "425736.48"
+        },
+        {
+          "qty": "214",
+          "rate": "416.60",
+          "amount": "89152.40"
+        },
+        {
+          "qty": "5",
+          "rate": "6579.72",
+          "amount": "32898.60"
+        },
+        {
+          "qty": "208",
+          "rate": "2046.81",
+          "amount": "425736.48"
+        },
+        {
+          "qty": "176",
+          "rate": "8320.66",
+          "amount": "1464436.16"
+        },
+        {
+          "qty": "8",
+          "rate": "6534.18",
+          "amount": "52273.44"
+        },
+        {
+          "qty": "165",
+          "rate": "4934.87",
+          "amount": "814253.55"
+        },
+        {
+          "qty": "70",
+          "rate": "9348.80",
+          "amount": "654416.00"
+        },
+        {
+          "qty": "16",
+          "rate": "7705.16",
+          "amount": "123282.56"
+        },
+        {
+          "qty": "37",
+          "rate": "8725.80",
+          "amount": "322854.60"
+        },
+        {
+          "qty": "173",
+          "rate": "9427.91",
+          "amount": "1631028.43"
+        },
+        {
+          "qty": "68",
+          "rate": "3010.23",
+          "amount": "204695.64"
+        },
+        {
+          "qty": "161",
+          "rate": "5074.24",
+          "amount": "816952.64"
+        },
+        {
+          "qty": "42",
+          "rate": "6377.88",
+          "amount": "267870.96"
+        }
+      ],
+      "subtotal": "7575210.59"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "calibrib.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 24,
+    "grouped": false,
+    "repeat": true,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "diagonal",
+    "depth": 0.6441,
+    "blur": 0.7515,
+    "angle": 5.95,
+    "size": [
+      469,
+      426
+    ],
+    "compressed": true,
+    "jpeg_quality": 20,
+    "first_quality": null
+  },
+  {
+    "file": "99a9a0e5b381da3e.jpg",
+    "sha256": "99a9a0e5b381da3eba88ad164cbe45ae4f602574a10da76525fb5e345a061d31",
+    "group": "shadow",
+    "template": "tilted",
+    "truth": {
+      "lines": [
+        {
+          "qty": "78",
+          "rate": "4833.90",
+          "amount": "377044.20"
+        },
+        {
+          "qty": "29",
+          "rate": "983.56",
+          "amount": "28523.24"
+        },
+        {
+          "qty": "85",
+          "rate": "9347.23",
+          "amount": "794514.55"
+        },
+        {
+          "qty": "203",
+          "rate": "3339.63",
+          "amount": "677944.89"
+        },
+        {
+          "qty": "104",
+          "rate": "2275.55",
+          "amount": "236657.20"
+        },
+        {
+          "qty": "112",
+          "rate": "6205.64",
+          "amount": "695031.68"
+        },
+        {
+          "qty": "80",
+          "rate": "1710.00",
+          "amount": "136800.00"
+        },
+        {
+          "qty": "151",
+          "rate": "3334.52",
+          "amount": "503512.52"
+        },
+        {
+          "qty": "4",
+          "rate": "2009.90",
+          "amount": "8039.60"
+        },
+        {
+          "qty": "8",
+          "rate": "4454.55",
+          "amount": "35636.40"
+        }
+      ],
+      "subtotal": "3493704.28"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 28,
+    "grouped": true,
+    "repeat": false,
+    "strong_shadow": true,
+    "severe": false,
+    "shape": "patch",
+    "depth": 0.4815,
+    "blur": 0.6537,
+    "angle": 3.96,
+    "size": [
+      461,
+      352
+    ],
+    "compressed": true,
+    "jpeg_quality": 19,
+    "first_quality": 28
+  },
+  {
+    "file": "9a32136fdfba48c9.jpg",
+    "sha256": "9a32136fdfba48c992be79098249e2704e0ec4d2f314d140b424ce52cc479a7e",
+    "group": "severe",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "50",
+          "rate": "5909.32",
+          "amount": "295466.00"
+        },
+        {
+          "qty": "177",
+          "rate": "8417.38",
+          "amount": "1489876.26"
+        },
+        {
+          "qty": "109",
+          "rate": "2162.02",
+          "amount": "235660.18"
+        },
+        {
+          "qty": "46",
+          "rate": "7201.36",
+          "amount": "331262.56"
+        },
+        {
+          "qty": "186",
+          "rate": "5884.99",
+          "amount": "1094608.14"
+        },
+        {
+          "qty": "176",
+          "rate": "1811.30",
+          "amount": "318788.80"
+        },
+        {
+          "qty": "167",
+          "rate": "9051.45",
+          "amount": "1511592.15"
+        },
+        {
+          "qty": "210",
+          "rate": "1732.77",
+          "amount": "363881.70"
+        },
+        {
+          "qty": "9",
+          "rate": "9262.77",
+          "amount": "83364.93"
+        },
+        {
+          "qty": "148",
+          "rate": "2097.90",
+          "amount": "310489.20"
+        },
+        {
+          "qty": "8",
+          "rate": "1191.47",
+          "amount": "9531.76"
+        },
+        {
+          "qty": "12",
+          "rate": "7337.32",
+          "amount": "88047.84"
+        },
+        {
+          "qty": "158",
+          "rate": "8201.18",
+          "amount": "1295786.44"
+        },
+        {
+          "qty": "119",
+          "rate": "13.68",
+          "amount": "1627.92"
+        },
+        {
+          "qty": "123",
+          "rate": "1262.18",
+          "amount": "155248.14"
+        },
+        {
+          "qty": "105",
+          "rate": "1296.44",
+          "amount": "136126.20"
+        },
+        {
+          "qty": "161",
+          "rate": "5843.00",
+          "amount": "940723.00"
+        }
+      ],
+      "subtotal": "8662081.22"
+    },
+    "sourceError": false,
+    "fault": null,
+    "font": "arial.ttf",
+    "order": [
+      "qty",
+      "rate",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "edge",
+    "depth": 0.1352,
+    "blur": 0.5961,
+    "angle": -7.99,
+    "size": [
+      546,
+      515
+    ],
+    "compressed": true,
+    "jpeg_quality": 14,
+    "first_quality": 22
+  },
+  {
+    "file": "302bc70ad1fc973b.jpg",
+    "sha256": "302bc70ad1fc973b632aaad0c4321d907362e8f07b7ebf1d89b6cfee14dca88c",
+    "group": "severe",
+    "template": "dense",
+    "truth": {
+      "lines": [
+        {
+          "qty": "77",
+          "rate": "4817.38",
+          "amount": "370938.26"
+        },
+        {
+          "qty": "205",
+          "rate": "320.15",
+          "amount": "65630.75"
+        },
+        {
+          "qty": "14",
+          "rate": "886.31",
+          "amount": "12408.34"
+        },
+        {
+          "qty": "115",
+          "rate": "3649.30",
+          "amount": "419669.50"
+        },
+        {
+          "qty": "64",
+          "rate": "4830.30",
+          "amount": "309139.20"
+        },
+        {
+          "qty": "75",
+          "rate": "8190.51",
+          "amount": "614288.25"
+        },
+        {
+          "qty": "141",
+          "rate": "6102.50",
+          "amount": "860452.50"
+        },
+        {
+          "qty": "130",
+          "rate": "3423.15",
+          "amount": "445009.70"
+        },
+        {
+          "qty": "40",
+          "rate": "8713.68",
+          "amount": "348547.20"
+        },
+        {
+          "qty": "143",
+          "rate": "1678.28",
+          "amount": "239994.04"
+        },
+        {
+          "qty": "160",
+          "rate": "4159.20",
+          "amount": "665472.00"
+        },
+        {
+          "qty": "83",
+          "rate": "1071.44",
+          "amount": "88929.52"
+        },
+        {
+          "qty": "37",
+          "rate": "7980.30",
+          "amount": "295271.10"
+        },
+        {
+          "qty": "142",
+          "rate": "527.42",
+          "amount": "74893.64"
+        },
+        {
+          "qty": "215",
+          "rate": "2969.70",
+          "amount": "638485.50"
+        },
+        {
+          "qty": "186",
+          "rate": "6783.58",
+          "amount": "1261745.88"
+        }
+      ],
+      "subtotal": "6710875.38"
+    },
+    "sourceError": true,
+    "fault": "line",
+    "font": "tahoma.ttf",
+    "order": [
+      "rate",
+      "qty",
+      "amount"
+    ],
+    "print_size": 26,
+    "grouped": false,
+    "repeat": false,
+    "strong_shadow": false,
+    "severe": true,
+    "shape": "patch",
+    "depth": 0.1619,
+    "blur": 0.6135,
+    "angle": 3.41,
+    "size": [
+      511,
+      454
+    ],
+    "compressed": true,
+    "jpeg_quality": 12,
+    "first_quality": null
+  }
+]

@@ -1,0 +1,12 @@
+00:00  The challenge
+00:06  Input
+00:13  Read
+00:20  Verify
+00:28  Subtotal
+00:35  Decision
+00:42  Review
+00:49  Fault
+00:57  Failure
+01:04  Live results
+01:13  Replay results
+01:22  Limits

@@ -1,0 +1,282 @@
+[
+  {
+    "file": "tot-0002.jpg",
+    "id": "tot-0002",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "69716f4f7b5a370315bec07e54a2ce90753d41cefa64c5221178ff5e32d13344",
+    "scenario": "deposit",
+    "truth": {
+      "lines": [
+        {
+          "qty": "11",
+          "rate": "841.51",
+          "amount": "9256.61"
+        },
+        {
+          "qty": "5",
+          "rate": "52515.15",
+          "amount": "262575.75"
+        },
+        {
+          "qty": "60",
+          "rate": "3196.20",
+          "amount": "191772.00"
+        },
+        {
+          "qty": "10",
+          "rate": "1167.38",
+          "amount": "11673.80"
+        },
+        {
+          "qty": "53",
+          "rate": "1342.04",
+          "amount": "71128.12"
+        },
+        {
+          "qty": "8",
+          "rate": "7574.83",
+          "amount": "60598.64"
+        },
+        {
+          "qty": "1",
+          "rate": "31345.48",
+          "amount": "31345.48"
+        },
+        {
+          "qty": "3",
+          "rate": "22402.14",
+          "amount": "67206.42"
+        }
+      ],
+      "subtotal": "705556.82"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0052.jpg",
+    "id": "tot-0052",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "45f6a047797e297171010405821533db097ddefa3c918fb94dc0743d90fd7a3e",
+    "scenario": "previous_balance",
+    "truth": {
+      "lines": [
+        {
+          "qty": "3",
+          "rate": "25630.75",
+          "amount": "76892.25"
+        },
+        {
+          "qty": "5",
+          "rate": "147.28",
+          "amount": "736.40"
+        },
+        {
+          "qty": "7",
+          "rate": "17906.57",
+          "amount": "125345.99"
+        }
+      ],
+      "subtotal": "202974.64"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0053.jpg",
+    "id": "tot-0053",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "1555c30043faa0c5fb86ad1661eede14108b95c12e1946b306e9fbdaa83c8b23",
+    "scenario": "simple",
+    "truth": {
+      "lines": [
+        {
+          "qty": "118",
+          "rate": "675.28",
+          "amount": "79683.04"
+        },
+        {
+          "qty": "5",
+          "rate": "14527.38",
+          "amount": "72636.90"
+        },
+        {
+          "qty": "28",
+          "rate": "681.87",
+          "amount": "19092.36"
+        },
+        {
+          "qty": "17",
+          "rate": "3319.18",
+          "amount": "56426.06"
+        },
+        {
+          "qty": "2",
+          "rate": "42676.09",
+          "amount": "85352.18"
+        },
+        {
+          "qty": "6",
+          "rate": "16222.81",
+          "amount": "97336.86"
+        },
+        {
+          "qty": "89",
+          "rate": "151.82",
+          "amount": "13511.98"
+        },
+        {
+          "qty": "15",
+          "rate": "1833.23",
+          "amount": "27498.45"
+        }
+      ],
+      "subtotal": "451537.83"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0056.jpg",
+    "id": "tot-0056",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "29724733a1d075c61798dbf40457e2eec4c5623e38863f6c17200e7a49a2cd32",
+    "scenario": "previous_balance",
+    "truth": {
+      "lines": [
+        {
+          "qty": "40",
+          "rate": "580.29",
+          "amount": "23211.60"
+        },
+        {
+          "qty": "14",
+          "rate": "197.60",
+          "amount": "2766.40"
+        }
+      ],
+      "subtotal": "25978.00"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0068.jpg",
+    "id": "tot-0068",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "2d41aacfc0ba21b607fae708bca9196c065d94a561156ea9796429012ae5cbf1",
+    "scenario": "previous_balance",
+    "truth": {
+      "lines": [
+        {
+          "qty": "3",
+          "rate": "11630.89",
+          "amount": "34892.67"
+        },
+        {
+          "qty": "40",
+          "rate": "1280.28",
+          "amount": "51211.20"
+        },
+        {
+          "qty": "116",
+          "rate": "2047.04",
+          "amount": "237456.64"
+        },
+        {
+          "qty": "1",
+          "rate": "4744.31",
+          "amount": "4744.31"
+        },
+        {
+          "qty": "3",
+          "rate": "3765.36",
+          "amount": "11296.08"
+        },
+        {
+          "qty": "90",
+          "rate": "671.27",
+          "amount": "60414.30"
+        }
+      ],
+      "subtotal": "400015.20"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0073.jpg",
+    "id": "tot-0073",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "277a400811bfe11aee85229942d41331251d275d2efb8873fdff9936e9e7102f",
+    "scenario": "simple",
+    "truth": {
+      "lines": [
+        {
+          "qty": "101",
+          "rate": "1898.09",
+          "amount": "191707.09"
+        },
+        {
+          "qty": "7",
+          "rate": "9542.92",
+          "amount": "66800.44"
+        },
+        {
+          "qty": "81",
+          "rate": "2267.01",
+          "amount": "183627.81"
+        },
+        {
+          "qty": "8",
+          "rate": "4355.34",
+          "amount": "34842.72"
+        },
+        {
+          "qty": "60",
+          "rate": "996.94",
+          "amount": "59816.40"
+        }
+      ],
+      "subtotal": "536794.46"
+    },
+    "sourceError": false
+  },
+  {
+    "file": "tot-0119.jpg",
+    "id": "tot-0119",
+    "dataset": "hyperbots-inc/synthetic-invoice-totals",
+    "revision": "bc8c4904063f27b4853d1b72fab98e939760a1cc",
+    "split": "test",
+    "sha256": "e837da16781781f3e7b5435070b857216970036dc0f9f7c40d6ea288896fb875",
+    "scenario": "discount_shipping",
+    "truth": {
+      "lines": [
+        {
+          "qty": "69",
+          "rate": "367.97",
+          "amount": "25389.93"
+        },
+        {
+          "qty": "78",
+          "rate": "1708.49",
+          "amount": "133262.22"
+        },
+        {
+          "qty": "1",
+          "rate": "209.88",
+          "amount": "209.88"
+        }
+      ],
+      "subtotal": "158862.03"
+    },
+    "sourceError": false
+  }
+]

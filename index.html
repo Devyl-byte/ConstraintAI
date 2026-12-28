@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConstraintAI · Invoice review</title>
+<style>
+*{box-sizing:border-box}body{margin:6vh auto;padding:0 5%;max-width:1050px;color:#163631;background:#f2f5ef;font:16px/1.5 system-ui}header{display:flex;justify-content:space-between;border-bottom:1px solid #bdcbc6;padding-bottom:18px}small,header{color:#35655d}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.05em;margin-bottom:0}section{background:white;border-radius:16px;padding:24px;margin:20px 0}input,button,select{font:inherit;padding:9px;border-radius:7px;border:1px solid #bdcbc6;background:white;color:inherit;max-width:100%}input{width:100%;text-align:right}button,select{cursor:pointer}button:hover{background:#edf5ef}article,.row{display:grid;grid-template-columns:1fr 1fr 1fr 40px;gap:10px;margin:10px 0}label{display:block;margin-top:14px}label input{width:145px;margin-left:10px}#report{background:#15483e;color:white}#report.warn{background:#74391f}h2{margin:0;font-size:22px}summary{cursor:pointer}textarea{width:100%;height:125px}li{margin:8px 0}
+#decision{padding:12px 16px;border-left:4px solid;border-radius:6px;font-weight:600}
+#decision[data-outcome="accept"]{color:#15483e;background:#e3f3e9}
+#decision[data-outcome="review"]{color:#74391f;background:#fff0dc}
+#decision[data-outcome="abstain"]{color:#394659;background:#eef1f6}
+</style>
+<header><b>◆ ConstraintAI</b><small id="mode">Offline · Synthetic examples</small></header>
+<h1>Check invoice arithmetic</h1>
+<section>
+<h2>Read with Patram</h2>
+<p id="provider">Open through the local server to process images. The simulation below works offline.</p>
+<input style="width:auto" type="file" id="photo" accept="image/png,image/jpeg" aria-label="Invoice image">
+<button id="run" disabled>Send and check</button>
+<button id="simulate">Simulate a recheck</button>
+<p><a href="data/1002.png" download>Download a synthetic invoice</a> · <a href="evaluation.html">View offline evaluation</a></p>
+<p><small>Use only permitted or synthetic invoices. The provider may receive the original image and up to two enhanced versions. Simulation sends nothing.</small></p>
+<img id="preview" hidden style="max-width:100%" alt="Selected invoice">
+<p id="decision" role="status" hidden></p>
+<p id="state" role="status"></p>
+<pre id="history" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+</section>
+<p>Compare extracted values with the source before accepting a discrepancy. Use whole quantities and rupees before tax or discounts.</p>
+<select id="sample" aria-label="Example invoice"><option>Incorrect line total</option><option>Consistent invoice</option><option>Unreadable quantity</option><option>Incorrect subtotal</option></select>
+<section>
+<div class="row"><b>Qty</b><b>Rate ₹</b><b>Amount ₹</b></div>
+<div id="lines"></div>
+<button id="add">+ Add line</button>
+<label>Printed subtotal ₹<input id="subtotal" inputmode="decimal"></label>
+</section>
+<section id="report" aria-live="polite"></section>
+<details><summary>Import extracted JSON</summary>
+<p>Paste the printed values without currency symbols or commas. Use null for unreadable fields.</p>
+<textarea id="data" aria-label="Extracted JSON">{"lines":[{"qty":10,"rate":"500","amount":"8000"}],"subtotal":"8000"}</textarea>
+<button id="load">Check JSON</button> <span id="error" role="alert"></span></details>
+<p><small>Arithmetic alone cannot catch consistent misreads or determine whether the source or extraction is wrong.</small></p>
+<script src="review.js"></script>
+<script src="disposition.js"></script>
+<script>
+const el=id=>document.getElementById(id)
+let sourceWarning=''
+function number(s,money=true){
+  s=s.trim()
+  if(!/^\d{1,12}(?:\.\d{1,2})?$/.test(s))return null
+  const [a,b='']=s.split('.')
+  if(!money)return b||!BigInt(a)?null:BigInt(a)
+  return BigInt(a)*100n+BigInt(b.padEnd(2,'0'))
+}
+const fmt=n=>'₹'+(n/100n).toLocaleString('en-IN')+'.'+String(n%100n).padStart(2,'0')
+function check(){
+  const issues=[]
+  if(sourceWarning)issues.push(sourceWarning)
+  let sum=0n,complete=true
+  Array.from(el('lines').children).forEach((row,i)=>{
+    const [q,r,a]=Array.from(row.querySelectorAll('input'),(x,j)=>number(x.value,j!==0))
+    if(a===null)complete=false
+    else sum+=a
+    if([q,r,a].includes(null))issues.push('Line '+(i+1)+' has missing or invalid values. Check the original.')
+    else if(q*r!==a)issues.push('Line '+(i+1)+' gives '+fmt(q*r)+' from quantity × rate. Extracted amount is '+fmt(a)+'. Recheck all three fields.')
+  })
+  const total=number(el('subtotal').value)
+  if(total===null||!complete)issues.push('Subtotal check incomplete. Provide all amounts and the printed subtotal.')
+  else if(total!==sum)issues.push('Line amounts add to '+fmt(sum)+'. Extracted subtotal is '+fmt(total)+'. Check for missing lines or adjustments.')
+  const out=el('report')
+  out.className=issues.length?'warn':''
+  out.innerHTML=issues.length?'<h2>Review required</h2><ul>'+issues.map(s=>'<li>'+s+'</li>').join('')+'</ul>':'<h2>Arithmetic consistent</h2>Line calculations and subtotal agree.'
+}
+function add(line={}){
+  const row=document.createElement('article')
+  for(const key of ['qty','rate','amount']){
+    const x=document.createElement('input')
+    x.setAttribute('aria-label',key)
+    x.inputMode='decimal'
+    x.value=line[key]??''
+    row.append(x)
+  }
+  const del=document.createElement('button')
+  del.textContent='×'
+  del.setAttribute('aria-label','Remove line')
+  del.onclick=()=>{if(el('lines').childElementCount>1)row.remove();else row.querySelectorAll('input').forEach(x=>x.value='');check()}
+  row.append(del)
+  el('lines').append(row)
+}
+function show(d,warning=''){
+  sourceWarning=warning
+  el('lines').replaceChildren()
+  d.lines.forEach(add)
+  el('subtotal').value=d.subtotal??''
+  el('error').textContent=''
+  check()
+}
+el('load').onclick=()=>{
+  try{
+    const d=JSON.parse(el('data').value)
+    const valid=v=>v==null||['string','number'].includes(typeof v)
+    if(!Array.isArray(d.lines)||!d.lines.length||d.lines.length>200||!valid(d.subtotal)||!d.lines.every(x=>x&&typeof x==='object'&&!Array.isArray(x)&&['qty','rate','amount'].every(k=>valid(x[k]))))throw Error()
+    show(d)
+  }catch{el('error').textContent='Import failed. Use the example format with 1–200 lines. Previous invoice remains displayed.'}
+}
+el('add').onclick=()=>{add();check()}
+document.oninput=e=>{if(e.target.tagName==='INPUT')check()}
+el('sample').onchange=()=>{
+  const i=el('sample').selectedIndex
+  show({lines:[{qty:i===2?null:10,rate:500,amount:i===0?8000:5000},{qty:2,rate:125,amount:250}],subtotal:[8250,5250,5250,5200][i]})
+}
+el('sample').onchange()
+const run=el('run'),photo=el('photo'),sim=el('simulate')
+let ready=false
+if(location.protocol==='http:')fetch('/config').then(r=>r.json()).then(c=>{
+  ready=!!c.provider
+  el('provider').textContent=ready?c.model+' via '+c.provider:'Provider not configured. Simulation is available.'
+  run.disabled=!ready
+}).catch(()=>{})
+function setDecision(outcome){
+  const banner=el('decision')
+  const message={
+    accept:'Accept · The extraction passed the configured checks.',
+    review:'Review · Compare this reading with the original invoice.',
+    abstain:'Abstain · No usable extraction. Retry with a clearer image or enter the values manually.'
+  }
+  banner.hidden=!outcome
+  banner.dataset.outcome=outcome||''
+  banner.textContent=message[outcome]||''
+}
+function clearHistory(){
+  setDecision()
+  el('history').textContent=el('state').textContent=''
+}
+photo.onchange=()=>{
+  clearHistory()
+  const img=el('preview')
+  if(img.src)URL.revokeObjectURL(img.src)
+  img.hidden=!photo.files.length
+  if(!img.hidden)img.src=URL.createObjectURL(photo.files[0])
+  el('mode').textContent='Existing worksheet · New image not processed'
+}
+function abstain(reason){
+  setDecision('abstain')
+  el('mode').textContent='Previous worksheet · No new reading'
+  el('state').textContent=reason+' Previous worksheet retained.'
+}
+function display(r,source){
+  const outcome=ConstraintDecision.classify(r)
+  if(outcome==='abstain'){
+    abstain(r?.error||r?.status||'The reader could not extract the invoice.')
+    el('history').textContent=Array.isArray(r?.flags)?r.flags.join(', '):''
+    return
+  }
+  const flags=Array.isArray(r.flags)?r.flags:[]
+  const warning=flags.includes('visible row count')?
+    'The local reader could not confirm the row count. Compare every row with the invoice.':
+    outcome==='review'?'This extraction needs manual review against the invoice, even if the worksheet balances.':''
+  const useRecovery=outcome==='accept'&&r.recovered
+  show(useRecovery?r.output:r.first,warning)
+  setDecision(outcome)
+  el('mode').textContent=source+(useRecovery?' · Recovered values in worksheet':' · First read in worksheet')
+  el('state').textContent=source+' · '+r.calls+' attempt(s) · '+r.status
+  const history=[]
+  if(r.geo?.grid)history.push('A separate reading confirmed the printed grid and each line value.')
+  if(r.geo?.processed)history.push('The first read used a locally cleaned image.')
+  if(r.geo?.illumination)history.push('The local digit reader adjusted for shadows on the paper.')
+  if(r.geo?.edgeRecovery)history.push('A second scan located the table after the first scan failed.')
+  if(r.geo?.jpegCheck)history.push('The local reader also examined a copy with reduced JPEG artifacts.')
+  if(r.geo?.contrastFooter)history.push('Two contrast-adjusted views confirmed the printed subtotal against both local digit readings.')
+  if(r.geo?.fullPage)history.push('Patram checked the full page independently of the local readings.')
+  if(r.geo?.enlarged)history.push('Patram read an enlarged view of the printed table and subtotal.')
+  if(r.geo?.rows!=null)history.push('Local scan found '+r.geo.rows+' item rows. Patram initially read '+r.first.lines.length+'.')
+    if(r.digits){
+      history.push('Local digit checks verified '+r.digits.rows+' rows and printed subtotal '+r.digits.subtotal+'.')
+      if(r.digits.subtotalViews)history.push('A separate OCR reader confirmed the subtotal in two views.')
+      if(r.digits.isolated!=null)history.push('Line '+(r.digits.isolated+1)+' required an additional check against the printed subtotal.')
+      for(const c of r.digits.changes){
+        const label=c.index==null?'Subtotal':'Line '+(c.index+1)+' · '+c.key
+        history.push(label+' · '+(c.from??'unread')+' → '+c.to+' ('+c.kind+')')
+      }
+    }
+  if(r.confirmation)for(const {index,key} of r.confirmation.disputes){
+    history.push('Line '+(index+1)+' · local cell check confirmed '+key+' '+r.output.lines[index][key]+'.')
+  }
+  if(r.originalFlags)history.push('Initially flagged: '+r.originalFlags.join(', '))
+  if(flags.length)history.push('Manual review: '+flags.join(', '))
+  const reads=[r.first,r.second,r.third].filter(Boolean)
+  if(reads.length>1){
+    const views=r.geo?.processed?['Cleaned image','original','contrast enhanced']:['Original','sharpened','contrast enhanced']
+    history.push(views.slice(0,reads.length).join(' → ')+' (qty × rate = amount)')
+    for(let i=0;i<Math.max(...reads.map(x=>x.lines.length));i++){
+      const values=reads.map(d=>d.lines[i]).map(l=>l?(l.qty??'?')+' × '+(l.rate??'?')+' = '+(l.amount??'?'):'missing')
+      history.push((i+1)+'. '+values.join(' → '))
+    }
+    history.push('Subtotal '+reads.map(d=>d.subtotal??'?').join(' → '))
+  }
+  el('history').textContent=history.join('\n')
+}
+sim.onclick=async()=>{
+  photo.value=''
+  photo.onchange()
+  const read=async()=>({lines:[{qty:10,rate:500,amount:8000}],subtotal:5000})
+  read.views=async()=>({angle:0,read:async()=>({lines:[{qty:10,rate:500,amount:5000}],subtotal:5000})})
+  display(await review(read),'Simulation · No API calls')
+}
+run.onclick=async()=>{
+  const file=photo.files[0]
+  clearHistory()
+  if(!file||file.size>5242880||!['image/png','image/jpeg'].includes(file.type)){
+    abstain('Choose a PNG or JPEG up to 5 MB.')
+    return
+  }
+  const controls=[...document.querySelectorAll('button,input,select,textarea')]
+  controls.forEach(c=>c.disabled=true)
+  el('state').textContent='Reading invoice and rechecking any flagged values…'
+  try{
+    const image=await new Promise((resolve,reject)=>{
+      const reader=new FileReader()
+      reader.onload=()=>resolve(reader.result)
+      reader.onerror=()=>reject(Error('Image read failed'))
+      reader.readAsDataURL(file)
+    })
+    const response=await fetch('/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image})})
+    const result=await response.json()
+    if(!response.ok)throw Error(result.error||'Request failed')
+    display(result,'Patram')
+  }catch(e){abstain(e.message||'Request failed.')}
+  finally{controls.forEach(c=>c.disabled=false)}
+}
+document.addEventListener('change',e=>{
+  if(e.target.id==='sample'){clearHistory();el('mode').textContent='Synthetic example'}
+})
+document.addEventListener('input',e=>{
+  if(e.target.closest('#lines')||e.target.id==='subtotal'){
+    setDecision()
+    el('mode').textContent='Edited worksheet · Read history unchanged'
+  }
+})
+document.addEventListener('click',e=>{
+  if(['add','load'].includes(e.target.id)||e.target.tagName==='BUTTON'&&e.target.parentElement?.tagName==='ARTICLE'){
+    clearHistory();el('mode').textContent='Manual worksheet'
+  }
+},true)
+</script></html>

@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+ConstraintAI detects a ₹5,200 mismatch on one line.
+
+2
+00:00:06,000 --> 00:00:13,000
+Patram reads the invoice. A local reader checks the printed fields independently.
+
+3
+00:00:13,000 --> 00:00:20,000
+A wrong product could come from the extraction or from an error on the printed bill.
+
+4
+00:00:20,000 --> 00:00:28,000
+Both local image views support ₹888,312.56. Arithmetic checks that value without inventing it.
+
+5
+00:00:28,000 --> 00:00:35,000
+Two local subtotal readings agree with Patram and with the sum of the verified amounts.
+
+6
+00:00:35,000 --> 00:00:42,000
+The original extraction stays in the audit trail. We use reference answers only for scoring.
+
+7
+00:00:42,000 --> 00:00:49,000
+Both views support this rate. The reviewer can compare it with the unchanged first read.
+
+8
+00:00:49,000 --> 00:00:57,000
+The app found no verified reading for line 8. The test reference confirms a 20-paise bill error.
+
+9
+00:00:57,000 --> 00:01:04,000
+The evaluator counts this as a failed invoice and keeps it in the denominator.
+
+10
+00:01:04,000 --> 00:01:13,000
+The two readers shared identical requests. The completed comparison used 11.4592 credits.
+
+11
+00:01:13,000 --> 00:01:22,000
+This replay reused the same 60 pages and recorded responses. It needs a new independent test.
+
+12
+00:01:22,000 --> 00:01:30,000
+Six correct approvals are too few to establish safety.
