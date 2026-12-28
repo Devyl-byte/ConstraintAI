@@ -34,7 +34,9 @@ def load_model():
     folder,meta=obtain()
     torch.manual_seed(0)
     quantized=os.getenv('PATRAM_PRECISION','nf4')=='nf4'
-    dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+    # Avoid emulated BF16 on T4 and earlier devices.
+    native_bf16=torch.cuda.get_device_capability(0)[0]>=8 and torch.cuda.is_bf16_supported()
+    dtype=torch.bfloat16 if native_bf16 else torch.float16
     extras={}
     if quantized:
         # Preserve the vision tower, adapter and output projection at native precision.

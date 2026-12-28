@@ -131,7 +131,9 @@ async function run(name,mode){
       }
       if(log.some(e=>['400','401','402','403','404','429'].includes(e.error)))throw Error('Provider unavailable. Check quota, access and format.')
       if(d.failed)failures++;else failures=0
-      if(failures>=3||(!Object.keys(db.records).length&&d.failed&&!log.some(e=>e.ok)))throw Error('Inference unavailable. Checkpoint retained.')
+      // The local parent exits on CUDA and inference errors. A returned but
+      // malformed answer is still a model result and must count as an abstention.
+      if(mode!=='open'&&(failures>=3||(!Object.keys(db.records).length&&d.failed&&!log.some(e=>e.ok))))throw Error('Inference unavailable. Checkpoint retained.')
       assert.ok(log.length&&log.length<=6)
       db.records[item.file]={image:item.image,decision:d,log}
       save()
